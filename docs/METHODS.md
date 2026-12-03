@@ -293,8 +293,7 @@ This is the core question for a viewer who wants to follow the performance.
   judge was Claude Opus 5.5, working interactively on 3 December 2026 without
   a fixed judging prompt, using the three definitions below. It did not see
   the videos. It was not independent: the same assistant had formatted the
-  reference events and helped write the scripts, this document and the
-  presentation.
+  reference events and helped write the scripts and this document.
   The labels:
   - `covered`: an overlapping caption gets both the action and the meaning right
   - `partial`: it gets only one of them right
