@@ -212,6 +212,48 @@ For storytelling clips, a reference list of **key events** was written: the
      full-video times, and writes `outputs/gemini/KEY_run1.json`.
 - **Runs:** one run per video.
 
+### 6.1 Caption format
+
+Each output (`outputs/gemini/<key>_run1.json`) is a JSON object with the
+model's guess of the dance form, its storytelling-or-pure-dance decision, and
+a list of time-stamped segments:
+
+```json
+{
+  "dance_form_guess": "Sattriya",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "03:46",
+      "end": "04:02",
+      "caption": "One dancer kneels to cradle an invisible baby with maternal warmth, while her companion stands beside her, placing a gentle hand on her shoulder.",
+      "character": "Mother Devaki and companion",
+      "narrative": "Honoring Krishna as the beloved son of Devaki, one dancer kneels to rock the infant while the other stands beside her in tender support.",
+      "emotion": "Maternal tenderness and affection",
+      "visual_cues": ["Right dancer kneeling down and rocking her arms as if cradling an infant", "..."],
+      "audio_cues": "Male vocalist sings 'Devaki Nandanaya cha' (and to the beloved son of Devaki) with soft flute accompaniment.",
+      "confidence": "high"
+    }
+  ]
+}
+```
+
+(A real segment from `sat_s05`, with two of its three visual cues left out.)
+
+| Field | Meaning |
+|---|---|
+| `performance_type` | `storytelling`, `pure_dance` or `unsure`; used for performance-type accuracy |
+| `start`, `end` | segment times (mm:ss) in **full-video** time; `gemini_app.py save` converts them from clip time |
+| `caption` | the subtitle a viewer reads: one or two sentences, at most 30 words; used for readability |
+| `character`, `narrative`, `emotion` | who is portrayed, what happens and what is felt, or `null` (pure dance should leave `character` and `narrative` empty) |
+| `visual_cues`, `audio_cues` | what the model says it based the reading on (movements and gestures; music and sung lyrics) |
+| `confidence` | `high`, `medium` or `low` for the interpretation; used for the invented-story rate |
+
+Only `caption` is shown on screen: `to_srt.py` turns the segments into an
+`.srt` file with one subtitle per segment (`--details` adds the character and
+confidence). The other fields were read when judging event coverage and
+compute the automatic metrics.
+
 ## 7. Scoring
 
 ### 7.1 Labelling

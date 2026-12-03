@@ -8,7 +8,8 @@ Manipuri, Mohiniattam, Sattriya). The model gets only the clip, with its sound (
 hears the music and the sung lyrics), but no title, written lyrics,
 translation or program notes. It writes time-stamped captions saying who the dancer
 portrays, what happens in the story, and what is felt. Captions are then scored
-against human-written key events.
+against human-written key events. The caption format is shown in
+[docs/METHODS.md, section 6.1](docs/METHODS.md#61-caption-format).
 
 Each form has 3 **storytelling** (abhinaya) clips and 2 **pure-dance** (nritta)
 clips. Storytelling clips test understanding of characters, narrative and
