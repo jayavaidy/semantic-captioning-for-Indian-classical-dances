@@ -4,8 +4,9 @@ Can a current multimodal model explain an Indian classical dance performance to
 someone with no training in it? This project tests **Gemini Hydrogen** (high thinking) zero-shot on
 one 60-second clip from each of a set of public YouTube performances across the
 eight classical forms (Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi,
-Manipuri, Mohiniattam, Sattriya). The model gets only the clip, with no title,
-lyrics or program notes. It writes time-stamped captions saying who the dancer
+Manipuri, Mohiniattam, Sattriya). The model gets only the clip, with its sound (so it
+hears the music and the sung lyrics), but no title, written lyrics,
+translation or program notes. It writes time-stamped captions saying who the dancer
 portrays, what happens in the story, and what is felt. Captions are then scored
 against human-written key events.
 
@@ -27,7 +28,7 @@ metric is computed.
 | Pure-dance clips given an invented story | 12.5% (2 of 16) |
 | Captions meeting all readability limits | **0%** (median 150 characters; limit 84) |
 
-Gemini gives a useful rough idea of a piece without any title or lyrics, but
+Gemini gives a useful rough idea of a piece without any title or written lyrics, but
 misses almost a third of key moments, sometimes names the wrong character or
 reverses a gesture's meaning, and writes captions far too long to read as
 subtitles. Coverage was judged by an AI assistant (Claude) against

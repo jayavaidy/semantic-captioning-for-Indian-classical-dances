@@ -12,7 +12,7 @@ story, and what is being felt. Captions that explain this would make
 performances accessible to more viewers.
 
 The project asks: **how well can a current multimodal model write such
-captions zero-shot, from the video alone?** It measures:
+captions zero-shot, from the clip alone?** It measures:
 
 - which key moments of the story the captions explain, against
   human-written reference events
@@ -185,7 +185,10 @@ For storytelling clips, a reference list of **key events** was written: the
   were captioned with it.)
 - **Input:** the downloaded 60-second clip, uploaded directly. The Gemini app
   couldn't open YouTube links, and uploading also hides the video's title,
-  description and auto-captions from the model.
+  description and auto-captions from the model. The clip keeps its sound, so
+  the model hears the music and the sung lyrics (in Sanskrit, Tamil, Assamese
+  and other languages), and the prompt allows audio cues. It gets no written
+  lyrics, translation or program notes.
 - **Prompt:** the fixed prompt in `prompts/caption_prompt.md`, with one line
   added giving the clip's length. The model is asked to:
   - first decide whether the clip is storytelling or pure dance
@@ -407,7 +410,10 @@ Bharatanatyam 5 / 2 / 2, Kathak 3 / 0 / 5, Manipuri 0 / 4 / 2.
 **Conclusions (what we learned)**
 1. A current model can give a useful *rough* idea of a classical dance piece:
    over 40% of key moments are explained fully and over two thirds at
-   least partly, with no title, lyrics or notes.
+   least partly, from the clip and its sound alone, with no title, written
+   lyrics or notes. Gemini does use the song: in man_s04 it picked up the
+   word "Senapati" (commander) from the singing and built its wrong reading
+   around it.
 2. It is not reliable enough to stand alone: almost a third of key moments
    are missed, and some errors (a wrong character, an opposite meaning) would
    actively mislead a new viewer.
