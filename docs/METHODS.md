@@ -139,10 +139,15 @@ Each video is evaluated on **one continuous 60-second window**
 (`clip_start` and `clip_end` in `data/videos.csv`, measured from the start of
 the full video). Only that window is captioned, annotated and scored.
 
-- **Storytelling clips:** the window is a minute in which the dancer clearly
-  acts out the song, chosen together with the key events.
-- **Pure-dance clips:** the window is a minute of continuous dancing from the
-  middle of the video, avoiding intros, credits and end screens.
+- **Storytelling clips with key events (10):** the annotators chose a minute
+  in which the dancer clearly acts out the song, together with the key events.
+- **All other clips (14 window-only storytelling clips and 16 pure-dance
+  clips):** to save time, the windows were proposed by the AI assistant
+  (Claude) from each video's length and the times noted during screening,
+  without watching. It picked a minute from the middle of the video, avoiding
+  intros, credits and end screens. The author had checked that the pure-dance
+  videos are pure dance, but not every chosen minute: `kat_n02`'s minute
+  turned out to contain storytelling and was reclassified (section 3.4).
 
 `scripts/download_clips.py` downloads just that window of each video as
 `videos/<key>.mp4` (720p at most), using yt-dlp and ffmpeg.
@@ -165,13 +170,22 @@ For storytelling clips, a reference list of **key events** was written: the
 
 **How they were written:**
 - The annotators were not dance experts. A helper and the author watched each
-  clip with captions off and described actions in plain words.
+  clip with captions off and described actions and meanings in plain words.
+- The AI assistant (Claude) turned these descriptions into the table: it split
+  each one into `visible_action` and `interpretation`, wrote the times in a
+  common format, and kept the annotators' wording where it could. The
+  author reviewed the formatted events of bha_s02, bha_s04, bha_s05 and
+  kat_s04 against the clips (the wording "lover" in place of "someone" is
+  theirs).
 - Meanings came from the annotators' reading of the gestures, helped by the
   lyrics and translations in `annotations/lyrics.md`, the song, or the piece
   title where available. The `evidence` column records this for each event:
   13 of 37 cite the lyrics or song, 20 rest on the gesture alone, and the rest
   on the music, the piece title or the costume.
-- No AI tools were used for the reference, because it is used to grade an AI.
+- No AI tool interpreted the dance for the reference, because it is used to
+  grade an AI. Two AI uses touch it indirectly: ChatGPT found the published
+  lyrics and translations in `annotations/lyrics.md` by web search (section
+  3.2), and Claude formatted the descriptions (above).
 - Events were written **before** any model output was seen. The one later
   change: the `alternatives` column, which held rewordings added while
   formatting the annotators' descriptions, was emptied after scoring, and the
@@ -184,7 +198,8 @@ For storytelling clips, a reference list of **key events** was written: the
 ## 6. Captioning with Gemini
 
 - **Model:** Gemini Hydrogen, in the Gemini app on a student account, with
-  **high** thinking. The same settings were used for every video. (The newer
+  **high** thinking, on 3 December 2026. The app does not show a fixed version
+  number, so a later run may use a different model. The same settings were used for every video. (The newer
   Gemini Neon was tried first, but it returned errors in the app, so no videos
   were captioned with it.)
 - **Input:** the downloaded 60-second clip, uploaded directly. The Gemini app
@@ -273,9 +288,13 @@ This is the core question for a viewer who wants to follow the performance.
   Gemini wrote them; nothing is summarised or judged automatically.
 - Each event was then labelled. **Because of time, the coverage labels were
   assigned by an AI assistant (Claude, rater `C`), not by a person.** It
-  compared the caption text with the human-written action and meaning only. Each label has a one-line reason in `judge_note`, so
-  it can be checked. The reference events themselves are human-written, and
-  Claude did not see the videos:
+  compared the caption text with the human-written action and meaning only.
+  Each label has a one-line reason in `judge_note`, so it can be checked. The
+  judge was Claude Opus 5.5, working interactively on 3 December 2026 without
+  a fixed judging prompt, using the three definitions below. It did not see
+  the videos. It was not independent: the same assistant had formatted the
+  reference events and helped write the scripts and this report.
+  The labels:
   - `covered`: an overlapping caption gets both the action and the meaning right
   - `partial`: it gets only one of them right
   - `missed`: it gets neither, or no caption overlaps the event
@@ -366,6 +385,11 @@ python scripts/to_srt.py --only KEY --burn
 - **Caption length set by the prompt:** the prompt allowed up to 30 words per
   caption, more than a subtitle can hold, so the readability result reflects
   the prompt as much as the model.
+- **Windows chosen without watching:** 30 of the 40 windows (all pure-dance
+  and window-only clips) were proposed by the AI assistant from video lengths
+  and screening notes. A minute may not show what the video as a whole is
+  known for, which affects performance-type accuracy and the invented-story
+  rate.
 - **Screening:** it was frame-based and assisted by ChatGPT, then checked by
   hand. Background venue text was allowed.
 - **Link rot:** one video (`bha_s05`) was removed from YouTube after its clip
@@ -375,7 +399,8 @@ python scripts/to_srt.py --only KEY --burn
   were not carried out for lack of time.
 - **Scoring:** event coverage was judged by an AI assistant from text (caption
   versus human-written event), not by a person watching the clip, with no
-  second rater; and no claim-level precision was computed, so wrong or invented
+  second rater, no fixed judging prompt, and a judge that had also formatted
+  the reference; and no claim-level precision was computed, so wrong or invented
   details outside the key events are not measured.
   A judge model that watches the video would be useful future work.
 
