@@ -287,19 +287,49 @@ This is the core question for a viewer who wants to follow the performance.
 - The captions are matched to events by time only and copied exactly as
   Gemini wrote them; nothing is summarised or judged automatically.
 - Each event was then labelled. **Because of time, the coverage labels were
-  assigned by an AI assistant (Claude, rater `C`), not by a person.** It
-  compared the caption text with the human-written action and meaning only.
-  Each label has a one-line reason in `judge_note`, so it can be checked. The
+  assigned by an AI assistant (Claude, rater `C`), not by a person.** The
   judge was Claude Opus 5.5, working interactively on 3 December 2026 without
-  a fixed judging prompt, using the three definitions below. It did not see
-  the videos. It was not independent: the same assistant had formatted the
-  reference events and helped write the scripts and this document.
-  The labels:
-  - `covered`: an overlapping caption gets both the action and the meaning right
-  - `partial`: it gets only one of them right
-  - `missed`: it gets neither, or no caption overlaps the event
-- `segment` holds the caption that matches best (pre-filled with the one that
-  overlaps most), and is used for the timing score.
+  a fixed judging prompt, using the rubric below. It did not see the videos.
+  It was not independent: the same assistant had formatted the reference
+  events and helped write the scripts and this document. Each label has a
+  one-line reason in `judge_note`, so it can be checked.
+- `segment` holds the caption that matches the event best. It is pre-filled
+  with the caption that overlaps the event most in time, and the judge changed
+  it where another overlapping caption matched better (10 of 37 events). It is
+  used for the timing score.
+
+**Coverage rubric.** Each key event has two parts, written by the annotators:
+the **action** (`visible_action`, what the body does) and the **meaning**
+(`interpretation`, what it means in the story).
+
+| Label | Rule |
+|---|---|
+| `covered` | an overlapping caption gets **both** the action and the meaning right |
+| `partial` | it gets **only one** of them right |
+| `missed` | it gets **neither**, or no caption overlaps the event |
+
+How "right" was judged:
+- **Which text counts:** every caption whose time span overlaps the event,
+  even partly, including its `character` and `narrative` fields. Either part
+  of the event can come from any of these captions. Captions that don't
+  overlap the event are not considered, even if they describe it.
+- **Action:** right if the caption describes the same movement in any words
+  (for example "mimes playing his flute" for "mimes holding a flute to the
+  lips"). A vaguer description that misses the defining movement does not
+  count.
+- **Meaning:** right if the caption gives the same story meaning, in any
+  words. A wrong character makes the meaning wrong, even if the mood fits. An
+  opposite reading (pushing away instead of pulling back) is wrong.
+- Only the annotators' action and meaning were used. The `alternatives`
+  column was left empty (see section 5).
+
+Examples from the data:
+
+| Event | Reference | Overlapping caption (shortened) | Label |
+|---|---|---|---|
+| sat_s05 E2 | mimes holding a flute to the lips; *depicts Krishna with his flute* | "both dancers mime playing his flute"; character: Lord Krishna | `covered` |
+| man_s04 E2 | leaves, walking out; *Radha sets out to meet Krishna* | "the commander … advances"; character: Military commander (Senapati) | `partial`: action right, wrong character |
+| kat_s02 E2 | tries to walk away, is blocked, tugs over the pot; *someone blocks her path and tries to take her water* | "executes fast spins and strikes a sharp final pose"; no character or story | `missed` |
 
 **Claim-level labels** (`annotations/claim_labels.csv`) were prepared but not
 completed, for lack of time:
@@ -317,13 +347,13 @@ completed, for lack of time:
 `scripts/score.py` computes the following from those files and the outputs,
 and writes `results/metrics.json`:
 
-| Metric | Definition |
-|---|---|
-| **Key-event recall (and partial)** | share of key events covered (or partial); the main result |
-| Temporal IoU | overlap between a key event and the caption that covers it; also the share with IoU ≥ 0.5 |
-| Performance-type accuracy | storytelling vs pure dance, compared with the ground truth |
-| Invented-story rate (pure dance) | share of pure-dance clips where a caption names a character or narrative at medium or high confidence; computed automatically, and from labels where available |
-| Readability pass rate | captions at least 1.5 s long, at most 17 characters per second, and at most 84 characters; also reported separately (median length, share within 84 characters, share within 17 characters per second) |
+| Metric | Clips | Definition |
+|---|---|---|
+| **Key-event recall** | 10 storytelling clips with key events | covered events ÷ scored events. The 2 events marked `low` confidence are excluded, so 35 of the 37 events are scored. **Partial rate** is partial events ÷ 35 |
+| Temporal IoU | same | for each covered or partial event: the overlap between the event's time span and the `segment` caption's span, divided by their union (1 = identical spans). Reported as the mean, and as the share with IoU ≥ 0.5 (*aligned share*) |
+| Performance-type accuracy | all 40 | the share of clips where Gemini's `performance_type` equals the type in `data/videos.csv`; `unsure` counts as wrong |
+| Invented-story rate | 16 pure-dance clips | the share of pure-dance clips with **at least one** caption that fills `character` or `narrative` at `medium` or `high` confidence. Low-confidence guesses count as hedged, not invented. Computed directly from the outputs |
+| Readability pass rate | all 264 captions in the 40 clips | the share of captions that meet **all three** limits: shown for at least 1.5 s, at most 17 characters per second, at most 84 characters (two subtitle lines of 42). The median length and the share meeting each limit are also reported |
 
 `score.py` can also compute visual and interpretive precision and
 hallucination, and calibration by confidence level, from claim labels. These

@@ -111,7 +111,7 @@ Optional human check of the AI labels: create a human label pass
 
 | Metric | What it measures |
 |---|---|
-| **Key-event recall** (coverage judged by an AI assistant against human-written events) | share of reference key events that an overlapping caption covers fully (action and meaning) or partially |
+| **Key-event recall** (coverage judged by an AI assistant against human-written events) | share of reference key events (35 scored) that an overlapping caption covers fully: both the action and its meaning. The partial rate (only one of the two) is reported separately |
 | Temporal IoU | how well the covering caption's time span matches the event |
 | Performance-type accuracy | whether the model correctly says storytelling or pure dance |
 | Invented-story rate | on pure-dance clips, share where the model names a character or story at medium or high confidence |
@@ -120,5 +120,5 @@ Optional human check of the AI labels: create a human label pass
 Claim-level precision, hallucination and calibration are supported by
 `score.py`, but weren't computed: the claim labels were left as future work.
 
-Definitions, label meanings and limitations are in
-[docs/METHODS.md](docs/METHODS.md).
+The coverage rubric with examples, exact metric definitions and limitations are in
+[docs/METHODS.md, section 7](docs/METHODS.md#7-scoring).
