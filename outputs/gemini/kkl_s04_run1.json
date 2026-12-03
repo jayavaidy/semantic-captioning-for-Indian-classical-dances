@@ -1,0 +1,96 @@
+{
+  "dance_form_guess": "Kathakali",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:08",
+      "caption": "Behind a lit oil lamp, a black-faced character steps rhythmically, mimes sleeping with hands against his cheek, and points toward a veiled female character.",
+      "character": "Black-faced character and female character",
+      "narrative": "The black-faced character mimes sleeping and directs a pointed gesture toward the female character.",
+      "emotion": "Assertiveness and insistence",
+      "visual_cues": [
+        "Performer in black facial makeup, white cheek dots, and tall flared headdress stepping behind a lit brass oil lamp",
+        "Placing both hands together sideways against the right cheek (00:03-00:04) to signify sleeping",
+        "Turning toward the female character in a pink veil on the right and pointing at her (00:07)"
+      ],
+      "audio_cues": "Male vocalists sing opening Malayalam lines ('...enne ennum orakkanee...') accompanied by barrel drums, gong, and metallic cymbals",
+      "confidence": "medium"
+    },
+    {
+      "start": "02:08",
+      "end": "02:23",
+      "caption": "Facing the female character, the black-faced figure gestures intently and repeats the sleeping sign. She listens closely and lowers her head with palms joined.",
+      "character": "Black-faced character and female character",
+      "narrative": "The black-faced character presses his point about sleeping to the female character, who responds with a respectful nod.",
+      "emotion": "Earnestness and respectful attentiveness",
+      "visual_cues": [
+        "Black-faced character turning right to face the female character and gesturing with open palms near his chest (00:10-00:16)",
+        "Repeating the sideways palms-together gesture beside his cheek (00:17-00:19) to emphasize sleeping",
+        "Female character holding her hands near her chest while watching, then lowering her gaze with joined palms (00:20-00:22)"
+      ],
+      "audio_cues": "Vocalists repeat the melodic Malayalam phrase ('Enne ennum orakkanee...') over steady percussion and cymbal beats",
+      "confidence": "medium"
+    },
+    {
+      "start": "02:23",
+      "end": "02:36",
+      "caption": "The black-faced character shakes a warning finger at the female character. She raises both hands in surprise, then holds one palm forward in reassurance.",
+      "character": "Black-faced character and female character",
+      "narrative": "The black-faced character admonishes the female character, who reacts with alarm before offering a calming gesture.",
+      "emotion": "Reproach (black-faced character), alarm then reassurance (female character)",
+      "visual_cues": [
+        "Black-faced character turning sharply right, pointing, and shaking a finger in admonition (00:24-00:28)",
+        "Female character raising both open palms beside her ears in surprise or protest (00:25-00:27), then holding her right palm up in a calming gesture (00:28-00:35)",
+        "Black-faced character turning forward and lifting both arms upward at the end of the phrase (00:34-00:35)"
+      ],
+      "audio_cues": "Vocalists sing emphatic repeated phrases ('Angine ennum orakkathe...') backed by accelerating barrel drum beats and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:36",
+      "end": "02:44",
+      "caption": "Expressing deep sorrow, the black-faced character draws his hands to his chest and joins his palms in prayer, pleading for compassion.",
+      "character": "Black-faced character and female character",
+      "narrative": "Expressing deep sorrow, the black-faced character folds his hands in humble supplication to ask for kindness.",
+      "emotion": "Sorrow and humble pleading",
+      "visual_cues": [
+        "Black-faced character raising both hands with expressive finger gestures and knitted brows to convey sorrow (00:36-00:37)",
+        "Drawing both hands inward to his chest and joining palms together in supplication (00:38-00:43)",
+        "Female character standing on the right with one hand over her heart and a gentle, compassionate expression"
+      ],
+      "audio_cues": "Male vocalists begin singing 'Sankadam enikkundu sadayatha venam ennil' (I have sorrow; I need compassion toward me) over steady percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "02:44",
+      "end": "02:52",
+      "caption": "Turning toward the female character, he reaches both hands out to beg for kindness, then pulls his joined palms back to his chest.",
+      "character": "Black-faced character and female character",
+      "narrative": "He reaches out toward the female character to beg for her compassion, then holds his palms together at his chest.",
+      "emotion": "Earnest supplication",
+      "visual_cues": [
+        "Black-faced character angling toward the right and extending both hands outward toward the female character (00:44-00:47)",
+        "Pulling his hands inward and pressing his palms together at his chest in earnest prayer (00:48-00:51)",
+        "Female character watching steadily with joined hands and a calm, sympathetic gaze"
+      ],
+      "audio_cues": "Vocalists repeat 'Sankadam enikkundu sadayatha venam ennil' accompanied by barrel drums, gong, and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:52",
+      "end": "03:00",
+      "caption": "With palms pressed together, the black-faced character leans deeply toward the female character in humble pleading, then straightens up and gestures toward her.",
+      "character": "Black-faced character and female character",
+      "narrative": "He leans deeply toward her with joined hands in humble entreaty, then straightens up to repeat his appeal.",
+      "emotion": "Humility and heartfelt longing",
+      "visual_cues": [
+        "Leaning the entire upper body deeply toward the right with palms pressed together at the chest (00:52-00:57)",
+        "Gazing earnestly at the female character while she stands calmly with joined hands",
+        "Straightening upright and extending his right hand outward toward her (00:58-01:00)"
+      ],
+      "audio_cues": "Continued repetition of 'Sankadam enikkundu sadayatha venam ennil' over rhythmic drum and cymbal accompaniment",
+      "confidence": "high"
+    }
+  ]
+}

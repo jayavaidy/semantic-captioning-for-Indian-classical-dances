@@ -1,0 +1,96 @@
+{
+  "dance_form_guess": "Bharatanatyam",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "01:00",
+      "end": "01:11",
+      "caption": "In a pure rhythmic dance with no story, the dancer holds a deep squat with arms stretched wide, turning her head side to side to rhythmic syllables.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Holding a deep full-squat posture (muzhumandi) balanced on the balls of the feet",
+        "Extending both arms straight out horizontally at shoulder height with flat, open palms",
+        "Turning the head and shifting gaze smoothly from side to side in time with the beats"
+      ],
+      "audio_cues": "Solo female voice recites rhythmic syllables ('kitataka tai, tat tai, kitataka tam, dhit tam') accompanied by crisp metallic cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "01:11",
+      "end": "01:23",
+      "caption": "Remaining in the deep squat with wide arms, she tilts her torso and shifts her gaze side to side to repeating rhythmic syllables and cymbals.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Maintaining the low full-squat stance with arms held wide at shoulder level",
+        "Tilting the upper torso and knees rhythmically left and right",
+        "Shifting head and eye gaze side to side on every rhythmic accent"
+      ],
+      "audio_cues": "Steady repeating cycle of spoken rhythmic syllables ('tat ta tai, tat tai tam') paired with regular metallic cymbal strikes",
+      "confidence": "high"
+    },
+    {
+      "start": "01:23",
+      "end": "01:37",
+      "caption": "Staying low, she drops one knee to the floor and sweeps one arm inward to her chest and out, repeating the movement symmetrically on both sides.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Lowering the right knee to the floor (00:23-00:26) and later the left knee (00:30-00:32) while leaning to the side",
+        "Sweeping one hand inward toward the chest and back out while keeping the opposite arm extended horizontally",
+        "Tracking the moving hand with her eyes and head before returning to a symmetrical wide-arm hold"
+      ],
+      "audio_cues": "Continuous, brisk spoken rhythmic syllables ('dhit ta tai, ta tai tam') with steady cymbal beats",
+      "confidence": "high"
+    },
+    {
+      "start": "01:37",
+      "end": "01:45",
+      "caption": "With both arms extended wide, she rocks briskly side to side in the deep squat, lowering alternating knees toward the floor on each beat.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Continuous side-to-side rocking in the deep squat with arms held straight out at shoulder height",
+        "Alternately dropping the right and left knees toward the floor on successive beats",
+        "Quick head turns and gaze shifts matching the alternating knee drops"
+      ],
+      "audio_cues": "Steady, energetic pulse of vocalized rhythmic syllables ('dhit ta tai, ta tai tam') and metallic cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "01:45",
+      "end": "01:50",
+      "caption": "Rising from the floor, she lifts one knee in a single-leg balance, drops briefly back into the deep squat, and rises onto the opposite leg.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Rising smoothly out of the deep squat to lift the left knee high (00:46) with the right hand poised at the chest",
+        "Dropping back down into a deep squat (00:47-00:48) with an inward right-arm sweep",
+        "Rising again onto the left leg with the right knee lifted (00:49) before stepping down"
+      ],
+      "audio_cues": "Continuation of the brisk rhythmic recitation ('dhit ta tai, ta tai tam') accented by cymbals and ankle bells",
+      "confidence": "high"
+    },
+    {
+      "start": "01:50",
+      "end": "02:00",
+      "caption": "In a standing half-squat, she steps onto alternating heels with sweeping overhead and horizontal arm reaches, ending in a poised final stance to closing rhythmic syllables.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Stepping out onto the right heel (00:51) and left heel (00:57) from a standing half-squat (aramandi)",
+        "Sweeping arms overhead and across the chest before holding a balanced side-extended pose with the right arm stretched horizontally and left hand at the chest",
+        "Sharp head turns and focused gaze aligned with the final beats"
+      ],
+      "audio_cues": "Closing rhythmic syllable phrase ('dhit tam, kitataka tai, tat tai, kitataka tam, dhit tam') accompanied by cymbals and ankle bells",
+      "confidence": "high"
+    }
+  ]
+}

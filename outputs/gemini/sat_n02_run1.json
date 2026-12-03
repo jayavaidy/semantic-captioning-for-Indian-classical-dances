@@ -1,0 +1,117 @@
+{
+  "dance_form_guess": "Sattriya",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "01:30",
+      "end": "01:36",
+      "caption": "In this pure rhythmic sequence, two dancers turn toward each other with arched overhead arms, then pivot outward into wide, grounded stances as percussion joins the opening flute melody.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Dancers begin in asymmetric stances and turn inward toward each other at 00:01",
+        "Both arms sweep high overhead in a symmetrical arch before pivoting to face the front at 00:03",
+        "Wide bent-knee stance with arms sweeping downward and outward",
+        "Synchronized pivot toward the back and return toward the front between 00:04 and 00:06"
+      ],
+      "audio_cues": "Solo bamboo flute plays an introductory melodic phrase before a sharp khol drum and cymbal strike enters around 00:05 to establish the beat.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:36",
+      "end": "01:42",
+      "caption": "Maintaining a bent-knee stance, the dancers trace sweeping circular arm arcs and rhythmic lateral steps before crossing their wrists and joining their palms at chest level.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Grounded half-sitting posture with knees bent outward",
+        "Alternating circular arm sweeps from overhead down toward the waist",
+        "Rhythmic side-to-side stepping with subtle torso and head tilts",
+        "Crossed wrists at 00:10–00:11 resolving into palms pressed together at chest height (anjali mudra) at 00:12"
+      ],
+      "audio_cues": "Steady mid-tempo khol drum beats and crisp metallic cymbal accents accompany a flowing flute and bowed string melody.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:42",
+      "end": "02:00",
+      "caption": "The dancers repeat a synchronized rhythmic phrase, alternating high diagonal arm extensions with deep knee bends, downward wrist sweeps, and chest-level palm salutations.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Repeating cycle of one arm raised high diagonally while the opposite hand curves low near the waist",
+        "Deep knee bends paired with downward-sweeping wrists around 00:14, 00:21, and 00:28",
+        "Palms brought together cleanly at chest height at 00:18 and 00:26",
+        "Gazes smoothly follow the raised hand and then angle downward during knee bends"
+      ],
+      "audio_cues": "Cyclical, lyrical bamboo flute phrases over continuous, buoyant khol drum rhythms and bright cymbal beats.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:00",
+      "end": "02:06",
+      "caption": "Punctuated by crisp drumbeats, both dancers spin in unison, arch their arms overhead, execute a sharp single-leg knee lift, and land in a wide open-armed stance.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Synchronized full-body spin away from and back toward the audience between 00:30 and 00:32",
+        "Both arms lifted simultaneously into a high overhead arch at 00:32",
+        "Crisp single-leg hop with one knee lifted sharply and hands held near the chest at 00:33",
+        "Wide, grounded bent-knee landing with arms extended horizontally at 00:35"
+      ],
+      "audio_cues": "The flute melody pauses briefly as sharp, resonant khol drum strokes punctuate the spin and knee lift before the flute re-enters at 00:34.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:06",
+      "end": "02:14",
+      "caption": "Remaining in a deep bent-knee posture, the dancers perform crisp, alternating diagonal arm extensions and wrist twists from side to side in sync with the brisk drumbeat.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Sustained low bent-knee stance with subtle side-to-side weight shifts",
+        "Brisk, symmetrical diagonal arm extensions and inward wrist rotations across the chest",
+        "Elbows held lifted while hands trace sharp geometric angles",
+        "Poised facial expressions with head tilts tracking each directional arm movement"
+      ],
+      "audio_cues": "Energetic, faster-paced flute phrases interlocked with driving khol drum patterns and crisp cymbal strikes.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:14",
+      "end": "02:22",
+      "caption": "Both dancers sink smoothly into a low kneeling posture with subtle wrist movements, then rise together into a graceful spin with sweeping overhead arms.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Controlled, synchronized descent onto both knees between 00:44 and 00:47",
+        "Delicate circular wrist and hand gestures held low near the waist and knees while kneeling",
+        "Smooth upward rise at 00:48 followed by a flowing spin with lifted heels and overhead arched arms",
+        "Hands gathered cleanly at chest height to conclude the turn at 00:51"
+      ],
+      "audio_cues": "Flowing melody on bamboo flute and strings supported by steady khol drum rhythms that accent the upward rise and spin.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:22",
+      "end": "02:30",
+      "caption": "Closing the sequence, the dancers pivot smoothly from side to side with arched arms and travel together across the courtyard in flowing, synchronized steps.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Synchronized pivot toward the right at 00:53 and back toward the front-left at 00:54 with one arm arched overhead",
+        "Turn away from the camera at 00:56 with gently curved arms",
+        "Smooth, gliding steps traveling laterally toward the right side of the courtyard through 01:00"
+      ],
+      "audio_cues": "Lyrical flute and bowed string cadence accompanied by steady, unhurried khol drum and cymbal beats.",
+      "confidence": "high"
+    }
+  ]
+}

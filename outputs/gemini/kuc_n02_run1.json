@@ -1,0 +1,96 @@
+{
+  "dance_form_guess": "Kuchipudi",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "01:00",
+      "end": "01:08",
+      "caption": "In a pure rhythmic dance with no story, two dancers balancing brass pots on their heads step into place, turn side to side, and drop into a full squat.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Two dancers in pleated silk sarees entering side by side while balancing brass pots on their heads",
+        "Pivoting left and right in unison with crisp wrist and hand placements near the chest and shoulders",
+        "Dropping symmetrically into a deep full squat at 00:08 with palms joined at the chest"
+      ],
+      "audio_cues": "Male vocalist recites brisk rhythmic syllables ('tarita dhanna ta jhunu ta tarikita takita ta, de tom nam') over mridangam drum and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "01:08",
+      "end": "01:18",
+      "caption": "From the squat, they extend into mirrored side lunges on the floor with one arm raised overhead, hold the pose, and rise smoothly back to standing.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Extending opposite legs outward into mirrored low floor lunges while keeping brass pots balanced on their heads",
+        "Raising one arm straight overhead and extending the other outward while turning to face away from each other",
+        "Rising smoothly back to an upright stance between 00:14 and 00:18 while maintaining the overhead arm line"
+      ],
+      "audio_cues": "Vocalist continues rhythmic syllable patterns ('tattakita dhanna takita jhunu takita... de tom nam') with steady percussion and ankle bells",
+      "confidence": "high"
+    },
+    {
+      "start": "01:18",
+      "end": "01:25",
+      "caption": "Standing with wide arms, they turn to face the back, step in unison, and pivot forward to approach two round brass plates placed on the stage.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Standing side by side with both arms stretched horizontally at shoulder height",
+        "Pivoting together to face the back of the stage (00:20-00:22) while executing brisk alternating footwork",
+        "Turning back toward the front at 00:23 and stepping forward toward two round brass plates on the floor"
+      ],
+      "audio_cues": "Driving recitation of 'tarikita takita de tom nam' accompanied by crisp mridangam strokes and rhythmic ankle bells",
+      "confidence": "high"
+    },
+    {
+      "start": "01:25",
+      "end": "01:35",
+      "caption": "Each dancer steps carefully onto the raised rim of her brass plate. Balanced on the edges, they perform crisp, synchronized foot shifts to brisk vocal syllables.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Stepping onto the curved rims of two round brass plates at 00:26-00:27 while balancing brass pots overhead",
+        "Holding one arm extended horizontally and the other hand poised near the chest with thumb and index finger touching",
+        "Executing precise, alternating heel-and-toe weight shifts on the plate rims in tight unison"
+      ],
+      "audio_cues": "Vocalist recites repeating rhythmic phrases ('tarikita dhanna dhim... takita dhanna takadinnatom') backed by percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "01:35",
+      "end": "01:44",
+      "caption": "Extending both arms horizontally, they execute rapid footwork on the plate rims, pivot diagonally with sharp wrist flicks, and pause as the melody enters.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Stretching both arms straight out horizontally with palms flexed outward while stepping rapidly on the brass plate edges",
+        "Pivoting diagonally to the right at 00:39 with sharp upward wrist flicks",
+        "Close-up at 00:41-00:42 showing ankle bells and henna-painted feet balanced steadily on the plate rim, followed by a poised wide hold"
+      ],
+      "audio_cues": "Accelerating rhythmic syllables ('ta de dhi tom tom, tarikitatom tarikitatom tarikitatom ta') transitioning into an instrumental melody at 00:40",
+      "confidence": "high"
+    },
+    {
+      "start": "01:44",
+      "end": "02:00",
+      "caption": "Remaining balanced on the brass plates, they complete a full turn, alternate overhead arm frames with wide extensions, and finish with crisp hand accents to drum syllables.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Executing a full 360-degree turn on the rims of the brass plates between 00:45 and 00:47",
+        "Alternating curved overhead arm frames with wide horizontal extensions and crisp finger gestures",
+        "Concluding with sharp alternating hand and wrist accents near the chest while balanced steadily on the plates"
+      ],
+      "audio_cues": "Vocalist resumes brisk rhythmic syllables ('de tangitaka tarikitata... jham ta dhim tarikitata jham') over percussion and melodic accompaniment",
+      "confidence": "high"
+    }
+  ]
+}

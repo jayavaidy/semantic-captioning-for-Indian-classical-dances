@@ -1,0 +1,111 @@
+{
+  "dance_form_guess": "Manipuri",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "00:45",
+      "end": "00:52",
+      "caption": "Flanked by women in stiff cylindrical skirts, Krishna sways gently and reaches out to dab white powder onto the woman on his right.",
+      "character": "Lord Krishna and Gopis",
+      "narrative": "Krishna begins a festive spring celebration by applying fragrant paste or powder to one of the Gopis (milkmaids).",
+      "emotion": "Serenity and playful affection",
+      "visual_cues": [
+        "Dancer in saffron dhoti and peacock-feather crown swaying gently with tilted head and soft hand gestures",
+        "Krishna extending his right arm toward the left dancer at 00:05–00:06, releasing a small puff of white powder",
+        "Women in stiff mirror-worked cylindrical skirts (potloi) and translucent white veils swaying with subtle wrist rotations"
+      ],
+      "audio_cues": "A solo female vocalist sings a high, sustained melodic phrase ('Samaya ti jadi aane aada kelo khagore chandan') over soft cymbal chimes and a drone.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:52",
+      "end": "00:59",
+      "caption": "Krishna turns toward the left side of the stage, gliding smoothly with his hands held near his chest as the singer sustains a high note.",
+      "character": "Lord Krishna and Gopi",
+      "narrative": "Krishna moves across the stage to greet another Gopi waiting on the left.",
+      "emotion": "Grace and anticipation",
+      "visual_cues": [
+        "Krishna turning smoothly toward stage right and gliding across the floor with soft, controlled steps",
+        "Hands held together at chest height in a poised, gentle gesture",
+        "Calm, focused gaze directed toward the waiting dancer on the far left"
+      ],
+      "audio_cues": "The vocalist holds a long, soaring melodic note ('Aaa...') over light cymbals before starting the next phrase.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:59",
+      "end": "01:07",
+      "caption": "Meeting two women on the left, Krishna takes yellow colored powder and playfully tosses it toward them as brisk drumbeats begin.",
+      "character": "Lord Krishna and Gopis",
+      "narrative": "Krishna gathers handfuls of bright yellow powder from the Gopis and playfully splashes it on them as the music picks up speed.",
+      "emotion": "Playfulness and joy",
+      "visual_cues": [
+        "Krishna exchanging handfuls of yellow powder with two Gopis at 00:14–00:16",
+        "Krishna turning right and raising a fistful of yellow powder, extending his arm toward the Gopi beside him",
+        "Gopis swaying side to side in their cylindrical skirts with soft, undulating arm movements"
+      ],
+      "audio_cues": "Steady barrel drum (pung) beats and crisp hand cymbals enter at 00:16, establishing an upbeat rhythmic tempo.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:07",
+      "end": "01:16",
+      "caption": "Krishna gestures toward the center before the camera pans right to Radha and a companion swaying gracefully in their wide cylindrical skirts.",
+      "character": "Lord Krishna, Radha, and Gopi",
+      "narrative": "As the song celebrates Krishna playing with Radha and the Gopis, Radha and her companion dance gracefully on the right side of the stage.",
+      "emotion": "Joy and grace",
+      "visual_cues": [
+        "Krishna extending his hand holding yellow powder toward center-right before the camera pans",
+        "Radha in a white-and-green-trimmed cylindrical skirt and white veil swaying gently with rotating wrists",
+        "Soft head tilts and poised finger movements held near chest level"
+      ],
+      "audio_cues": "The vocalist sings 'Khelata Radha Shyam Gopi ni sange' (Radha and Shyam play together with the Gopis) over rhythmic drum and cymbal beats.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:16",
+      "end": "01:26",
+      "caption": "Radha and her companion turn in smooth, synchronized circles, rotating their wrists and tilting their heads to the steady beat of drums and cymbals.",
+      "character": "Radha and Gopi",
+      "narrative": "Radha and the Gopi dance together in gentle, flowing circles as part of the springtime celebration.",
+      "emotion": "Serenity and delight",
+      "visual_cues": [
+        "Synchronized circular turns in upright postures so the stiff cylindrical skirts glide smoothly",
+        "Delicate, continuous wrist rotations and cupped hand gestures at chest and shoulder height",
+        "Subtle side-to-side head tilts and serene facial expressions"
+      ],
+      "audio_cues": "The vocalist repeats 'Khelata Radha Shyam Gopi ni sange' accompanied by steady barrel drum and cymbal patterns.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:26",
+      "end": "01:38",
+      "caption": "Facing three women on the right, Radha mimes scooping and throwing colored powder in unison with them as they spin in place.",
+      "character": "Radha and Gopis",
+      "narrative": "Radha and the group of Gopis playfully throw colored powders (abir and gulaal) at one another during the festival.",
+      "emotion": "Festive merriment and camaraderie",
+      "visual_cues": [
+        "Wide shot showing Radha on the left facing three Gopis lined up on the right",
+        "Coordinated scooping and outward tossing hand gestures miming throwing colored powder",
+        "Full-body turns in place with colored petals and powder scattered across the stage floor"
+      ],
+      "audio_cues": "The vocalist sings 'Abir gulaal no maare jhuthe julli' (throwing colored powders abir and gulaal in playful groups) with lively drum and cymbal accents.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:38",
+      "end": "01:45",
+      "caption": "Krishna glides rapidly across the stage from left to right, scattering colored powder while Radha and the women spin in joyful celebration.",
+      "character": "Lord Krishna, Radha, and Gopis",
+      "narrative": "Krishna sweeps back through the group, tossing colored powder among Radha and the Gopis as they whirl in celebration.",
+      "emotion": "Exuberance and joy",
+      "visual_cues": [
+        "Krishna entering rapidly from stage right and gliding across center stage toward the left group",
+        "Krishna tossing colored powder and petals outward with brisk arm movements",
+        "Radha and the three Gopis spinning in unison in their cylindrical skirts"
+      ],
+      "audio_cues": "The vocalist reprises 'Abir gulaal no maare jhuthe julli, khelata Radha Shyam' over driving barrel drum and cymbal rhythms.",
+      "confidence": "high"
+    }
+  ]
+}

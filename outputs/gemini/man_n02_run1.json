@@ -1,0 +1,81 @@
+{
+  "dance_form_guess": "Manipuri",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "01:00",
+      "end": "01:08",
+      "caption": "Smiling warmly, the dancer glides forward with gentle wrist rotations and open-hand gestures. She portrays the joyful celebration of Radha and Krishna playing the spring festival of Holi.",
+      "character": "Narrator depicting Radha and Krishna",
+      "narrative": "Radha and Krishna joyfully celebrate the festival of Holi together.",
+      "emotion": "Joy and festive devotion",
+      "visual_cues": [
+        "Warm, gentle smile and tilted head while gazing toward the right",
+        "Smooth gliding steps with soft knee bends in a stiff cylindrical skirt",
+        "Graceful outward wrist rotations and open-palm gestures evoking the tossing of Holi colors"
+      ],
+      "audio_cues": "Female vocalist sings 'Aaj holi khele Mohan Radha gori' (Today Krishna plays Holi with fair Radha) over steady percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "01:08",
+      "end": "01:16",
+      "caption": "As the song repeats, the dancer steps gracefully and raises both hands beside her lips as if playing a flute, evoking Krishna joining Radha in the Holi festivities.",
+      "character": "Krishna (Mohan) and Radha",
+      "narrative": "Krishna plays his flute while celebrating Holi with Radha.",
+      "emotion": "Playful devotion and joy",
+      "visual_cues": [
+        "Holding both hands with delicate fingers to the right side of the lips in a flute-playing gesture",
+        "Gentle sideways head tilt and serene, affectionate smile",
+        "Soft swaying torso and measured lateral steps"
+      ],
+      "audio_cues": "Repeat of the vocal line 'Aaj holi khele Mohan Radha gori' accompanied by cymbals and barrel drum",
+      "confidence": "high"
+    },
+    {
+      "start": "01:16",
+      "end": "01:34",
+      "caption": "In a pure rhythmic dance interlude with no story, the dancer glides across the stage with sweeping arm arcs, fluid wrist circles, and smooth turns matching the sitar melody.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Lateral gliding footwork with soft, continuous knee bends",
+        "Circular wrist rotations and wide, curved arm sweeps overhead and across the torso",
+        "Smooth full-body turns causing the cylindrical skirt to sway evenly"
+      ],
+      "audio_cues": "Singing pauses for an instrumental interlude featuring ascending and descending sitar phrases over steady percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "01:34",
+      "end": "01:47",
+      "caption": "As singing resumes, the dancer shifts back to expressive storytelling. Open-palm gestures, gentle head tilts, and a serene gaze convey reverence and devotion toward the divine.",
+      "character": "Devotee / Narrator",
+      "narrative": "The dancer offers praise and devotion to Radha and Krishna.",
+      "emotion": "Reverence and devotion",
+      "visual_cues": [
+        "Outstretched arms with upturned, open palms in a gesture of offering and praise",
+        "Curving one hand near the shoulder while extending the other palm outward",
+        "Serene, uplifted gaze and gentle head tilts aligned with the vocal phrasing"
+      ],
+      "audio_cues": "Female vocalist sings devotional verses ('Rama pagite byomohari ho, sada srimatisho oina tan') with flowing melodic ornamentation",
+      "confidence": "medium"
+    },
+    {
+      "start": "01:47",
+      "end": "02:00",
+      "caption": "In a pure rhythmic closing section with no story, the dancer matches crisp footwork, sweeping arms, and a turn to vocalized drum syllables and resonant percussion.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Rhythmic side-to-side stepping synchronized with accented beats",
+        "Coordinated outward and inward arm sweeps ending with hands poised near the waist",
+        "Controlled full turn around 00:55 followed by a steady, balanced final stance"
+      ],
+      "audio_cues": "Vocalist recites rhythmic drum syllables ('dhin dhin dhong dhong, kiriti kiriti dha, drimi drim') accompanied by barrel drum beats",
+      "confidence": "high"
+    }
+  ]
+}

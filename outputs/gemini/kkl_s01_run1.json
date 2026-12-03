@@ -1,0 +1,96 @@
+{
+  "dance_form_guess": "Kathakali",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "04:00",
+      "end": "04:05",
+      "caption": "Two dancers in elaborate makeup and flared skirts perform behind a tall oil lamp. The green-faced dancer steps forward to begin speaking while the white-bearded figure yields.",
+      "character": "White-bearded king and green-faced emissary",
+      "narrative": "The white-bearded character finishes an opening gesture as the green-faced emissary steps forward to present a message.",
+      "emotion": "Poise and anticipation",
+      "visual_cues": [
+        "Left dancer in a white beard, red jacket, and large circular crown gesturing near his chest before stepping back",
+        "Right dancer in green facial makeup, blue jacket, and yellow flared skirt raising his right hand and stepping forward",
+        "Camera zooming in on the green-faced character behind a lit brass oil lamp"
+      ],
+      "audio_cues": "Male vocalists sing opening Malayalam lines accompanied by metallic hand cymbals",
+      "confidence": "medium"
+    },
+    {
+      "start": "04:05",
+      "end": "04:16",
+      "caption": "In a closer view, the green-faced character makes a calm, earnest appeal. He holds up five fingers and shapes a roof with his hands to signify five houses.",
+      "character": "Green-faced emissary",
+      "narrative": "The emissary begins his diplomatic plea, asking for at least five houses.",
+      "emotion": "Earnestness and respectful appeal",
+      "visual_cues": [
+        "Drawing hands to the chest and opening the right palm outward with a steady, focused gaze",
+        "Extending five spread fingers on one hand to indicate the number five",
+        "Bringing both hands together in a peaked shape to represent a house or dwelling"
+      ],
+      "audio_cues": "Male vocalists sing 'Panchageham enkilum' (Even five houses) with sustained melodic ornamentation and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "04:16",
+      "end": "04:31",
+      "caption": "Addressing the white-bearded king, the green-faced messenger repeats his plea with widened eyes. He gestures toward the king and signs five houses again as the king listens.",
+      "character": "Green-faced emissary and white-bearded king",
+      "narrative": "Turning toward the white-bearded king, the emissary reiterates the request for just five houses.",
+      "emotion": "Urgent persuasion",
+      "visual_cues": [
+        "Wide shot showing both performers facing toward the audience and each other",
+        "Green-faced character gesturing toward the white-bearded king on the left, then repeating the five-finger and house hand gestures (mudras)",
+        "Widened eyes and raised eyebrows emphasizing the appeal while the white-bearded king listens attentively"
+      ],
+      "audio_cues": "Vocalists repeat 'Panchageham athenkilum nripa' (Even if just five houses, O King) over steady cymbal beats",
+      "confidence": "high"
+    },
+    {
+      "start": "04:31",
+      "end": "04:44",
+      "caption": "With firm eyebrow movements and outstretched hands, the green-faced messenger acts out giving. He urges the king to grant at least five houses to the Pandavas.",
+      "character": "Green-faced emissary and white-bearded king",
+      "narrative": "The emissary specifies that these five houses must be granted to the Pandavas.",
+      "emotion": "Determination and insistence",
+      "visual_cues": [
+        "Bringing hands together at the chest and extending them outward toward the left in a gesture of giving",
+        "Repeating the outward offering gesture with decisive eyebrow and facial movements",
+        "White-bearded king standing calmly on the left with subtle hand movements as he takes in the demand"
+      ],
+      "audio_cues": "Vocalists sing 'Pandavarkku kodukkanam' (must be given to the Pandavas) twice with rhythmic cymbal accompaniment",
+      "confidence": "high"
+    },
+    {
+      "start": "04:44",
+      "end": "04:52",
+      "caption": "As singing pauses for brisk barrel drum beats, the white-bearded king sweeps his arms overhead and steps forward. He takes a commanding stance to deliver his reply.",
+      "character": "White-bearded king",
+      "narrative": "The white-bearded king steps forward into center stage to respond to the emissary's request.",
+      "emotion": "Authority and resolve",
+      "visual_cues": [
+        "White-bearded dancer sweeping both arms overhead in a stylized turn and advancing toward the center",
+        "Green-faced dancer stepping slightly back on the right to yield focus",
+        "White-bearded king holding a broad, commanding posture with one hand raised and the other extended outward"
+      ],
+      "audio_cues": "Vocal singing pauses for an energetic percussion interlude played on two barrel drums (chenda and maddalam) and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "04:52",
+      "end": "05:00",
+      "caption": "Turning toward the messenger, the white-bearded king shakes his hands in firm refusal, denying any claim. The green-faced character raises his palms in surprise and dismay.",
+      "character": "White-bearded king and green-faced emissary",
+      "narrative": "The king flatly rejects the plea, declaring they have not even the slightest claim, while the emissary reacts in dismay.",
+      "emotion": "Defiant refusal (king) and dismay (emissary)",
+      "visual_cues": [
+        "White-bearded king turning fully toward the right and shaking both hands in an emphatic gesture of denial and dismissal",
+        "Assertive forward lean and stern facial expression from the king",
+        "Green-faced emissary holding open palms up in front of his chest with raised eyebrows and an expression of shock"
+      ],
+      "audio_cues": "Vocalists resume singing 'Kinchanaadhikaaramum nahi...' (Not even the slightest right or claim...) backed by driving drums and cymbals",
+      "confidence": "high"
+    }
+  ]
+}

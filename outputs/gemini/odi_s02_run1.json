@@ -1,0 +1,124 @@
+{
+  "dance_form_guess": "Odissi",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:07",
+      "caption": "Portraying a devoted lover, the dancer rises from a kneeling prayer and waves away society's ridicule with sweeping, accepting gestures.",
+      "character": "Devoted lover (Radha)",
+      "narrative": "The heroine rises from prayer and declares that she does not care if public mockery destroys her.",
+      "emotion": "Fearless devotion and acceptance",
+      "visual_cues": [
+        "Starts kneeling with palms pressed together at chest height (anjali mudra) at 00:00",
+        "Rises to standing at 00:01–00:02 while shaking her head slightly and gesturing outward to dismiss onlookers",
+        "Places left hand over her chest at 00:04 and bends deeply sideways in a three-bend curve (tribhanga) with a downward-sweeping arm at 00:05–00:06"
+      ],
+      "audio_cues": "Female vocalist sings in Odia, 'Loka hasa re jibe jibi sari' ('Even if I perish from public ridicule'), over gentle percussion.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:07",
+      "end": "02:12",
+      "caption": "With a tender smile, she gazes at her imagined beloved and holds her hands together at her chest to express devotion.",
+      "character": "Devoted lover (Radha)",
+      "narrative": "She explains that having won her beloved as the companion of her life makes any worldly scorn worthwhile.",
+      "emotion": "Tenderness and deep affection",
+      "visual_cues": [
+        "Lifts her right hand in a delicate pinched gesture (hamsasya mudra) while gazing lovingly toward the side at 00:07–00:08",
+        "Brings both hands together at chest level in an affectionate cradling gesture from 00:09 to 00:12",
+        "Soft, radiant smile paired with gentle rhythmic swaying"
+      ],
+      "audio_cues": "Vocalist sings 'labhi tumbhaku pranabandhu kari' ('having attained you as the beloved of my life').",
+      "confidence": "high"
+    },
+    {
+      "start": "02:12",
+      "end": "02:18",
+      "caption": "During an instrumental melody, she opens her arms wide, bends deeply to the side, and flows through graceful circular transitions.",
+      "character": "Devoted lover (Radha)",
+      "narrative": "Between vocal lines, she expresses the quiet joy and emotional surrender of her devotion through lyrical movement.",
+      "emotion": "Joyful surrender and grace",
+      "visual_cues": [
+        "Opens both arms wide with an upward tilt of the chin at 00:13",
+        "Steps into a deep sideways bend at 00:14 with both hands extended together toward the left",
+        "Traces smooth overhead and chest-level circular arm arcs from 00:15 to 00:18"
+      ],
+      "audio_cues": "Instrumental interlude featuring bowed strings and harmonium over steady mardala drum beats and cymbals.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:18",
+      "end": "02:25",
+      "caption": "As the lyrics repeat, she holds her hands near her shoulder in affection and turns slowly in a full circle.",
+      "character": "Devoted lover (Radha)",
+      "narrative": "Reaffirming her bond, she cradles the thought of her beloved close to her heart as she turns gracefully.",
+      "emotion": "Serene love and devotion",
+      "visual_cues": [
+        "Leans sideways at 00:19–00:21 with hands held together near her left shoulder and a gentle gaze",
+        "Executes a slow, controlled full-circle turn from 00:21 to 00:24 while keeping her hands joined at her chest"
+      ],
+      "audio_cues": "The vocalist re-enters, repeating 'labhi tumbhaku pranabandhu kari' ('having attained you as my beloved').",
+      "confidence": "high"
+    },
+    {
+      "start": "02:25",
+      "end": "02:31",
+      "caption": "Gesturing toward onlookers and sweeping one arm low in a deep side bend, she shows fearless acceptance of public mockery.",
+      "character": "Devoted lover (Radha)",
+      "narrative": "She once again acknowledges society's laughter and accepts whatever consequences come from her devotion.",
+      "emotion": "Resolute acceptance",
+      "visual_cues": [
+        "Gestures outward toward the audience with subtle head tilts at 00:25–00:27",
+        "Raises her right hand near her forehead and sweeps her left arm downward in a deep side bend at 00:28–00:30"
+      ],
+      "audio_cues": "Vocalist sings 'loka hasa re jibe jibi sari' ('even if I perish from public ridicule').",
+      "confidence": "high"
+    },
+    {
+      "start": "02:31",
+      "end": "02:43",
+      "caption": "Covering her ears and shielding her head from imaginary flames, she acts out enduring painful slander and gossip for her love.",
+      "character": "Devoted lover (Radha)",
+      "narrative": "She describes being scorched by the fire of people's harsh gossip and blame, yet choosing to endure it.",
+      "emotion": "Distress tempered by resilience",
+      "visual_cues": [
+        "Brings both hands to her mouth in dismay at 00:33 and 00:39, then presses open palms over both ears at 00:34 and 00:40",
+        "Raises her right hand overhead with an upturned gaze at 00:35–00:36 to depict burning heat",
+        "Turns briskly at 00:37 before repeating the sequence and sweeping her arm across her chest at 00:41–00:42"
+      ],
+      "audio_cues": "Vocalist sings 'lasibi jebe pai ninda dau' twice ('even if I suffer in the fire of slander').",
+      "confidence": "high"
+    },
+    {
+      "start": "02:43",
+      "end": "02:54",
+      "caption": "Placing one hand on her heart and extending the other outward, she earnestly asks whether she has ever loved anyone else.",
+      "character": "Devoted lover (Radha)",
+      "narrative": "Addressing her beloved directly, she pleads that her heart has never belonged to anyone other than him.",
+      "emotion": "Earnest pleading and fidelity",
+      "visual_cues": [
+        "Holds her left hand flat over her heart while extending her right hand forward in an open questioning gesture at 00:44–00:48",
+        "Tilts her head with lifted eyebrows and an earnest expression",
+        "Turns slightly to the right and repeats the open-handed plea at 00:49–00:53 before softly joining her palms"
+      ],
+      "audio_cues": "Vocalist sings 'lagili apananku kehi au' twice ('have I devoted myself to anyone else besides you?').",
+      "confidence": "high"
+    },
+    {
+      "start": "02:54",
+      "end": "03:00",
+      "caption": "Lowering her gaze and drawing her hands close to her neck and chest, she expresses bashful modesty and quiet devotion.",
+      "character": "Devoted lover (Radha)",
+      "narrative": "Overcome with sudden shyness after confessing her undivided love, she turns bashfully inward.",
+      "emotion": "Bashful modesty (lajja)",
+      "visual_cues": [
+        "Draws her shoulders inward and touches her hand near her neck and chin at 00:55–00:57",
+        "Lowers her eyes sideways with a shy, gentle smile",
+        "Joins her palms together at chest height while stepping softly forward at 00:58–00:59"
+      ],
+      "audio_cues": "Vocalist sings 'laje mu gali ki sadhi' ('am I overcome with shyness/shame?') over gentle concluding percussion.",
+      "confidence": "high"
+    }
+  ]
+}

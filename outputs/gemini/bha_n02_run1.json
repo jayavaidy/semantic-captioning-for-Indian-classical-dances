@@ -1,0 +1,81 @@
+{
+  "dance_form_guess": "Bharatanatyam",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "01:00",
+      "end": "01:18",
+      "caption": "In a pure rhythmic dance with no story, the dancer holds a deep full squat with arms stretched wide. She turns her head side to side to rhythmic syllables.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Holding a deep full-squat posture (muzhumandi) facing forward",
+        "Extending both arms straight out horizontally at shoulder height with flat, open palms",
+        "Turning the head and shifting gaze smoothly from side to side in time with the beats"
+      ],
+      "audio_cues": "Solo female voice recites rhythmic syllables ('tam, kitataka tai, tat tai, kitataka tam' followed by repeating 'tat ta tai, tat tai tam') joined by crisp metallic cymbals at 00:07",
+      "confidence": "high"
+    },
+    {
+      "start": "01:18",
+      "end": "01:31",
+      "caption": "Remaining in the low squat, she dips toward each knee while sweeping one arm across her chest and back out. Her gaze tracks each hand movement to the beat.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Dipping the torso and knees first to the right (00:18-00:24) and then to the left (00:24-00:31) while staying low to the floor",
+        "Sweeping one hand inward toward the chest and back out twice while keeping the opposite arm extended horizontally",
+        "Following the moving hand with her eyes and head before returning to a symmetrical open-arm hold"
+      ],
+      "audio_cues": "Steady repetition of spoken rhythmic syllables ('tat ta tai, tat tai tam') paired with regular metallic cymbal strikes",
+      "confidence": "high"
+    },
+    {
+      "start": "01:31",
+      "end": "01:44",
+      "caption": "The dancer rocks side to side in the deep squat, flexing her wrists and shifting her gaze on every beat. She briefly rises onto one leg before dropping back down.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Continuous, brisk side-to-side rocking of the torso and knees in full squat",
+        "Sharp outward and upward wrist flexes with arms held wide at shoulder level",
+        "Quick head and eye shifts alternating left and right on each beat, punctuated by a brief single-leg lift at 00:41"
+      ],
+      "audio_cues": "Brisk, unvarying pulse of vocalized rhythmic syllables ('tat ta tai, tat tai tam') and metallic cymbal beats",
+      "confidence": "high"
+    },
+    {
+      "start": "01:44",
+      "end": "01:54",
+      "caption": "Rising into a standing half-squat, she performs brisk footwork, extends one leg onto the heel with diagonal arm reaches, and sweeps her arms overhead to crisp vocal rhythms.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Rising smoothly from the floor into a standing half-squat stance (aramandi)",
+        "Extending first the right leg and then the left leg forward onto the heel while reaching one arm diagonally down and the other high",
+        "Crisp rhythmic foot stamps paired with curved overhead arm sweeps"
+      ],
+      "audio_cues": "Transition to dynamic rhythmic syllable phrases ('tat tai tam, kitataka tai, tat tai, kitataka tam') accented by cymbals and ankle bells",
+      "confidence": "high"
+    },
+    {
+      "start": "01:54",
+      "end": "02:00",
+      "caption": "Continuing the standing rhythmic sequence, she stamps her feet in half-squat, brings her palms together at her chest, and sweeps both arms high overhead as the phrase ends.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Alternating side-to-side arm extensions and crisp footwork in standing half-squat",
+        "Bringing both palms together at the center of the chest at 00:58",
+        "Sweeping both arms smoothly overhead at 00:59 to conclude the rhythmic cadence"
+      ],
+      "audio_cues": "Closing rhythmic recitation ('kitataka tai, tat tai, kitataka tam') accompanied by cymbal strikes and ankle bells",
+      "confidence": "high"
+    }
+  ]
+}

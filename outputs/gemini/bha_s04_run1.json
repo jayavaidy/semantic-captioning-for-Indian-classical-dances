@@ -1,0 +1,111 @@
+{
+  "dance_form_guess": "Bharatanatyam",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "02:42",
+      "end": "02:51",
+      "caption": "Portraying a heroine sending word to her beloved, the dancer holds a poised hand gesture at her chest with a warm, knowing smile as the vocalist sings softly.",
+      "character": "Heroine (Nayika)",
+      "narrative": "The heroine prepares to send a message to her beloved Lord.",
+      "emotion": "Affectionate poise and anticipation",
+      "visual_cues": [
+        "Wearing a maroon-and-gold pleated silk saree, waist belt, temple jewelry, and jasmine flowers in her hair bun",
+        "Holding her left hand flat with palm upward at chest level and resting her right hand above it with thumb and index finger joined (hamsasya mudra)",
+        "Tilting her head gently with a warm, knowing smile and focused gaze"
+      ],
+      "audio_cues": "Male vocalist sings slow, ornamented Telugu lyrics ('...maane saamiki', referring to the Lord/beloved) accompanied solely by a sustained tanpura drone",
+      "confidence": "high"
+    },
+    {
+      "start": "02:51",
+      "end": "02:57",
+      "caption": "Bringing her hands to her mouth and opening them outward, the heroine leans forward with earnest eyes, acting out sending an urgent message to her beloved.",
+      "character": "Heroine (Nayika)",
+      "narrative": "The heroine urges her confidante to convey her message to her beloved.",
+      "emotion": "Earnest persuasion",
+      "visual_cues": [
+        "Drawing both hands up near her mouth and chin at 00:09-00:10",
+        "Opening both upturned hands outward (alapadma mudra) toward the viewer while leaning slightly forward (00:11-00:14)",
+        "Widened eyes, raised eyebrows, and an expressive, pleading smile"
+      ],
+      "audio_cues": "Male vocalist sings 'telipi...' (having informed / told) with flowing Carnatic melodic ornamentation over the drone",
+      "confidence": "high"
+    },
+    {
+      "start": "02:57",
+      "end": "03:05",
+      "caption": "Raising both hands high and shaping a circle with her fingers, she gazes upward to depict the sun, indicating that action must happen while daylight remains.",
+      "character": "Heroine (Nayika)",
+      "narrative": "The heroine points to the sun in the sky, specifying that her message should be delivered while daylight still remains.",
+      "emotion": "Urgency and focus",
+      "visual_cues": [
+        "Lifting both arms high toward the upper right and forming a circular shape with her fingers (00:16-00:19) to signify the sun",
+        "Gazing intently upward toward her raised hands with furrowed brows",
+        "Gradually lowering her hands slightly (00:20-00:22) to indicate the passage of daylight"
+      ],
+      "audio_cues": "Male vocalist sings 'proddundagaane...' (while there is still daylight / before sunset) with sustained melodic glides",
+      "confidence": "high"
+    },
+    {
+      "start": "03:05",
+      "end": "03:11",
+      "caption": "Leaning forward, she places one thumb and index finger together above her flat opposite palm to form a delicate lamp flame, gazing at it with tender focus.",
+      "character": "Heroine (Nayika)",
+      "narrative": "The heroine depicts a lit oil lamp, asking that it be brought for her beloved.",
+      "emotion": "Tender focus and devotion",
+      "visual_cues": [
+        "Bending forward gently at the waist while holding her left palm flat as a lamp base",
+        "Joining her right thumb and index finger with the other three fingers raised (hamsasya mudra) above her left palm to represent a flame (00:25-00:28)",
+        "Gazing steadily down at the imagined flame with a soft, concentrated expression"
+      ],
+      "audio_cues": "Male vocalist sings 'deepamu...' (the lamp) over the continuous tanpura drone",
+      "confidence": "high"
+    },
+    {
+      "start": "03:11",
+      "end": "03:19",
+      "caption": "Holding the lamp gesture, the heroine straightens slightly and smiles brightly, expressing hopeful anticipation as the singer repeats the plea to bring the lamp to her beloved.",
+      "character": "Heroine (Nayika)",
+      "narrative": "The heroine reiterates her request for the lamp to be brought to her Lord, smiling in hopeful anticipation.",
+      "emotion": "Hopeful anticipation and affection",
+      "visual_cues": [
+        "Maintaining the lamp hand gesture (hamsasya over flat left palm) while shifting slightly to her right",
+        "Transitioning from serious focus (00:29-00:33) to a bright, inviting smile and lifted gaze (00:34-00:37)",
+        "Subtle head tilts aligned with the melodic phrasing"
+      ],
+      "audio_cues": "Male vocalist sings '...demmane saamiki...' (tell the Lord/beloved to bring it) with expressive vocal nuances",
+      "confidence": "high"
+    },
+    {
+      "start": "03:19",
+      "end": "03:32",
+      "caption": "Suddenly dismayed as the singer cries out in distress, the heroine presses a hand to her forehead and tilts her head back with closed eyes, overcome by helplessness.",
+      "character": "Heroine (Nayika)",
+      "narrative": "Overwhelmed by a sudden realization or obstacle, the heroine cries out in dismay and clutches her brow.",
+      "emotion": "Sudden dismay and helplessness",
+      "visual_cues": [
+        "Abrupt drop of her smile at 00:37-00:38 paired with a sharp sweep of her right hand across her body",
+        "Pressing her left hand flat against her forehead and tilting her head back with closed eyes (00:39-00:50)",
+        "Holding her right hand across her waist with knitted brows and a pained expression"
+      ],
+      "audio_cues": "Male vocalist sings a poignant, drawn-out exclamation 'ayyayyo... megataa...' (oh no! / alas!) over the drone",
+      "confidence": "high"
+    },
+    {
+      "start": "03:32",
+      "end": "03:42",
+      "caption": "Opening her eyes in worry, she slowly lowers her hand from her forehead past her cheek to her chest, gazing outward with anxious, lingering distress.",
+      "character": "Heroine (Nayika)",
+      "narrative": "Struggling with worry and sorrow, the heroine lowers her hand from her brow and looks out in anxious distress.",
+      "emotion": "Anxiety and lingering sorrow",
+      "visual_cues": [
+        "Slowly tilting her head forward and opening her eyes with a troubled, worried gaze (00:52-00:55)",
+        "Sliding her left hand down from her forehead past her cheek (00:56-00:57) toward her upper chest (00:58-01:00)",
+        "Wide, anxious eyes and slightly parted lips as she looks outward"
+      ],
+      "audio_cues": "Male vocalist sustains a long, sorrowful melodic glide ('...aaa... yaane...') accompanied only by the tanpura drone",
+      "confidence": "high"
+    }
+  ]
+}

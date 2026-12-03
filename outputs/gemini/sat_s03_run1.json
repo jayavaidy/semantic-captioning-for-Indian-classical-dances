@@ -1,0 +1,96 @@
+{
+  "dance_form_guess": "Sattriya",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "00:45",
+      "end": "00:53",
+      "caption": "The dancer establishes a calm, devotional presence, swaying gently and turning in a circle to introduce the prayer.",
+      "character": "Devotee",
+      "narrative": "The dancer prepares to offer a devotional invocation to Lord Krishna during the musical prelude.",
+      "emotion": "Serenity and devotion",
+      "visual_cues": [
+        "Grounded bent-knee stance with hands held at chest level",
+        "Gentle side-to-side head tilts with calm, focused gaze",
+        "Smooth full-body turn with arms extended outward, ending with one hand raised high"
+      ],
+      "audio_cues": "A male vocalist sustains a long, melodic vocal note without words over a steady drone.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:53",
+      "end": "01:03",
+      "caption": "As the singer invokes Lord Krishna, the dancer mimes playing his flute and turns gracefully in praise.",
+      "character": "Lord Krishna",
+      "narrative": "The lyrics praise Krishna as the son of Vasudeva, and the dancer illustrates his iconic flute-playing form.",
+      "emotion": "Reverence and joy",
+      "visual_cues": [
+        "Both hands held to the right side with fingers poised as if playing a flute",
+        "Deep knee bend while gazing softly toward the flute gesture",
+        "Spinning turn with arms raised overhead followed by an upward gaze"
+      ],
+      "audio_cues": "Male vocalist sings 'Shri Krishnaya Vasudevaya' (salutations to Krishna, son of Vasudeva).",
+      "confidence": "high"
+    },
+    {
+      "start": "01:03",
+      "end": "01:14",
+      "caption": "Honoring Krishna as the beloved son of Devaki, the dancer kneels softly on the stage with tender, downward gaze.",
+      "character": "Devotee",
+      "narrative": "The verse honors Krishna's mother, Devaki, expressed through a humble kneeling posture and gentle, nurturing gestures.",
+      "emotion": "Tenderness and humility",
+      "visual_cues": [
+        "Hands circling inward toward the heart before descending to the floor",
+        "Kneeling posture with hands curved gently near the lap",
+        "Lowered eyes and soft facial expression while slowly rising back up"
+      ],
+      "audio_cues": "Male vocalist sings 'Devaki Nandanaya cha' (and the beloved son of Devaki) with a descending melody.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:14",
+      "end": "01:30",
+      "caption": "The dancer depicts the youthful cowherd prince Govinda through sweeping arm movements, poised turns, and expressive hand gestures.",
+      "character": "Lord Krishna",
+      "narrative": "The song praises Krishna as the young cowherd prince of Nanda and Govinda, accompanied by celebratory gestures.",
+      "emotion": "Affection and admiration",
+      "visual_cues": [
+        "Right hand raised near the crown of the head while the left arm extends outward",
+        "Graceful turn in a bent-knee stance with a warm smile",
+        "Arms sweeping across the torso and wrists crossing near the chest"
+      ],
+      "audio_cues": "Male vocalist chants 'Nanda Gopa Kumaraya Govindaya' (to the young cowherd prince of Nanda, Govinda).",
+      "confidence": "high"
+    },
+    {
+      "start": "01:30",
+      "end": "01:39",
+      "caption": "She sweeps both arms overhead and brings her palms together at her chest in a humble bow of devotion.",
+      "character": "Devotee",
+      "narrative": "The dancer offers a direct salutation and prayer of surrender to Krishna.",
+      "emotion": "Humility and reverence",
+      "visual_cues": [
+        "Expansive upward sweep of both arms above the head",
+        "Palms pressed together in a prayer gesture (Anjali mudra) lowering to the chest",
+        "Slight forward bow of the head with eyes cast downward"
+      ],
+      "audio_cues": "Male vocalist sings 'Namo Namah' (I bow to you in salutation).",
+      "confidence": "high"
+    },
+    {
+      "start": "01:39",
+      "end": "01:45",
+      "caption": "Opening one hand like a blooming lotus, she returns her palms to prayer position and steps gently aside.",
+      "character": "Devotee",
+      "narrative": "Beginning a new verse of praise, the dancer symbolizes a lotus offering before resuming a reverent bow.",
+      "emotion": "Devotion and serenity",
+      "visual_cues": [
+        "Right arm lifting upward with an open, blooming hand gesture while gazing up",
+        "Palms returning together at chest level in prayer position",
+        "Gentle lateral steps to the right with a bowed head"
+      ],
+      "audio_cues": "Male vocalist begins the next line, singing 'Namah Pankaja...' (salutations to the lotus-eyed one).",
+      "confidence": "high"
+    }
+  ]
+}

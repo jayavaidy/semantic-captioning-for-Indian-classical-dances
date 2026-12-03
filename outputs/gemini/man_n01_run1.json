@@ -1,0 +1,81 @@
+{
+  "dance_form_guess": "Manipuri",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:12",
+      "caption": "In a pure rhythmic dance with no story, two drummers bounce on bent knees and raise one arm in unison. Guests briefly walk past the central plant altar.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Two drummers bouncing in place with bent knees while playing double-headed barrel drums",
+        "Raising one arm high above the head in alternating rhythmic cycles",
+        "Attendees walking across the foreground and bowing near the central sacred plant"
+      ],
+      "audio_cues": "Steady, resonant barrel drum beats accompanied by rhythmic group chanting and small cymbal chimes",
+      "confidence": "high"
+    },
+    {
+      "start": "02:12",
+      "end": "02:27",
+      "caption": "The two drummers execute synchronized high arm sweeps, deep torso dips, and accelerating drum rolls. They end this rhythmic phrase together with a sharp upward hand gesture.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Synchronized wide upward sweeps of the right arm by both drummers",
+        "Forward torso dips paired with rapid alternating drum strokes",
+        "Simultaneous raised open right-hand gesture held at the end of the phrase"
+      ],
+      "audio_cues": "Accelerating drum rolls and cymbal accents culminating in a loud vocal exclamation at 00:26",
+      "confidence": "high"
+    },
+    {
+      "start": "02:27",
+      "end": "02:38",
+      "caption": "Following a camera cut, a turbaned dancer plays large tasseled cymbals with steady, swaying steps. The two drummers maintain a brisk, steady rhythmic accompaniment.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Reverse camera angle showing the turbaned cymbal dancer facing the two drummers",
+        "Swaying weight shifts and controlled arm swings with tasseled cymbals",
+        "Subtle side-to-side stepping by the drummers as they keep time"
+      ],
+      "audio_cues": "Crisp metallic cymbal strikes layered over brisk, driving barrel drum patterns and a brief vocal cue at 00:37",
+      "confidence": "high"
+    },
+    {
+      "start": "02:38",
+      "end": "02:53",
+      "caption": "The cymbal dancer accelerates into vigorous, high-stepping hops and turns. He clashes the tasseled cymbals in sharp accents matched to rapid drum patterns.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "High single-leg knee lifts, hops, and pivoted turns by the cymbal dancer",
+        "Wide, forceful swinging of the cymbals with long dark tassels flying outward",
+        "Drummers leaning into faster, interlocking rhythmic strokes"
+      ],
+      "audio_cues": "Rapid, syncopated cymbal clashes locked into a fast, energetic drum rhythm",
+      "confidence": "high"
+    },
+    {
+      "start": "02:53",
+      "end": "03:00",
+      "caption": "As the tempo slows, the cymbal dancer kneels smoothly before the plant altar. He plays measured cymbal strokes alongside a gentle closing drum cadence.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Gradual deceleration of footwork leading into a controlled kneel on the floor",
+        "Small, deliberate cymbal strikes held close to the body while facing the plant altar",
+        "Drummers leaning forward with softer, slower hand strokes"
+      ],
+      "audio_cues": "Decelerating, softer drum beats and spaced cymbal chimes forming a calm cadence",
+      "confidence": "high"
+    }
+  ]
+}

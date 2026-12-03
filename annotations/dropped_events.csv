@@ -1,0 +1,14 @@
+video_key,event_id,start,end,character,visible_action,interpretation,alternatives,evidence,expert_confidence
+bha_s01,E1,0:35,0:37,dancer,hand movements imitating a fish or water,depicts a fish or a body of water,,gesture only,medium
+bha_s01,E2,0:50,0:54,dancer,"looks around, searching",searching for someone,,gesture only,medium
+sat_s01,E1,1:35,2:04,Krishna,mimes holding a flute,depicts Krishna; the song tells Krishna's story,depicts Krishna with his flute,lyrics (translated) and gesture,high
+sat_s01,E2,2:05,2:20,devotee,brings hands near the ears,it is sweet to hear Krishna's story,listening; hearing Krishna's story,lyrics and gesture,medium
+kat_s05,E1,0:20,0:40,young woman,talks and laughs as if with friends,chats and laughs with her friends,,gesture,medium
+kat_s05,E2,0:40,1:20,young woman,"serious expression, narrating gestures",tells her friends about something serious that happened,,gesture,medium
+kat_s01,E1,0:00,1:00,devotee,"touches someone's feet, mimes lighting lamps and making offerings",worships Krishna with a puja,prays to Krishna,gesture,high
+bha_s04,E1,1:40,1:55,dancer,calls out to someone and points at the sky,calls upon someone; points to the sky,,gesture,medium
+bha_s04,E2,2:10,2:20,dancer,mimes lighting a lamp,lights a lamp,,gesture,medium
+bha_s05,E1,0:00,0:25,dancer,removes the jewellery she is wearing,takes off her jewels,,gesture,medium
+bha_s05,E2,0:25,1:00,dancer,"listens, opens a door, looks disappointed",someone arrives at the door and she is disappointed by what they are doing,,gesture,medium
+kat_s04,E1,0:00,0:20,young woman,"listens, as if to music",hears someone playing music,,gesture,medium
+kat_s04,E2,0:20,1:00,young woman,"finds someone, playful chasing back and forth, pleading",plays tag with the musician and asks him to let her go and stop teasing her,playful teasing,gesture,medium

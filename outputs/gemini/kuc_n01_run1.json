@@ -1,0 +1,111 @@
+{
+  "dance_form_guess": "Bharatanatyam",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "03:00",
+      "end": "03:04",
+      "caption": "In a pure rhythmic dance with no story, five dancers sweep their arms overhead and downward in unison while bending their knees, then extend their arms horizontally.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Five dancers in matching pleated silk sarees moving in tight unison",
+        "Sweeping both arms overhead and bending the torso and knees downward toward the floor",
+        "Drawing hands across the chest and extending both arms straight out horizontally at shoulder height"
+      ],
+      "audio_cues": "Male vocalist sings rhythmic Tillana syllables ('tittillana tillana ta dhim dhim...') accompanied by mridangam barrel drum and metallic cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "03:04",
+      "end": "03:11",
+      "caption": "Holding their arms stretched wide at shoulder height in a half-squat, the dancers execute crisp side-to-side footwork and sharp, synchronized head turns on every beat.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Holding a steady half-squat stance (aramandi) with arms extended horizontally and flat, open palms (pataka mudra)",
+        "Brisk alternating heel-and-toe foot taps causing the pleated saree fans to sway rhythmically",
+        "Sharp, coordinated turns of the head and gaze from left to right on each rhythmic accent"
+      ],
+      "audio_cues": "Vocalist continues rhythmic syllables ('...tanana dirana dhirani, ta na dhirana dhirana...') over steady mridangam beats, cymbals, and ankle bells",
+      "confidence": "high"
+    },
+    {
+      "start": "03:11",
+      "end": "03:19",
+      "caption": "The dancers drop their hands and sweep both arms into a curved arch overhead. They hold this frame while shifting their weight and tilting their heads rhythmically.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Lowering both hands and sweeping the arms outward and upward in wide arcs",
+        "Framing the head with curved arms and fingertips meeting overhead",
+        "Subtle rhythmic weight shifts and coordinated side-to-side head tilts in half-squat"
+      ],
+      "audio_cues": "Musical phrase repeats 'tittillana tillana ta dhim dhim tanana dirana dhirani' with crisp percussion accents",
+      "confidence": "high"
+    },
+    {
+      "start": "03:19",
+      "end": "03:26",
+      "caption": "Opening their arms wide again, the dancers alternate high upward reaches with brisk lateral steps. They conclude the rhythmic phrase with a quick, synchronized full turn.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Alternating high upward reaches of one arm while extending the opposite arm horizontally",
+        "Lifting the gaze toward each raised hand during crisp lateral steps",
+        "Executing a rapid, unified 360-degree turn across the stage at 00:25-00:26"
+      ],
+      "audio_cues": "Energetic repetition of Tillana syllables ('tittillana tillana ta dhim dhim...') punctuated by mridangam strokes and ankle bells",
+      "confidence": "high"
+    },
+    {
+      "start": "03:26",
+      "end": "03:35",
+      "caption": "Facing forward after the turn, they transition into gentler foot taps and sways, resting one hand on the hip while extending the other arm diagonally downward.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Light alternating front-and-back foot taps with soft upper-body sways",
+        "Resting the left hand firmly on the waist while extending the right arm diagonally downward with an open palm",
+        "Bending forward briefly at 00:34 to prepare for the next rhythmic sequence"
+      ],
+      "audio_cues": "Softer, melodic phrasing of 'tanana dirana dhirani, ta na dhirana dhirana' with lighter percussion accompaniment",
+      "confidence": "high"
+    },
+    {
+      "start": "03:35",
+      "end": "03:52",
+      "caption": "Dropping into a deeper half-squat, the dancers perform vigorous foot stamping, alternating knee lifts, and sharp geometric hand gestures near their chests in tight unison.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Deepening the half-squat posture (aramandi) while vigorously stamping feet to the beat",
+        "Brisk alternating single-leg knee lifts paired with sharp torso angles",
+        "Crisp geometric wrist rotations and finger gestures (katakamukha and tripataka mudras) held near the chest and shoulders"
+      ],
+      "audio_cues": "Driving, high-energy repetition of 'tittillana tillana ta dhim dhim tanana dirana dhirani' layered with loud mridangam strokes, cymbals, and rhythmic ankle bells",
+      "confidence": "high"
+    },
+    {
+      "start": "03:52",
+      "end": "04:00",
+      "caption": "The dancers pivot together to face away from the audience, turn back to resume brisk footwork, and finish in a poised diagonal pose with one arm raised.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Simultaneous pivot at 00:53 so all five dancers face the back of the stage while stepping rhythmically",
+        "Turning back toward the front at 00:56 and resuming rapid footwork with hands poised at the chest",
+        "Angling the torso diagonally left at 00:59 with the right arm raised high and left arm extended downward"
+      ],
+      "audio_cues": "Climactic repetition of 'tittillana tillana ta dhim dhim...' backed by rapid mridangam beats, cymbals, and ankle bells",
+      "confidence": "high"
+    }
+  ]
+}

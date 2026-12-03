@@ -1,0 +1,96 @@
+{
+  "dance_form_guess": "Odissi",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:05",
+      "caption": "In a pure rhythmic dance with no story, the dancer smoothly opens her arms from her chin into wide overhead arcs, gazing upward with a serene smile.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Starting in a medium close-up with elbows raised and fingertips touching near the chin",
+        "Opening both arms smoothly outward and upward into curved overhead arcs",
+        "Lifting the chin and gaze toward the raised right hand with a calm, serene smile"
+      ],
+      "audio_cues": "Male vocalist sings a sustained introductory melodic note ('Aaaa...') accompanied by resonant barrel drum (mardala) strokes and metallic cymbal chimes",
+      "confidence": "high"
+    },
+    {
+      "start": "02:05",
+      "end": "02:15",
+      "caption": "Framed in a full-body shot, she holds a curved S-shaped stance, raises both arms overhead with upturned palms, and sweeps them wide to shoulder height.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Holding a three-bend S-curved Odissi posture (tribhanga) with weight shifted to one hip and one foot crossed",
+        "Bringing both hands in front of the face and lifting both arms straight overhead with upturned palms (00:10-00:11)",
+        "Lowering both arms smoothly outward to shoulder height while facing forward with a warm smile"
+      ],
+      "audio_cues": "Male vocalist sings Sanskrit words naming the spring raga ('Matangi Vasanta ragaha') over steady barrel drum beats and cymbal chimes",
+      "confidence": "high"
+    },
+    {
+      "start": "02:15",
+      "end": "02:22",
+      "caption": "In a closer view, she weaves delicate finger gestures near her chest and opens her right palm upward beside her shoulder, holding a bright, poised smile.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Medium close-up highlighting intricate wrist rotations and delicate hand gestures (mudras) in front of the chest",
+        "Opening the right hand upward near shoulder height while keeping the left hand poised at chest level",
+        "Subtle head tilt and bright, steady facial expression"
+      ],
+      "audio_cues": "Vocal singing pauses for an instrumental percussion bridge featuring steady barrel drum patterns and crisp metallic cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:22",
+      "end": "02:36",
+      "caption": "Matching the rising and falling musical notes, she leans into a deep curved posture, extends one arm diagonally downward, and brings her hands gracefully near her hip.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Leaning the torso into a deep side deflection (tribhanga) to the right",
+        "Extending the right arm diagonally downward with delicate finger positions while holding the left arm bent upward",
+        "Drawing both hands together near the right hip in a poised mudra at 00:29 before returning to the extended side curve"
+      ],
+      "audio_cues": "Male vocalist sings ascending and descending Indian solfège notes ('Sa Ma Ga Ma Dha Ni Sa, Sa Ni Dha Ma Ga Re Sa') over steady percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "02:36",
+      "end": "02:44",
+      "caption": "To fast spoken drum syllables, she performs brisk turns, rhythmic footwork, and sweeping arm arcs, landing in a sculpted pose with both hands on her hips.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Wide full-body view of brisk pivots, stepping footwork, and sweeping arm movements across the stage",
+        "Stopping cleanly at 00:44 in a sculpted S-curved stance with both hands resting firmly on the hips",
+        "Extending the right foot forward on its heel with ankle bells visible"
+      ],
+      "audio_cues": "Vocalist recites crisp rhythmic drum syllables ('taka dhikita dha' repeated three times) accented by sharp barrel drum strokes and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:44",
+      "end": "03:00",
+      "caption": "Holding hands on hips and one heel forward, she executes subtle side-to-side neck glides and light foot taps matched to repeating rhythmic syllables.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Maintaining the static hip-hand S-curved pose with the right heel extended forward",
+        "Medium close-up (00:52-00:57) showing precise horizontal side-to-side neck glides (sundari) while keeping the shoulders still",
+        "Light, rhythmic foot taps and subtle eye shifts timed to the recurring beat"
+      ],
+      "audio_cues": "Male vocalist sings repeating melodic rhythmic syllables ('jham tari ta jhena ta') accompanied by steady barrel drum beats and metallic cymbals",
+      "confidence": "high"
+    }
+  ]
+}

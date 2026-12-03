@@ -1,0 +1,81 @@
+{
+  "dance_form_guess": "Manipuri",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "01:00",
+      "end": "01:05",
+      "caption": "The dancer slowly rises from a low crouch into a poised, upright stance. Gentle upward hand gestures and a respectful salute introduce the character.",
+      "character": "Military commander (Senapati)",
+      "narrative": "The character emerges and establishes a dignified presence before beginning the story.",
+      "emotion": "Reverence and poise",
+      "visual_cues": [
+        "Rising smoothly from a low kneeling crouch on the floor",
+        "Curving the right hand above the head while holding the left hand near the chest",
+        "Tilting the head upward and bringing both hands together near the shoulder in a salute"
+      ],
+      "audio_cues": "Sustained, soaring female vocal introduction (alap) accompanied by soft cymbal chimes",
+      "confidence": "medium"
+    },
+    {
+      "start": "01:05",
+      "end": "01:15",
+      "caption": "Portraying an army commander, the dancer steps forward with broad, authoritative arm sweeps. Upright posture and steady gaze convey leadership and readiness.",
+      "character": "Military commander (Senapati)",
+      "narrative": "The commander steps forward and asserts authority and command.",
+      "emotion": "Pride and authority",
+      "visual_cues": [
+        "Lifted chest, raised chin, and direct forward gaze",
+        "Stepping forward and side-to-side with bent knees in a steady, measured gait",
+        "Sweeping both hands across the body with palms angled outward and drawing the right hand firmly to the chest"
+      ],
+      "audio_cues": "Female vocalist sings 'Senapati oiraduna' (acting as the army commander) over steady percussion beats",
+      "confidence": "high"
+    },
+    {
+      "start": "01:15",
+      "end": "01:27",
+      "caption": "The commander turns to survey the surroundings and advances with flowing, determined arm movements. The sequence ends in a sharp, resolute sideways pose.",
+      "character": "Military commander (Senapati)",
+      "narrative": "The commander scans the area and marches onward with purpose.",
+      "emotion": "Determination and vigilance",
+      "visual_cues": [
+        "Full turn with arms extended wide to scan the space",
+        "Leaning forward with outstretched hands and focused gaze",
+        "Advancing toward the front with undulating wrist and arm movements before holding a sideways pose with one palm raised"
+      ],
+      "audio_cues": "Vocalist continues singing melodic phrases ('lenga gling... lan khongi simsaridira') ending on a held vocal note",
+      "confidence": "medium"
+    },
+    {
+      "start": "01:27",
+      "end": "01:47",
+      "caption": "In a pure rhythmic dance section with no story, the dancer performs brisk footwork, sweeping arm arcs, and tight spins matched to accelerating drumbeats.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Rapid alternating lateral footwork with bent knees",
+        "Fluid, curved arm sweeps across the torso and a deep knee bend",
+        "Fast, tight full-body spins timed to rhythmic accents"
+      ],
+      "audio_cues": "Singing pauses; solo barrel drum and small cymbals play crisp, accelerating rhythmic patterns",
+      "confidence": "high"
+    },
+    {
+      "start": "01:47",
+      "end": "02:00",
+      "caption": "The mood turns quiet and cautious as the character creeps forward with slow, silent steps. Outstretched palms and wary glances signal stealth and careful listening.",
+      "character": "Military commander (Senapati)",
+      "narrative": "The character moves stealthily in silence, trying not to make a sound while checking for danger.",
+      "emotion": "Caution and suspense",
+      "visual_cues": [
+        "Slow, deliberate, low-to-the-ground tiptoeing steps",
+        "Left arm extended forward with a flat downward palm signaling silence while the right hand is tucked near the chest",
+        "Eyes darting warily from side to side and head tilted as if listening closely"
+      ],
+      "audio_cues": "Soft, hushed female vocals sing 'lonna lonna, tumin tumin' (secretly, silently) over sparse, gentle percussion",
+      "confidence": "high"
+    }
+  ]
+}

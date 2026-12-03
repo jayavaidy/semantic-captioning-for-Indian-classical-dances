@@ -1,0 +1,96 @@
+{
+  "dance_form_guess": "Odissi",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "03:00",
+      "end": "03:05",
+      "caption": "Describing Lord Krishna, the dancer gestures along her attire and traces a long garland down her chest to depict his yellow robes and flower garland.",
+      "character": "Devotee / Narrator describing Krishna",
+      "narrative": "The narrator describes Krishna dressed in yellow garments and adorned with a garland of forest flowers.",
+      "emotion": "Affectionate devotion",
+      "visual_cues": [
+        "Holding the right hand raised with delicate finger mudras while gazing sideways",
+        "Touching both hands near the waist and sweeping down the saree pleats to signify garments",
+        "Tracing both hands down the center of the chest to represent a long garland"
+      ],
+      "audio_cues": "Male vocalist sings Sanskrit lyrics '...ta vasana vanamali' (yellow-robed, wearing a forest garland) accompanied by barrel drum and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "03:05",
+      "end": "03:12",
+      "caption": "Holding a graceful curved pose with delicate finger gestures, she sways gently and smiles warmly, evoking Krishna's charming presence as the vocal melody sustains.",
+      "character": "Devotee / Narrator describing Krishna",
+      "narrative": "The narrator lingers admiringly on the image of Krishna's divine charm.",
+      "emotion": "Serene admiration and joy",
+      "visual_cues": [
+        "Holding a three-bend S-curved stance (tribhanga) with the right arm extended forward and left hand poised near the shoulder",
+        "Delicate finger gestures with thumb and index finger joined",
+        "Subtle side-to-side head tilts and a warm, steady smile"
+      ],
+      "audio_cues": "Male vocalist sustains the melodic ending of 'vanamali...' over steady barrel drum beats and metallic cymbal chimes",
+      "confidence": "high"
+    },
+    {
+      "start": "03:12",
+      "end": "03:22",
+      "caption": "Kneeling onto the floor, the dancer reaches upward and gently strokes her arms and chest, acting out anointing Krishna's dark-blue body with fragrant sandalwood paste.",
+      "character": "Devotee / Narrator describing Krishna",
+      "narrative": "Kneeling down, the narrator depicts Krishna's dark-blue body smeared with cooling sandalwood paste.",
+      "emotion": "Tender reverence",
+      "visual_cues": [
+        "Lowering smoothly onto her knees on the floor at 00:12-00:14",
+        "Reaching both hands upward with an uplifted, affectionate gaze (00:17-00:19)",
+        "Sweeping her hands gently along her arms and chest to mime applying sandalwood paste"
+      ],
+      "audio_cues": "Male vocalist sings 'Chandana charchita nilakalevara' (dark-blue body anointed with sandalwood paste) with percussion accompaniment",
+      "confidence": "high"
+    },
+    {
+      "start": "03:22",
+      "end": "03:34",
+      "caption": "Still kneeling, she joins her palms in prayer before rising gracefully to her feet. Standing again, she sweeps her hands down her torso in devotion.",
+      "character": "Devotee / Narrator describing Krishna",
+      "narrative": "The narrator offers a prayer of devotion while kneeling, then rises to continue praising Krishna's form.",
+      "emotion": "Reverence and devotion",
+      "visual_cues": [
+        "Pressing both palms together in prayer (Anjali mudra) at chest level while kneeling (00:24) with a radiant smile",
+        "Sweeping both arms overhead while rising smoothly back to standing (00:27-00:29)",
+        "Drawing one hand to her chest and sweeping downward along her torso (00:31-00:34)"
+      ],
+      "audio_cues": "Male vocalist repeats 'Chandana charchita nilakalevara' over steady barrel drum and cymbal rhythms",
+      "confidence": "high"
+    },
+    {
+      "start": "03:34",
+      "end": "03:45",
+      "caption": "Tracing garments at her waist and a garland down her chest, she celebrates Krishna's appearance again. She then opens both palms wide and joins them in prayer.",
+      "character": "Devotee / Narrator describing Krishna",
+      "narrative": "The narrator reiterates the description of Krishna's yellow robes and forest garland before offering respectful salutation.",
+      "emotion": "Joyful reverence",
+      "visual_cues": [
+        "Gesturing at both sides of her waist (00:35) and sweeping down the center of her chest (00:36-00:37)",
+        "Opening both arms outward with upturned palms in a gesture of praise (00:39-00:40)",
+        "Bringing both palms together at her chest in prayer (00:42) with a lowered, humble gaze"
+      ],
+      "audio_cues": "Male vocalist sings 'Pita vasana vanamali' again accompanied by barrel drum and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "03:45",
+      "end": "04:00",
+      "caption": "Framing both ears with open palms and swaying her head, the dancer depicts jeweled earrings swinging during Krishna's playful dance. Her bright smile conveys joyful admiration.",
+      "character": "Devotee / Narrator describing Krishna",
+      "narrative": "The narrator describes jeweled earrings swinging brightly against Krishna's cheeks as he dances playfully.",
+      "emotion": "Playful joy and admiration",
+      "visual_cues": [
+        "Swaying side to side in a curved stance with fluid wrist rotations (00:45-00:46)",
+        "Holding open palms beside both ears (00:47-00:49 and 00:59) and swinging her hands near her cheeks to mimic swaying earrings (00:52-00:55)",
+        "Crossing her wrists near her neck and tilting her head with a bright, expressive smile"
+      ],
+      "audio_cues": "Male vocalist sings 'Keli chalanmani kundala mandita' (adorned with jeweled earrings swaying in playful dance) and begins repeating the line at 00:56",
+      "confidence": "high"
+    }
+  ]
+}

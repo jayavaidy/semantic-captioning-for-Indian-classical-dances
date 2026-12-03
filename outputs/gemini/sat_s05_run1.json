@@ -1,0 +1,81 @@
+{
+  "dance_form_guess": "Sattriya",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "03:15",
+      "end": "03:22",
+      "caption": "Kneeling symmetrically, both dancers sweep their arms overhead and bring their palms together at their chests in a humble prayer bow.",
+      "character": "Devotees",
+      "narrative": "The dancers offer a reverent salutation and bow in prayer at the close of an invocation verse.",
+      "emotion": "Reverence and devotion",
+      "visual_cues": [
+        "Both dancers kneeling symmetrically on the floor with gentle wrist rotations",
+        "Wide upward sweep of both arms overhead",
+        "Palms pressed together in prayer gesture (Anjali mudra) lowering to the chest with bowed heads"
+      ],
+      "audio_cues": "Male vocalist concludes a devotional line singing 'Namah' (salutations), followed by a soft bamboo flute phrase.",
+      "confidence": "high"
+    },
+    {
+      "start": "03:22",
+      "end": "03:33",
+      "caption": "Rising to their feet, the dancers turn and reach upward together, joining their fingertips high overhead with uplifted, expectant gazes.",
+      "character": "Devotees",
+      "narrative": "Standing up, the dancers turn in synchronization and reach skyward together in shared spiritual yearning.",
+      "emotion": "Yearning and devotion",
+      "visual_cues": [
+        "Smooth rise from kneeling into a standing posture",
+        "Synchronized turns with open palms and expressive head tilts",
+        "Inner arms raised high so their fingertips meet overhead while gazing upward"
+      ],
+      "audio_cues": "Male vocalist sings a sustained, wordless melodic invocation ('Eeee...') rising and falling over a steady drone.",
+      "confidence": "high"
+    },
+    {
+      "start": "03:33",
+      "end": "03:46",
+      "caption": "As the lyrics invoke Lord Krishna, both dancers mime playing his flute in a bent-knee stance, spin gracefully, and gesture upward in praise.",
+      "character": "Lord Krishna",
+      "narrative": "The song invokes Krishna as the son of Vasudeva, and the dancers depict his iconic flute-playing pose before gesturing skyward in praise.",
+      "emotion": "Joy and reverence",
+      "visual_cues": [
+        "Deep bent-knee stance with both hands held to the right side miming a flute",
+        "Full-body spinning turns to the right while holding the flute gesture",
+        "Right arm sweeping upward and outward with open fingers and an uplifted gaze"
+      ],
+      "audio_cues": "Male vocalist sings 'Shri Krishnaya Vasudevaya' (salutations to Lord Krishna, son of Vasudeva).",
+      "confidence": "high"
+    },
+    {
+      "start": "03:46",
+      "end": "04:02",
+      "caption": "One dancer kneels to cradle an invisible baby with maternal warmth, while her companion stands beside her, placing a gentle hand on her shoulder.",
+      "character": "Mother Devaki and companion",
+      "narrative": "Honoring Krishna as the beloved son of Devaki, one dancer kneels to rock the infant while the other stands beside her in tender support.",
+      "emotion": "Maternal tenderness and affection",
+      "visual_cues": [
+        "Right dancer kneeling down and rocking her arms as if cradling an infant",
+        "Left dancer walking over and placing a supportive hand on the kneeling dancer's shoulder",
+        "Both dancers gazing downward at the cradled child with warm, affectionate smiles"
+      ],
+      "audio_cues": "Male vocalist sings 'Devaki Nandanaya cha' (and to the beloved son of Devaki) with soft flute accompaniment.",
+      "confidence": "high"
+    },
+    {
+      "start": "04:02",
+      "end": "04:15",
+      "caption": "Rising together, both dancers sweep their hands low as if herding cattle, then strike a poised prince-like stance and turn smoothly in unison.",
+      "character": "Lord Krishna as cowherd prince",
+      "narrative": "Illustrating Krishna as the young prince of the cowherd Nanda, the dancers mime tending cattle before striking a regal pose and turning together.",
+      "emotion": "Affection and playful pride",
+      "visual_cues": [
+        "Kneeling dancer rising so both dancers move in unison",
+        "Leaning forward and sweeping both hands low from side to side in a herding gesture",
+        "Upright stance with right hand raised near the temple and left arm extended outward, followed by a synchronized turn"
+      ],
+      "audio_cues": "Male vocalist sings 'Nanda Gopa Kumaraya' (to the young prince of the cowherd Nanda).",
+      "confidence": "high"
+    }
+  ]
+}

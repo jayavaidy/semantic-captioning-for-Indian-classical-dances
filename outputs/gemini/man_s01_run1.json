@@ -1,0 +1,111 @@
+{
+  "dance_form_guess": "Manipuri",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "01:30",
+      "end": "01:40",
+      "caption": "Three women in stiff cylindrical skirts sway gently while a male dancer dressed as Krishna steps forward, turning toward them as a singer calls his name.",
+      "character": "Lord Krishna and Gopis",
+      "narrative": "Krishna enters among the Gopis (milkmaids) to begin a playful springtime celebration of colors.",
+      "emotion": "Anticipation and grace",
+      "visual_cues": [
+        "Three dancers in cylindrical embroidered skirts (potloi) and translucent white veils swaying with soft wrist rotations",
+        "Dancer in saffron dhoti and tall peacock-feather headdress stepping forward and turning toward the left dancer",
+        "Delicate, poised hand gestures held near chest height"
+      ],
+      "audio_cues": "A solo female vocalist sings a high, sustained melodic phrase calling out to Krishna ('sakhi o sena Krisno') over a soft cymbal beat.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:40",
+      "end": "01:50",
+      "caption": "As brisk drumbeats begin, Krishna leans toward the woman on the left and mimes spraying colored water at her while the three women sway in response.",
+      "character": "Lord Krishna and Gopis",
+      "narrative": "Krishna playfully sprays colored water from a squirt tube (pichkari) at the Gopis during the Holi festival.",
+      "emotion": "Playfulness and joy",
+      "visual_cues": [
+        "Krishna stepping close to the left dancer, leaning forward, and extending both hands with a small cylindrical prop",
+        "Left dancer tilting her head and swaying gently within her cylindrical skirt",
+        "All three female dancers moving their hands in soft, undulating arcs"
+      ],
+      "audio_cues": "Upbeat barrel drum (pung) and hand cymbal rhythms enter as the vocalist sings about the Gopis and Krishna playing with a pichkari.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:50",
+      "end": "02:00",
+      "caption": "Krishna hops and spins playfully between the women at center stage, gesturing toward them as they tilt their heads and flutter their hands.",
+      "character": "Lord Krishna and Gopis",
+      "narrative": "Krishna dances energetically among the Gopis, teasing and engaging each of them in the festive game of colors.",
+      "emotion": "Lively merriment and affection",
+      "visual_cues": [
+        "Krishna performing light hopping steps and spinning turns across center-right",
+        "Krishna extending his arms outward toward the center and right dancers",
+        "Female dancers turning their heads toward him with gentle side-to-side swaying and fluttering fingers"
+      ],
+      "audio_cues": "The vocalist repeats the rhythmic refrain about Krishna and the Gopis with driving drum and cymbal accompaniment.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:00",
+      "end": "02:06",
+      "caption": "The drums pause for a brief vocal solo, and Krishna dips into a gentle knee bend, holding his hands softly near his chest.",
+      "character": "Lord Krishna and Gopis",
+      "narrative": "During a lyrical pause in the festivities, Krishna shares a tender, expressive moment with the Gopis.",
+      "emotion": "Tenderness and serenity",
+      "visual_cues": [
+        "Krishna pausing his footwork, dipping into a deep knee bend, and bringing his hands softly toward his chest",
+        "Focused, gentle gaze directed toward the dancers on the right",
+        "Three female dancers holding steady, poised stances with soft wrist movements"
+      ],
+      "audio_cues": "The percussion drops out briefly for a slow, expressive solo vocal phrase.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:06",
+      "end": "02:16",
+      "caption": "When the fast rhythm returns, Krishna weaves across the stage, clapping his hands and miming throwing colored powder onto the women's faces.",
+      "character": "Lord Krishna and Gopis",
+      "narrative": "Krishna celebrates by clapping to the beat and scattering colored powder (abir) onto the faces of the Gopis.",
+      "emotion": "Exuberance and celebration",
+      "visual_cues": [
+        "Krishna weaving from the left dancer toward the front-right with brisk steps and spins",
+        "Krishna clapping his hands together and making outward scattering gestures toward the female dancers",
+        "Female dancers swaying rhythmically and raising their hands gracefully near shoulder level"
+      ],
+      "audio_cues": "Fast drumbeats resume as the lyrics describe smearing colored powder (abir) on the Gopis' faces and clapping hands ('khubak khubak').",
+      "confidence": "high"
+    },
+    {
+      "start": "02:16",
+      "end": "02:25",
+      "caption": "Krishna dances briskly in a wide arc behind the three women from left to right, aiming his color-spraying prop toward each one as he passes.",
+      "character": "Lord Krishna and Gopis",
+      "narrative": "Circling behind the Gopis, Krishna playfully sprinkles each of them with color one by one.",
+      "emotion": "Playful energy and delight",
+      "visual_cues": [
+        "Krishna traveling in a wide semicircular path behind the line of three dancers from left to right",
+        "Krishna extending his hands with the prop toward each dancer as he passes behind her",
+        "Female dancers turning their heads to follow his movement while swaying in unison"
+      ],
+      "audio_cues": "Energetic singing and rapid drum and cymbal patterns continue without pause.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:25",
+      "end": "02:30",
+      "caption": "Reaching the right side, Krishna greets the woman there before spinning back toward center stage, clapping and tossing colors in celebration.",
+      "character": "Lord Krishna and Gopis",
+      "narrative": "After teasing the Gopi on the far right, Krishna spins back toward the center to continue the joyful festival dance.",
+      "emotion": "Joy and festive spirit",
+      "visual_cues": [
+        "Krishna pausing at the far right to exchange hand gestures with the right dancer",
+        "Quick spinning turn back toward center stage",
+        "Clapping and outward tossing hand gestures performed in rhythm with the drums"
+      ],
+      "audio_cues": "The vocalist reprises the lyrics about throwing colored powder and clapping over the brisk percussion beat.",
+      "confidence": "high"
+    }
+  ]
+}

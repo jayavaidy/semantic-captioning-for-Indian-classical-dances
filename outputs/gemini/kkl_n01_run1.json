@@ -1,0 +1,96 @@
+{
+  "dance_form_guess": "Kathakali",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "11:00",
+      "end": "11:08",
+      "caption": "Four costumed dancers perform crisp rhythmic footwork, raise their hands overhead, and bow deeply before a brass oil lamp before rising into a wide stance.",
+      "character": "Noble male and female characters",
+      "narrative": null,
+      "emotion": "Reverence and focus",
+      "visual_cues": [
+        "Two dancers in green-faced makeup (pacha) with tall crowns and yellow/orange pleated skirts, flanked by two dancers in female makeup (minukku) with red veils and white skirts",
+        "Rhythmic foot stamps in a wide bent-knee stance (00:00–00:02)",
+        "Both hands raised overhead in salutation (00:03–00:04) followed by a deep forward bow toward the lit brass oil lamp (00:05–00:06)"
+      ],
+      "audio_cues": "Energetic barrel drums (chenda and maddalam), bronze gong (chengila), and cymbals (ilathalam) play a brisk rhythmic cadence that stops sharply at 00:08.",
+      "confidence": "high"
+    },
+    {
+      "start": "11:08",
+      "end": "11:16",
+      "caption": "As the drums stop and a solo singer sustains Rama's name, the four dancers hold a wide bent-knee stance with extended arms, swaying gently in unison.",
+      "character": "Noble male and female characters",
+      "narrative": null,
+      "emotion": "Serenity and devotion",
+      "visual_cues": [
+        "Stationary wide-kneed stance (mandala sthana) with knees turned outward",
+        "Arms extended symmetrically to the sides with bent elbows, turned wrists, and poised fingers",
+        "Subtle side-to-side weight shift and calm, steady forward gaze"
+      ],
+      "audio_cues": "Percussion drops out except for steady bronze gong and cymbal beats as a solo female vocalist sings a long, sustained invocation ('Raa... maa...').",
+      "confidence": "high"
+    },
+    {
+      "start": "11:16",
+      "end": "11:25",
+      "caption": "While the singer asks Rama for protection, the dancers maintain their deep-kneed stance and subtly draw their hands inward toward their chests before extending them outward.",
+      "character": "Noble male and female characters",
+      "narrative": null,
+      "emotion": "Devotion and poise",
+      "visual_cues": [
+        "Green-faced dancers drawing their hands gently inward toward their chests (00:17–00:19) before returning them outward",
+        "Center-left female dancer mirroring the soft inward wrist motion while keeping a serene expression",
+        "Synchronized posture held across all four performers"
+      ],
+      "audio_cues": "The female vocalist sings 'Rama paalaya maam' (Protect me, O Rama) over slow, measured gong and cymbal strikes.",
+      "confidence": "high"
+    },
+    {
+      "start": "11:25",
+      "end": "11:35",
+      "caption": "As the song invokes Hari and Sita Rama, the dancers shift their weight smoothly side to side, keeping their arms extended and expressions serene.",
+      "character": "Noble male and female characters",
+      "narrative": null,
+      "emotion": "Serenity and reverence",
+      "visual_cues": [
+        "Gentle, synchronized swaying of the upper bodies and wide pleated skirts",
+        "Arms held steady at shoulder height with sculpted mudras",
+        "Composed facial expressions with focused forward gaze"
+      ],
+      "audio_cues": "The vocalist sings 'Hare... Sita Raa... maa...' with melodic ornamentation accompanied by the bronze gong and hand cymbals.",
+      "confidence": "high"
+    },
+    {
+      "start": "11:35",
+      "end": "11:46",
+      "caption": "Repeating the prayer for Rama's protection, the four dancers sink deeper into their bent-knee posture and sway slowly in unison with poised hand gestures.",
+      "character": "Noble male and female characters",
+      "narrative": null,
+      "emotion": "Devotion and dignity",
+      "visual_cues": [
+        "Deeper bend in the knees with subtle side-to-side weight transfer (00:36–00:42)",
+        "Symmetrical outward arm extensions maintained throughout the phrase",
+        "Dignified, unhurried bearing in unison"
+      ],
+      "audio_cues": "The vocalist reprises 'Rama paalaya maam' with rising melodic variations over steady gong and cymbal accompaniment.",
+      "confidence": "high"
+    },
+    {
+      "start": "11:46",
+      "end": "12:00",
+      "caption": "As the singer concludes with a soaring invocation of Sita Rama, the dancers sustain their dignified, wide-kneed stance and gentle side-to-side sway.",
+      "character": "Noble male and female characters",
+      "narrative": null,
+      "emotion": "Serenity and devotion",
+      "visual_cues": [
+        "Slow, continuous side-to-side sway in the wide bent-knee stance",
+        "Poised hand gestures held steadily at shoulder and chest level",
+        "Calm, unwavering gaze directed toward the front"
+      ],
+      "audio_cues": "The vocalist sings 'Hare... Sita Raa... maa...' with extended melodic glides over the slow cycle of bronze gong and cymbal beats.",
+      "confidence": "high"
+    }
+  ]
+}

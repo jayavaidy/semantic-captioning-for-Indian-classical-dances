@@ -1,0 +1,81 @@
+{
+  "dance_form_guess": "Mohiniyattam",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:08",
+      "caption": "In a pure rhythmic dance with no story, the dancer bows forward with sweeping arms and rises smoothly with gentle head sways as the camera widens.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Medium close-up of a smiling dancer in a white-and-gold saree and floral hair bun",
+        "Leaning forward and downward to the right with smooth, sweeping arm arcs (00:00-00:04)",
+        "Rising upright with gentle side-to-side head sways as the camera pulls back"
+      ],
+      "audio_cues": "Male vocalist sings a sustained, ornamented melodic phrase ending on 'mangalam' accompanied by bamboo flute and percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "02:08",
+      "end": "02:20",
+      "caption": "Moving in tight unison, three dancers alternate sweeping arm arcs across their chests with poised hip-and-chest hand placements, swaying smoothly to the sung benediction.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Three dancers in matching pleated white-and-gold sarees performing synchronized movements",
+        "Sweeping one arm across the chest in soft arcs while bending the knees gently",
+        "Alternating with a poised stance holding the left hand on the hip and the right hand near the chest with thumb and index finger joined"
+      ],
+      "audio_cues": "Male vocalist sings the auspicious benediction 'Jaya mangalam, nitya shubha mangalam' over steady percussion and flute accompaniment",
+      "confidence": "high"
+    },
+    {
+      "start": "02:20",
+      "end": "02:32",
+      "caption": "Holding one hand on the waist and the other near the chest, the dancers sway gently before flowing into circular wrist and arm sweeps.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Camera pans slightly right to frame two dancers swaying side to side with soft knee bends",
+        "Resting the left hand on the waist while holding the right hand near the chest with gentle head tilts (00:20-00:26)",
+        "Flowing into smooth, circular wrist rotations and downward-to-upward arm sweeps across the torso (00:27-00:32)"
+      ],
+      "audio_cues": "Male vocalist repeats 'Jaya mangalam, nitya shubha mangalam' with lyrical bamboo flute phrases, drum beats, and metallic cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:32",
+      "end": "02:44",
+      "caption": "As the music shifts to brisk rhythmic syllables, the dancers lean deeply from side to side in unison, swinging their arms cleanly across their waists.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Deep, synchronized side-to-side torso leans alternating right and left",
+        "Swinging both arms low across the waist and hips in crisp rhythmic accents",
+        "Maintaining steady, bright smiles and soft knee bounces aligned with the beat"
+      ],
+      "audio_cues": "Singing shifts to crisp vocalized rhythmic syllables ('ta ha ha tei, dhit ta ha ha tei') accented by sharp percussion strokes and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:44",
+      "end": "03:00",
+      "caption": "The dancers open into a sculpted asymmetrical pose with one arm raised and one extended low, holding it in unison as the camera zooms in.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Opening simultaneously into an asymmetrical pose with the right arm raised beside the head and the left arm extended diagonally downward",
+        "Holding thumb and index finger joined (hamsasya mudra) on both hands with a steady, joyful smile",
+        "Brief wide shot at 00:46 showing all three dancers in unison before a slow zoom into a close-up of the central dancer"
+      ],
+      "audio_cues": "Male vocalist chants repeating rhythmic syllables ('ta ta tei, ta ta tei') backed by driving percussion and cymbals",
+      "confidence": "high"
+    }
+  ]
+}

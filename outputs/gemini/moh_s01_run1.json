@@ -1,0 +1,66 @@
+{
+  "dance_form_guess": "Mohiniyattam",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "03:00",
+      "end": "03:18",
+      "caption": "Seven dancers sway in unison with sweeping arm arcs and gentle mudras. Portraying devotees, they praise Lord Krishna of Guruvayur as the remover of all sorrows.",
+      "character": "Devotees of Lord Krishna",
+      "narrative": "The devotees address Lord Krishna residing in Guruvayur and praise him as the remover of all sorrows and afflictions.",
+      "emotion": "Reverence and devotion",
+      "visual_cues": [
+        "Seven dancers in white-and-gold pleated sarees swaying side to side in unison with soft knee bends",
+        "Sweeping both arms outward and downward (00:02-00:03) before holding the right hand near the shoulder with thumb and index finger joined",
+        "Leaning smoothly left and right while sweeping one hand downward (00:12-00:14) to signify dispelling sorrow, then gazing upward"
+      ],
+      "audio_cues": "Male vocalist sings Malayalam devotional lyrics 'Bhagavan, Guruvayur puram thannil maruvum akhila duritha harana Bhagavan' over percussion and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "03:18",
+      "end": "03:30",
+      "caption": "In a closer view, the devotees join their palms in prayer and sweep their hands outward, reiterating their praise for Krishna's power to remove all suffering.",
+      "character": "Devotees of Lord Krishna",
+      "narrative": "The devotees repeat their prayerful praise of Lord Krishna of Guruvayur as the destroyer of all afflictions.",
+      "emotion": "Serene devotion",
+      "visual_cues": [
+        "Medium shot of four central dancers raising their right palms beside their shoulders and joining palms in prayer at the chest (00:22)",
+        "Bending knees while sweeping hands outward (00:25-00:26) and curving both arms overhead (00:27)",
+        "Warm, serene smiles and coordinated head tilts aligned with the vocal phrasing"
+      ],
+      "audio_cues": "Male vocalist repeats 'Guruvayur puram thannil maruvum akhila duritha harana' accompanied by barrel drum and metallic cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "03:30",
+      "end": "03:46",
+      "caption": "Opening their joined hands outward and leaning side to side with wistful expressions, the devotees earnestly ask Lord Krishna why he delays showing them compassion.",
+      "character": "Devotees of Lord Krishna",
+      "narrative": "The devotees gently question Lord Krishna, asking why there is such a delay in granting them his compassion.",
+      "emotion": "Earnest longing and supplication",
+      "visual_cues": [
+        "Wide shot returning to all seven dancers stepping gently forward with palms joined at the chest (00:32-00:35)",
+        "Opening both palms outward with tilted heads and pleading expressions (00:36-00:39)",
+        "Deep alternating side-to-side torso leans with low arm sweeps (00:40-00:44) before extending the right hand forward toward Krishna"
+      ],
+      "audio_cues": "Male vocalist sings 'Bhagavan, karuna cheyvaan enthu thaamasam Krishnaa' (O Lord, why is there delay in showing compassion, O Krishna?)",
+      "confidence": "high"
+    },
+    {
+      "start": "03:46",
+      "end": "04:00",
+      "caption": "Kneeling onto the floor, the devotees reach down toward Krishna's feet and press their palms together in prayer. They then raise joined hands overhead in surrender.",
+      "character": "Devotees of Lord Krishna",
+      "narrative": "The devotees kneel in humility, gesture toward Krishna's sacred feet, and fold their hands in prayerful surrender.",
+      "emotion": "Humility and spiritual surrender",
+      "visual_cues": [
+        "Pointing downward toward the floor and kneeling in unison onto the stage (00:48-00:50)",
+        "Reaching both hands forward near the floor as if touching sacred feet (00:52-00:54) before pressing palms together at the chest (00:55-00:56)",
+        "Closer shot at 00:57 showing dancers sweeping their arms wide and raising joined palms high overhead with upturned faces"
+      ],
+      "audio_cues": "Male vocalist sings 'kazhalina kaithozhunnen' (I fold my hands in worship at Your twin feet), followed by rhythmic drum and cymbal strokes",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "dance_form_guess": "Bharatanatyam",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:11",
+      "caption": "During the slow violin prelude, the dancer stands in a crossed-foot stance and mimes adjusting her earrings, necklace, and bangles as if getting ready.",
+      "character": "Heroine (nayika)",
+      "narrative": "Before her lover arrives, the heroine prepares herself, delicately checking and adjusting her jewelry.",
+      "emotion": "Poised anticipation",
+      "visual_cues": [
+        "Stands with ankles crossed in a poised upright posture",
+        "Touches her left ear at 00:00–00:02 and her chest at 00:03–00:04 to mime adjusting an earring and necklace",
+        "Dips slightly at 00:05, touches her right ear at 00:06–00:08, and adjusts her wrists at 00:09–00:10",
+        "Calm, focused facial expression with gaze following her hands"
+      ],
+      "audio_cues": "Solo violin plays a slow, expressive introductory melody over a continuous drone without vocals or percussion.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:11",
+      "end": "00:20",
+      "caption": "Continuing her preparation, she reaches behind her head to adjust her hair, checks her earring with pinched fingers, and lowers her hands gracefully.",
+      "character": "Heroine (nayika)",
+      "narrative": "She finishes arranging her hair and ornaments while waiting in quiet readiness.",
+      "emotion": "Serene composure",
+      "visual_cues": [
+        "Raises both hands behind her head from 00:12 to 00:15 to mime fixing her hair bun",
+        "Brings pinched fingers (katakamukha mudra) near her ear and cheek at 00:16–00:17",
+        "Lowers both hands softly in front of her waist at 00:18–00:19 with a downward gaze"
+      ],
+      "audio_cues": "High-register violin phrases continue over the sustained drone.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:20",
+      "end": "00:30",
+      "caption": "Resting her hands at her waist, she waits quietly as the violin melody concludes, then steps forward to face the viewer as singing begins.",
+      "character": "Heroine (nayika)",
+      "narrative": "Her preparations complete, she pauses in expectant stillness before stepping forward to confront an unexpected visitor.",
+      "emotion": "Quiet expectancy",
+      "visual_cues": [
+        "Holds crossed wrists gently near her waist from 00:20 to 00:27 with subtle torso sways",
+        "Shifts her gaze from side to side before looking directly forward at 00:27–00:28",
+        "Steps forward toward center stage at 00:28–00:30 as her expression turns alert and questioning"
+      ],
+      "audio_cues": "The solo violin descends to a cadence around 00:28, leading into the female vocalist's entrance at 00:30.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:30",
+      "end": "00:39",
+      "caption": "As the singer asks why he has come, she parts both open palms in front of her face and holds them wide with a skeptical gaze.",
+      "character": "Heroine (nayika)",
+      "narrative": "Confronting her unfaithful lover at her door, she demands to know why he has come to see her now.",
+      "emotion": "Skeptical questioning and reproach",
+      "visual_cues": [
+        "Brings both open palms (pataka mudra) together before her face at 00:30–00:31 and opens them outward",
+        "Holds both upright palms wide at shoulder level from 00:33 to 00:38",
+        "Furrowed brows, slightly raised chin, and direct, questioning gaze"
+      ],
+      "audio_cues": "Female vocalist sings in Telugu, 'Indendu vachitivira' ('Why have you come here now?'), over a drone and soft percussion.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:39",
+      "end": "00:51",
+      "caption": "Folding her arms firmly across her waist, she tilts her head from side to side with an indignant, dismissive expression as the song tells him to leave.",
+      "character": "Heroine (nayika)",
+      "narrative": "She refuses to let him in, telling him that the other woman's house is not on this street and he should go away.",
+      "emotion": "Indignation and wounded pride",
+      "visual_cues": [
+        "Turns her palms outward at 00:39, lifts her left knee briefly at 00:40, and folds her right hand across her left forearm at her waist",
+        "Maintains a firm, closed-off stance with crossed feet from 00:41 to 00:51",
+        "Tilts her head side to side with furrowed brows and a stern, dismissive gaze"
+      ],
+      "audio_cues": "Vocalist sings 'Aladani illu ee veedhi kadu poduvora' ('That other woman's house is not on this street; go away') over steady percussion.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:51",
+      "end": "01:00",
+      "caption": "As the opening question repeats, she flicks one hand toward him, parts both open palms in front of her face, and turns sharply away.",
+      "character": "Heroine (nayika)",
+      "narrative": "She repeats her sharp questioning of his arrival and turns away in firm rejection as the clip ends.",
+      "emotion": "Defiant reproach",
+      "visual_cues": [
+        "Places right hand on her hip and gestures outward from her chin with her left hand at 00:52–00:54",
+        "Raises both open palms (pataka mudra) before her face at 00:55 and parts them outward at 00:56",
+        "Draws hands inward to her chest at 00:57–00:58 and lifts her left knee at 00:59 to pivot away"
+      ],
+      "audio_cues": "Vocalist repeats 'Indendu vachitivira' ('Why have you come here now?') with emphatic melodic ornamentations.",
+      "confidence": "high"
+    }
+  ]
+}

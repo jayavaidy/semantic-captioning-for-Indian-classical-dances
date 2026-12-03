@@ -1,0 +1,124 @@
+{
+  "dance_form_guess": "Kathak",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "03:00",
+      "end": "03:07",
+      "caption": "The dancer sweeps her arms overhead, spins, and holds three fingers near her brow. Her serene gaze illustrates Lord Shiva's three eyes as the vocalist sings his praise.",
+      "character": "Devotee praising Lord Shiva",
+      "narrative": "The devotee invokes Lord Shiva and highlights his divine attribute of having three eyes.",
+      "emotion": "Reverence and devotion",
+      "visual_cues": [
+        "Raising both arms gracefully overhead with an upward gaze, then sweeping them outward",
+        "Executing a smooth spin that flares her white skirt",
+        "Holding three fingers extended near her forehead and temple to signify three eyes while gazing calmly at her hand"
+      ],
+      "audio_cues": "Male vocalist sings Sanskrit verses praising Shiva ('...trinetram, sadanandam-ide...') over steady tabla percussion and sitar",
+      "confidence": "high"
+    },
+    {
+      "start": "03:07",
+      "end": "03:16",
+      "caption": "Kneeling slowly with one hand over her heart, the dancer bows her forehead to the floor in humble devotion. She then rises with palms joined in prayer.",
+      "character": "Devotee praising Lord Shiva",
+      "narrative": "The devotee kneels and prostrates her forehead to the ground in humble surrender before rising in prayer.",
+      "emotion": "Humility and devotion",
+      "visual_cues": [
+        "Placing her left hand over her heart and extending her right palm outward while lowering onto her knees",
+        "Bending forward until her forehead and palms rest on the floor in full prostration",
+        "Sweeping both hands overhead, joining palms together in prayer (Anjali mudra) at her chest, and standing smoothly"
+      ],
+      "audio_cues": "Male vocalist sings 'Sadanandam-ide prabhum panchavaktram' (I praise the ever-blissful, five-faced Lord)",
+      "confidence": "high"
+    },
+    {
+      "start": "03:16",
+      "end": "03:21",
+      "caption": "Standing upright, the dancer turns smoothly and extends her right hand upward in a gentle gesture of reverence, honoring the blissful five-faced Lord Shiva.",
+      "character": "Devotee praising Lord Shiva",
+      "narrative": "Standing again, the devotee continues offering praise to Lord Shiva.",
+      "emotion": "Serene devotion",
+      "visual_cues": [
+        "Executing a controlled full turn with arms poised near the chest",
+        "Extending her right hand upward with an open, graceful palm and lifting her gaze"
+      ],
+      "audio_cues": "Male vocalist completes the phrase 'prabhum panchavaktram' over steady percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "03:21",
+      "end": "03:26",
+      "caption": "In a pure rhythmic dance sequence with no story, the dancer performs rapid spins with poised arms, making her flared white skirt billow outward to the music.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Continuous, rapid full-body spins (chakkars) in place",
+        "Arms held smoothly at chest and shoulder height while ankle bells keep time",
+        "Flared white skirt billowing outward horizontally during rotation"
+      ],
+      "audio_cues": "Male vocalist sings a sustained wordless melodic vocalization ('Aaa...') accompanied by sitar and tabla",
+      "confidence": "high"
+    },
+    {
+      "start": "03:26",
+      "end": "03:36",
+      "caption": "As the sacred chant 'Om Namah Shivaya' begins, the dancer sinks smoothly onto her knees. Seated calmly, she lowers her gaze in quiet meditation.",
+      "character": "Devotee meditating on Lord Shiva",
+      "narrative": "Hearing the sacred mantra, the devotee sits down on the stage floor to meditate.",
+      "emotion": "Serenity and meditative calm",
+      "visual_cues": [
+        "Lowering smoothly from standing into a kneeling seated posture with arms extended outward",
+        "Resting her hands softly in her lap and bowing her head briefly in quiet contemplation"
+      ],
+      "audio_cues": "Male vocalist chants 'Om Namah Shivaya' repeatedly in a calm, rhythmic cadence with sitar and tabla",
+      "confidence": "high"
+    },
+    {
+      "start": "03:36",
+      "end": "03:48",
+      "caption": "Remaining seated, she traces slow, expressive arm arcs in devotion. She bows forward, raises joined palms overhead in prayer, and rises smoothly back to her feet.",
+      "character": "Devotee meditating on Lord Shiva",
+      "narrative": "Seated in devotion, the devotee offers fluid hand gestures of reverence, bows, and rises back up in prayer.",
+      "emotion": "Reverence and spiritual surrender",
+      "visual_cues": [
+        "Slow, sweeping outward arcs with her right and left hands while seated on her knees",
+        "Bowing her head forward with hands lowered toward the floor",
+        "Raising joined palms overhead and bringing them to her chest as she rises smoothly to stand"
+      ],
+      "audio_cues": "Male vocalist continues chanting 'Om Namah Shivaya' with rising melodic expression",
+      "confidence": "high"
+    },
+    {
+      "start": "03:48",
+      "end": "03:54",
+      "caption": "In a pure rhythmic interlude with no story, the dancer executes brisk, tightly controlled spins matched to rhythmic sitar melodies and crisp percussion beats.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Fast, tightly centered spins (chakkars) across the stage",
+        "Alternating arm placements held at chest height and curved above the head",
+        "Flared white skirt swirling outward with each turn"
+      ],
+      "audio_cues": "Singing pauses for a brisk instrumental interlude featuring sitar melodies and crisp tabla rhythms",
+      "confidence": "high"
+    },
+    {
+      "start": "03:54",
+      "end": "04:00",
+      "caption": "Completing her spin, the dancer holds a poised stance and gestures upward with a radiant smile, honoring Shiva as the eternal cause of all creation.",
+      "character": "Devotee praising Lord Shiva",
+      "narrative": "Stopping in a poised stance, the devotee gazes and gestures upward to honor Shiva as the eternal source of all things.",
+      "emotion": "Awe and joyful devotion",
+      "visual_cues": [
+        "Stopping cleanly from a spin into a balanced upright stance facing the front",
+        "Extending her right arm high with an open palm and curving her fingers upward",
+        "Lifting her gaze toward her raised hand with a warm, serene smile"
+      ],
+      "audio_cues": "Male vocalist sings 'Ajam shashvatam karanam karananam' (the unborn, eternal cause of all causes)",
+      "confidence": "high"
+    }
+  ]
+}

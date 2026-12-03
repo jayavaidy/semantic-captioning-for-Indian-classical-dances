@@ -1,0 +1,114 @@
+{
+  "dance_form_guess": "Kathak",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:09",
+      "caption": "In this pure rhythmic dance, two dancers spin rapidly in unison with flaring skirts, finishing together in a crisp, poised stance with both arms raised overhead.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Continuous, rapid upright spins (chakkars) executed in synchronization from 00:00 to 00:07",
+        "Long pleated skirts flaring horizontally with the momentum of the turns",
+        "Arms held cleanly at chest height during the spins before sweeping upward at 00:07",
+        "Crisp stop at 00:08–00:09 facing the audience with both arms curved high overhead and bright, poised smiles"
+      ],
+      "audio_cues": "Fast, energetic vocal recitation of rhythmic syllables (bols) paired with rapid tabla percussion, resolving on a sharp rhythmic accent at 00:08.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:09",
+      "end": "02:22",
+      "caption": "Standing upright to a steady instrumental melody, the dancers mark the rhythmic cycle with crisp, alternating chest-level wrist flicks and subtle footwork.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Lowering arms from overhead into horizontal chest-level alignment at 00:09–00:10",
+        "Upright stance with alternating lateral wrist flicks and forearm extensions from side to side",
+        "Subtle, steady footwork keeping time with the beat",
+        "Gaze and slight head tilts smoothly tracking each extending hand",
+        "Diagonal upward arm extension at 00:21–00:22 preparing for the next rhythmic phrase"
+      ],
+      "audio_cues": "A repeating melodic phrase (lehra) on bowed strings and harmonium accompanied by steady tabla beats, with a brief spoken rhythmic cue around 00:14.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:22",
+      "end": "02:30",
+      "caption": "As vocalists chant fast drum syllables, the dancers execute sharp torso turns, angled arm gestures, and a burst of spins that stop cleanly on the beat.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Sharp torso twists and crisp inward-and-outward wrist rotations at 00:22–00:24",
+        "Side-angled stances with lifted elbows and angled palm gestures near chest and head level at 00:25–00:27",
+        "Rapid spins at 00:28–00:29 followed by a crisp stop facing diagonally with one hand raised and the other extended"
+      ],
+      "audio_cues": "Rapid spoken percussion syllables (bols such as 'dharigiditaka dhumigiditaka') chanted over driving tabla rhythms, culminating in a sharp accent at 00:29.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:30",
+      "end": "02:38",
+      "caption": "Repeating the rhythmic pattern, both dancers pivot sharply, trace crisp geometric hand movements at chest height, and spin together to land on a rhythmic accent.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Synchronized pivot turning away from the audience at 00:30–00:31 with sharp shoulder and arm angles",
+        "Forward-facing crisp wrist flicks and horizontal arm extensions at 00:32–00:35",
+        "Fast full-body spins with flaring skirts from 00:36 to 00:38, halting cleanly in a diagonal stance"
+      ],
+      "audio_cues": "Second cycle of rapid spoken drum syllables accompanied by brisk tabla strikes and the underlying repeating instrumental melody.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:38",
+      "end": "02:44",
+      "caption": "In a third rhythmic variation, the dancers extend their arms outward, raise both hands high overhead in unison, and prepare to spin.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Sharp side-to-side arm extensions at 00:38–00:39",
+        "Both arms lifted high overhead with angled wrists framing the crown of the head at 00:40–00:41",
+        "One hand poised near the temple while the other rests at the waist at 00:42 before initiating a turn at 00:43"
+      ],
+      "audio_cues": "Third repetition of fast chanted drum syllables building rhythmic momentum over continuous tabla accompaniment.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:44",
+      "end": "02:50",
+      "caption": "Driven by accelerating drum syllables, both dancers perform continuous high-speed spins, stopping together in an open-armed pose on the final beat.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Sustained, high-speed upright spins (chakkars) from 00:44 to 00:47 with skirts flaring wide",
+        "Crisp simultaneous halt at 00:48–00:50 facing forward",
+        "Both arms extended outward and slightly upward with open palms and poised smiles"
+      ],
+      "audio_cues": "Rapidly repeated vocal syllables ('dha dha dha') culminating in a decisive, synchronized percussive cadence at 00:48–00:49.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:50",
+      "end": "03:00",
+      "caption": "Returning to the repeating instrumental melody, the dancers maintain an upright posture and perform synchronized, alternating wrist flicks and subtle footwork to close the clip.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Transitioning arms from the open pose back to chest height at 00:50–00:51",
+        "Synchronized, alternating horizontal wrist rotations and forearm extensions from 00:52 to 01:00",
+        "Steady upright posture with subtle footwork and focused gaze tracking the hand movements"
+      ],
+      "audio_cues": "The vocal chant drops out, leaving the cyclical bowed-string and harmonium melody (lehra) over steady tabla beats.",
+      "confidence": "high"
+    }
+  ]
+}

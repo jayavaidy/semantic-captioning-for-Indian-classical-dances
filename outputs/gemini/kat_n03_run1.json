@@ -1,0 +1,141 @@
+{
+  "dance_form_guess": "Kathak",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "01:30",
+      "end": "01:36",
+      "caption": "Seven dancers in yellow and pink outfits perform pure rhythmic dance, raising their arms overhead in crisp steps to escalating spoken counts.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Staggered group of seven dancers stepping in time with ankle bells (ghungroos)",
+        "Crisp upward extensions of both arms overhead with sculpted wrists",
+        "Upright postures and focused forward gaze"
+      ],
+      "audio_cues": "A female voice recites counting syllables ('ek, thei ta thei; ek do, thei ta thei; ek do teen, thei ta thei') over a repeating instrumental melody and tabla.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:36",
+      "end": "01:41",
+      "caption": "As the recited rhythm repeats a three-part phrase, the dancers execute three fast, synchronized spins and stop sharply in place.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Three rapid full-body turns (chakkars) performed in unison",
+        "Flaring yellow skirts and coordinated arm positions during the turns",
+        "Abrupt, synchronized stop facing forward with arms held neatly at chest and side height"
+      ],
+      "audio_cues": "The voice recites a three-part rhythmic cadence ('tig dha dig dig thei' repeated three times) accompanied by brisk ankle-bell rhythms.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:41",
+      "end": "01:47",
+      "caption": "Arranged in a wide line, the group repeats the escalating rhythmic count with coordinated overhead arm gestures and audible ankle-bell footwork.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Wide stage formation facing the audience",
+        "Synchronized alternating upward arm lifts and crisp hand positions",
+        "Measured footwork keeping time with the spoken counts"
+      ],
+      "audio_cues": "The female voice repeats the 1-2-3 rhythmic count ('ek...', 'ek do...', 'ek do teen, thei ta thei') over the continuous instrumental loop.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:47",
+      "end": "01:52",
+      "caption": "Under shifting stage lights, the dancers perform another three-spin sequence in unison, landing cleanly together on the final beat.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Three consecutive spinning turns across the stage",
+        "Warm orange and purple stage lighting illuminating the moving skirts",
+        "Crisp concluding stance with right arm extended diagonally downward"
+      ],
+      "audio_cues": "The voice repeats the three-part cadence ('tig dha dig dig thei' three times) ending sharply on 'dha'.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:52",
+      "end": "02:00",
+      "caption": "A voice recites the first half of a sixteen-beat rhythmic cycle while the dancers perform measured, sweeping arm movements.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Controlled, steady footwork in place",
+        "Arms sweeping smoothly from a low diagonal up past the head and inward to the chest",
+        "Uniform head turns following the hand movements"
+      ],
+      "audio_cues": "The voice recites the first eight beats of the Teentaal percussion cycle ('dha, dhin, dhin, dha' twice) at a steady tempo.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:00",
+      "end": "02:07",
+      "caption": "As the recited beat shifts to the second half of the cycle, the group forms a V-shape with crisp sideward arm extensions.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Smooth transition into a V-shaped staggered stage formation",
+        "Alternating horizontal arm extensions to the left and right",
+        "Hands returning neatly to chest level on the concluding beats"
+      ],
+      "audio_cues": "The voice recites the remaining eight beats of Teentaal ('dha, tin, tin, ta; ta, dhin, dhin, dha') over tabla and instrumental accompaniment.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:07",
+      "end": "02:14",
+      "caption": "The rhythm accelerates into sharp footwork accents and side-to-side arm reaches, ending with a quick spin back to center.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Sharp lateral arm reaches followed by high overhead wrist lifts",
+        "Crisp foot stamps accentuating the faster beats",
+        "Single rapid spin ending with hands poised together at the chest"
+      ],
+      "audio_cues": "The voice recites a faster rhythmic phrase ('tat tat thei, thei, tig dha dig dig thei') backed by rapid ankle-bell jingles.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:14",
+      "end": "02:21",
+      "caption": "The dancers repeat the fast rhythmic pattern and unison spin, highlighting precise upper-body lines and synchronized ankle-bell timing.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Closer framing of the dancers executing identical angular arm extensions",
+        "Upward gaze following the raised right hand on 'thei, thei'",
+        "Synchronized full-body turn returning to a poised front stance"
+      ],
+      "audio_cues": "The voice repeats the fast rhythmic phrase ('tat tat thei, thei, tig dha dig dig thei') in strict time with the tabla.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:21",
+      "end": "02:30",
+      "caption": "Completing a three-part rhythmic ending, the group repeats the fast pattern and final spin a third time, freezing in a poised stance.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Synchronized sideward and overhead arm sequence performed a third time",
+        "Wide shot showing all seven dancers spinning together on the final phrase",
+        "Crisp freeze with hands held neatly at chest height as the music concludes"
+      ],
+      "audio_cues": "The voice delivers the third and final repetition of 'tat tat thei, thei, tig dha dig dig thei' to resolve the rhythmic structure.",
+      "confidence": "high"
+    }
+  ]
+}

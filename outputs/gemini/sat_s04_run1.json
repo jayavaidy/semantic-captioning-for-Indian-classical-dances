@@ -1,0 +1,111 @@
+{
+  "dance_form_guess": "Sattriya",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "03:10",
+      "end": "03:19",
+      "caption": "Entering from the left, the dancer glides to center stage with one hand near her cheek, gazing outward as if calling or listening for someone.",
+      "character": null,
+      "narrative": "The dancer enters the stage in an expressive mime, calling out or listening attentively for someone in the distance.",
+      "emotion": "Anticipation and longing",
+      "visual_cues": [
+        "Sideways gliding steps from stage right toward center stage",
+        "One hand held softly near the cheek/ear in a listening or calling gesture",
+        "Alert, searching gaze directed toward the right side of the stage"
+      ],
+      "audio_cues": "A solo bamboo flute (bansuri) plays a slow, lyrical melodic phrase over a soft continuous drone.",
+      "confidence": "medium"
+    },
+    {
+      "start": "03:19",
+      "end": "03:28",
+      "caption": "Turning away from the audience, she looks upward and over her shoulder with raised hands, searching the distance before turning back toward the front.",
+      "character": null,
+      "narrative": "She turns away to scan the horizon, expressing a sense of yearning and search before facing forward again.",
+      "emotion": "Yearning and wonder",
+      "visual_cues": [
+        "Turning away from the audience toward the back-left",
+        "Right hand raised high with fingers poised while looking over her shoulder",
+        "Upward, searching gaze followed by a smooth turn back toward the front"
+      ],
+      "audio_cues": "The solo flute rises to a high, sustained note before descending gently.",
+      "confidence": "medium"
+    },
+    {
+      "start": "03:28",
+      "end": "03:36",
+      "caption": "Stepping forward with a warm smile, she opens both arms wide and extends her hands outward in a welcoming, inviting gesture.",
+      "character": null,
+      "narrative": "Her demeanor shifts to warmth and joy as she steps forward to welcome or greet someone.",
+      "emotion": "Warmth and joy",
+      "visual_cues": [
+        "Forward steps in a grounded bent-knee posture",
+        "Both arms sweeping outward and palms opening forward in an inviting gesture",
+        "Bright, welcoming smile directed toward the front"
+      ],
+      "audio_cues": "The flute melody flows smoothly with gentle ornamental turns.",
+      "confidence": "medium"
+    },
+    {
+      "start": "03:36",
+      "end": "03:45",
+      "caption": "Pausing in a bent-knee stance, she uses delicate hand gestures and subtle head tilts to convey an intimate conversation or quiet reflection.",
+      "character": null,
+      "narrative": "Remaining in place, she shares an affectionate, expressive exchange through subtle hand movements and facial expressions.",
+      "emotion": "Tenderness and affection",
+      "visual_cues": [
+        "Poised bent-knee stance at center-left",
+        "Delicate finger movements with hands held near chest level",
+        "Gentle side-to-side head tilts and a soft, affectionate expression"
+      ],
+      "audio_cues": "The flute plays a soft, intimate mid-register melody with no percussion.",
+      "confidence": "medium"
+    },
+    {
+      "start": "03:45",
+      "end": "03:55",
+      "caption": "Sweeping her arms wide, she brings both hands together to point and gesture toward the right, as if describing something in the distance.",
+      "character": null,
+      "narrative": "She directs attention toward the right side of the stage, using illustrative hand gestures to show or describe a scene.",
+      "emotion": "Engagement and admiration",
+      "visual_cues": [
+        "Expansive outward sweep of both arms to the sides",
+        "Hands coming together in front of the right shoulder with pointing and descriptive mudras",
+        "Focused gaze following her extended hands toward the front-right"
+      ],
+      "audio_cues": "The flute plays an ascending, expressive phrase that lingers on clear melodic notes.",
+      "confidence": "medium"
+    },
+    {
+      "start": "03:55",
+      "end": "04:03",
+      "caption": "Raising one arm overhead, she completes a graceful spin and dips into a deep knee bend, holding her hands tenderly with a downward gaze.",
+      "character": null,
+      "narrative": "Transitioning through a full turn, she lowers herself into a humble, gentle posture while cradling her hands near her chest.",
+      "emotion": "Humility and tenderness",
+      "visual_cues": [
+        "Right arm lifted overhead during a full-body turn",
+        "Deep knee bend with hands brought softly together near the chest",
+        "Slightly bowed head and serene, downward gaze"
+      ],
+      "audio_cues": "The flute melody dips softly in pitch before rising again.",
+      "confidence": "high"
+    },
+    {
+      "start": "04:03",
+      "end": "04:10",
+      "caption": "Rising smoothly, she glides across the stage with sweeping upward arm movements, gazing skyward with a serene expression as the flute melody swells.",
+      "character": null,
+      "narrative": "She rises and travels gracefully across the stage, concluding the sequence with uplifted arms and a peaceful, devotional gaze.",
+      "emotion": "Serenity and devotion",
+      "visual_cues": [
+        "Smooth rise from the bent-knee posture into gliding lateral steps toward the right",
+        "Alternating upward sweeps of the right and left arms",
+        "Calm, uplifted gaze toward the upper right"
+      ],
+      "audio_cues": "The solo flute swells into an uplifting, sustained melodic phrase over the continuous drone.",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "dance_form_guess": "Mohiniyattam",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:06",
+      "caption": "In a pure rhythmic transition with no story, the dancer sways side to side with sweeping overhead arm arcs and a poised smile.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Wearing a white-and-gold pleated saree and a side hair bun adorned with white flowers",
+        "Deep side-to-side torso sways with soft knee bends",
+        "Sweeping one arm overhead in fluid arcs while extending the opposite arm diagonally downward with a serene smile"
+      ],
+      "audio_cues": "Male vocalist completes a sustained melodic vocalization over resonant barrel drum beats and metallic cymbal chimes",
+      "confidence": "high"
+    },
+    {
+      "start": "02:06",
+      "end": "02:20",
+      "caption": "Portraying a lovelorn heroine, the dancer clutches her midsection and leans forward with pained expressions, conveying the unbearable ache of love weighing on her heart.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "The heroine confides that her heart can no longer endure the intense torment of love and longing.",
+      "emotion": "Heartache and yearning",
+      "visual_cues": [
+        "Pressing both hands tightly against her lower chest and abdomen while turning slightly sideways",
+        "Furrowed brows, downturned mouth, and wistful upward sighs (00:07-00:12)",
+        "Bending her knees and leaning forward in distress while gazing downward and sideways (00:14-00:19)"
+      ],
+      "audio_cues": "Male vocalist sings 'Manasetho sahamayyo madana kadanamindu' (How can my heart endure this torment of love today?) over soft percussion and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:20",
+      "end": "02:34",
+      "caption": "In a closer view, the heroine raises a hand to her heart, shakes her head in distress, and lowers herself with clenched hands bowed in anguish.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "Overwhelmed by the torment of love, the heroine clasps her hands to her chest and bows her head in emotional anguish.",
+      "emotion": "Anguish and helplessness",
+      "visual_cues": [
+        "Medium close-up showing her right hand raised near her heart with thumb and index finger joined while tilting her chin upward",
+        "Raising her left fist near her shoulder (00:23) and opening her palm outward while shaking her head in distress",
+        "Lowering into a deep knee bend, clasping both hands tightly against her chest, and bowing her head (00:28-00:33)"
+      ],
+      "audio_cues": "Male vocalist repeats 'Manasetho sahamayyo madana kadanamindu' with soaring melodic ornamentation and percussion accompaniment",
+      "confidence": "high"
+    },
+    {
+      "start": "02:34",
+      "end": "02:47",
+      "caption": "Addressing her confidante, the heroine gestures near her eyes, presses her palms to her heart, and opens both hands upward to ask what she should do.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "Turning to her female confidante, the heroine pleads for guidance, asking what she can possibly do about her love-sick state.",
+      "emotion": "Earnest pleading and bewilderment",
+      "visual_cues": [
+        "Swaying side to side while holding delicate finger gestures near her chest and eyes to signify an intoxicating-eyed maiden (00:34-00:37)",
+        "Turning right, pressing palms together in supplication, and resting them over her heart with a tilted head (00:38-00:40)",
+        "Sweeping both hands outward into upturned open palms with raised eyebrows in a questioning gesture (00:41-00:47)"
+      ],
+      "audio_cues": "Male vocalist sings 'Madirakshi eyan cheyamu' (O intoxicating-eyed friend, what shall I do?) accompanied by steady drum beats and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:47",
+      "end": "02:55",
+      "caption": "Stepping to the right, she places one hand over her heart and extends an open palm toward her imagined friend in earnest, pleading inquiry.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "After a brief rhythmic step, the heroine reaches out toward her confidante, continuing to ask what she should do.",
+      "emotion": "Vulnerable longing and supplication",
+      "visual_cues": [
+        "Brief rhythmic step and sway to the right side of the stage during a short drum flourish (00:47-00:49)",
+        "Angling toward the left with her right hand pressed flat over her heart",
+        "Extending her left arm outward with an upturned, open palm and soulful gaze directed toward her imagined companion (00:50-00:55)"
+      ],
+      "audio_cues": "Brief barrel drum flourish followed by the male vocalist repeating 'Madirakshi eyan cheyamu'",
+      "confidence": "high"
+    },
+    {
+      "start": "02:55",
+      "end": "03:00",
+      "caption": "In a pure rhythmic closing flourish with no story, she joins her palms at her chest and flows into sweeping overhead arm arcs.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Bringing both palms together at the center of her chest at 00:56",
+        "Transitioning into deep side-to-side torso sways with curved overhead arm arcs (00:57-01:00)"
+      ],
+      "audio_cues": "Male vocalist sustains the final syllables of 'cheyamu' over rhythmic barrel drum beats and metallic cymbal accents",
+      "confidence": "high"
+    }
+  ]
+}

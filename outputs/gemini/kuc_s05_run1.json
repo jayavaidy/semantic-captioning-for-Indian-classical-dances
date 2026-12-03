@@ -1,0 +1,127 @@
+{
+  "dance_form_guess": "Kuchipudi",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:04",
+      "caption": "Portraying Satyabhama, the dancer greets the audience with open arms, arches her hands overhead in a deep knee bend, and turns briskly as the song introduces her.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama announces her presence on stage with a grand, poised entrance matching the sung invocation of her name.",
+      "emotion": "Poised pride and radiance",
+      "visual_cues": [
+        "Wide bent-knee stance with arms extended diagonally outward and open palms at 00:00",
+        "Both arms raised vertically and then curved into a circular overhead arch during a deep knee bend at 00:01–00:02",
+        "Brisk torso turn to the left with lowered arms and sweeping return overhead at 00:03–00:04",
+        "Bright, confident smile directed toward the audience"
+      ],
+      "audio_cues": "Male vocalist sings 'Bhamane Satyabhamane' accompanied by mridangam drum, cymbals, and harmonium.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:05",
+      "end": "02:09",
+      "caption": "Holding both arms arched above her head, she extends one foot forward and taps out brisk rhythmic beats to the percussion while maintaining a serene, poised smile.",
+      "character": "Satyabhama",
+      "narrative": "She pauses her expressive walk to mark a brief rhythmic interlude in the song with crisp footwork while holding a regal posture.",
+      "emotion": "Serene composure and confidence",
+      "visual_cues": [
+        "Both arms held steady in a high circular arch framing her crown",
+        "Left leg extended forward with flexed toes tapping crisp beats against the floor",
+        "Upright torso with a calm, poised smile and steady forward gaze"
+      ],
+      "audio_cues": "Spoken rhythmic drum syllables ('taka dhimita') and sharp cymbal strikes fill the instrumental pause between vocal lines.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:10",
+      "end": "02:13",
+      "caption": "As the singer calls Satyabhama's name, she opens her arms wide to shoulder height, holding a commanding, balanced stance with her chin lifted.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama claims the stage with an expansive, stately gesture as the lyrics name her once more.",
+      "emotion": "Regal self-assurance",
+      "visual_cues": [
+        "Arms unfolding outward from overhead at 00:10 with gaze lifted upward",
+        "Both arms held horizontally at shoulder height with open palms (pataka mudra) at 00:11–00:12",
+        "Lifted chin and steady, commanding forward gaze before softening her wrists at 00:13"
+      ],
+      "audio_cues": "The vocalist re-enters singing 'Satyabhamane' over crisp cymbal and drum accents.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:14",
+      "end": "02:20",
+      "caption": "Framing her chest with expressive hand gestures, she glides diagonally forward with subtle head tilts and side-glances, embodying Satyabhama's proud, graceful demeanor.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama advances toward the audience, showcasing her elegance and spirited charm through delicate hand gestures and coquettish glances.",
+      "emotion": "Proud charm and grace",
+      "visual_cues": [
+        "Asymmetric hand framing with right hand near shoulder height in a pinched gesture (katakamukha mudra) and left hand angled across the torso",
+        "Smooth diagonal steps forward toward the front-left",
+        "Subtle side-to-side head tilts and expressive sidelong glances paired with a confident smile"
+      ],
+      "audio_cues": "Sustained melodic singing of 'Bhamane Satyabhamane' supported by steady mridangam and cymbal rhythms.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:21",
+      "end": "02:29",
+      "caption": "She steps backward in a swaying, confident walk with glancing eyes, then steps forward again with a playful gesture and bright smile as the melody shifts.",
+      "character": "Satyabhama",
+      "narrative": "Retreating slightly before stepping forward anew, Satyabhama responds playfully to the song's praise of her beauty and grace.",
+      "emotion": "Playful pride and allure",
+      "visual_cues": [
+        "Rhythmic backward steps toward center stage from 00:21 to 00:25 with arms held softly downward and outward",
+        "Alternating left and right glances with poised neck movements",
+        "Forward step at 00:27–00:29 with right hand gesturing expressively near the chest and a lively smile"
+      ],
+      "audio_cues": "Vocalist finishes repeating 'Satyabhamane' and transitions around 00:27 into a new melodic phrase ('Vayyari...').",
+      "confidence": "high"
+    },
+    {
+      "start": "02:30",
+      "end": "02:38",
+      "caption": "Sinking into a knee bend before arching her arms overhead, she turns smoothly in a full circle, displaying her ornamented braid before striking a proud forward pose.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama turns gracefully to show off her royal finery and long decorated braid before facing forward again with regal poise.",
+      "emotion": "Vanity, grace, and self-assurance",
+      "visual_cues": [
+        "Deep knee bend with hands drawn near the waist at 00:30–00:31 followed by arching both arms overhead at 00:32",
+        "Smooth full-circle turn from 00:33 to 00:35 revealing the gold-ornamented braid down her back",
+        "Forward-facing ending pose at 00:36–00:38 with one hand near the shoulder, the other at the waist, and a proud upward tilt of the head"
+      ],
+      "audio_cues": "Lyrical refrain ('...vayyari Satyabhamane') accented by bright cymbal strikes and drumbeats.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:39",
+      "end": "02:49",
+      "caption": "Repeating the lyrical refrain, she sways laterally with expressive hand gestures, dips low, raises her arms overhead, and spins smoothly back to face the audience.",
+      "character": "Satyabhama",
+      "narrative": "In a second expressive cycle, Satyabhama reiterates her graceful presence through swaying steps, a deep dip, and a flowing turn.",
+      "emotion": "Joyful pride and elegance",
+      "visual_cues": [
+        "Lateral swaying steps to the right at 00:39–00:41 with open, expressive hand movements",
+        "Deep knee dip at 00:42–00:43 followed by lifting both arms into an overhead arch at 00:44",
+        "Smooth full-body spin from 00:45 to 00:48 returning to face forward with hands poised near chest level at 00:49"
+      ],
+      "audio_cues": "Second sung repetition of the refrain ('Vayyari muttu vayyari Satyabhamane') over continuous percussion.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:50",
+      "end": "03:00",
+      "caption": "She advances with a graceful swaying gait, sinks into a low knee bend, rises with arched overhead arms, and initiates another spin as the clip ends.",
+      "character": "Satyabhama",
+      "narrative": "Continuing her spirited self-introduction, Satyabhama glides forward and launches into another flowing turn as the refrain repeats.",
+      "emotion": "Spirited grace and poise",
+      "visual_cues": [
+        "Swaying forward steps from 00:50 to 00:52 with softly extended arms and angled palms",
+        "Expressive shoulder-level hand gestures at 00:53 leading into a low bent-knee crouch at 00:54–00:55",
+        "Upward rise with overhead arched arms at 00:56 and initiation of a left spin at 00:58–00:59 with her long braid swinging outward"
+      ],
+      "audio_cues": "Third repetition of the melodic refrain ('Vayyari muttu vayyari Satyabhamane') accompanied by brisk mridangam and cymbal rhythms.",
+      "confidence": "high"
+    }
+  ]
+}

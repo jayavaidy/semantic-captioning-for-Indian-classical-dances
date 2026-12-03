@@ -1,0 +1,97 @@
+{
+  "dance_form_guess": "Odissi",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:13",
+      "caption": "Portraying Radha, the dancer gazes upward, joins her palms overhead in prayer, and turns slowly in a full circle as the singer invokes Hari.",
+      "character": "Radha",
+      "narrative": "Radha calls out to Lord Hari (Krishna) in reverent longing, offering a prayerful salutation as she turns in devotion.",
+      "emotion": "Reverence and longing",
+      "visual_cues": [
+        "Starts in a bent-knee posture with right arm raised diagonally and open palm (pataka mudra), gazing upward at 00:00–00:02",
+        "Brings palms together overhead (anjali mudra) at 00:03–00:04 with head tilted toward the sky",
+        "Turns slowly in a full circle from 00:06 to 00:12 while keeping joined hands raised high above her head",
+        "Soft, yearning facial expression with upward-directed gaze"
+      ],
+      "audio_cues": "Solo female vocalist sings slow, sustained invocations of 'Hari' over a quiet drone without percussion.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:13",
+      "end": "02:21",
+      "caption": "Keeping her palms joined overhead, she sinks gracefully onto her knees, lowers her hands to her chest, and bows low to the floor in devotion.",
+      "character": "Radha",
+      "narrative": "Overcome with devotion, Radha kneels to the ground and bows deeply in humility before confronting her beloved.",
+      "emotion": "Humble devotion and surrender",
+      "visual_cues": [
+        "Controlled descent from standing into a kneeling posture at 00:13–00:14 with palms still pressed together overhead",
+        "Lowers joined palms down in front of her face and chest at 00:15–00:16 with bowed head",
+        "Glances upward briefly at 00:18 before placing both hands flat on the floor in a deep bow at 00:19–00:21"
+      ],
+      "audio_cues": "Final drawn-out vocal phrase 'Hari' resolves at 00:18, followed by a brief, gentle bamboo flute phrase from 00:19 to 00:21.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:21",
+      "end": "02:30",
+      "caption": "Seated on the floor, Radha turns away with a wounded expression and pushes her open palm outward, telling Krishna to leave as the singer calls his names.",
+      "character": "Radha",
+      "narrative": "Hurt by Krishna's infidelity, Radha refuses to welcome him and firmly motions for Madhava (Keshava) to go away.",
+      "emotion": "Hurt pride and reproach",
+      "visual_cues": [
+        "Seated side-saddle on the floor, turning her torso and head away from her extended right hand",
+        "Furrowed brows, downturned mouth, and pained sidelong glances at 00:23–00:29",
+        "Repeated outward pushing gestures with an open vertical palm (pataka mudra) at 00:24 and 00:29 while her left hand guards her chest"
+      ],
+      "audio_cues": "Vocalist sings 'Yahi Madhava, yahi Keshava' ('Leave, Madhava; leave, Keshava') accompanied by light cymbal beats.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:30",
+      "end": "02:40",
+      "caption": "Touching her fingers near her lips and twining her hands together, she rejects his deceitful words and pushes him away with an averted, reproachful gaze.",
+      "character": "Radha",
+      "narrative": "Radha accuses Krishna of speaking false excuses and firmly pushes away his attempts to sweet-talk her.",
+      "emotion": "Disillusionment and indignation",
+      "visual_cues": [
+        "Brings pinched fingers of her right hand near her lips at 00:31–00:32 to signify speech",
+        "Intertwines her fingers together in front of her chest at 00:34–00:35 to depict tangled, deceitful words",
+        "Extends her right arm firmly outward with an open palm at 00:36–00:39 while turning her face away with closed eyes"
+      ],
+      "audio_cues": "Vocalist sings 'Ma vada kaitavavadam' ('Do not speak deceitful words') over steady, measured percussion.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:40",
+      "end": "02:49",
+      "caption": "As the singer repeats the plea against deceitful speech, Radha shields her ear with one hand and pushes outward with the other, refusing to listen.",
+      "character": "Radha",
+      "narrative": "Unwilling to hear any more of Krishna's lies, Radha blocks her ear and turns her face away in resolute rejection.",
+      "emotion": "Defiant hurt and refusal",
+      "visual_cues": [
+        "Brings palms together near her chest at 00:41–00:42 before gesturing near her lips at 00:43–00:44",
+        "Raises her open left palm right beside her ear and neck at 00:46–00:48 to show she refuses to listen",
+        "Pushes her open right palm outward while tilting her head away with pained, tightly shut eyes"
+      ],
+      "audio_cues": "Second, more intense vocal repetition of 'Ma vada kaitavavadam' supported by crisp cymbal strikes.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:49",
+      "end": "03:00",
+      "caption": "Looking down in quiet sorrow during a brief flute pause, she sweeps both hands outward and raises her palm again to dismiss Krishna as the refrain returns.",
+      "character": "Radha",
+      "narrative": "Despite her lingering grief, Radha repeats her command for Krishna to depart as the song returns to its opening refrain.",
+      "emotion": "Sorrowful resolve",
+      "visual_cues": [
+        "Lowers her hands and gazes downward in quiet sadness during the instrumental pause at 00:49–00:50",
+        "Looks upward with a grieved expression while holding her left hand near her upper arm at 00:51–00:53",
+        "Sweeps both hands outward in a flowing gesture at 00:54–00:56 and raises her open right palm at 00:58–00:59 to motion him away"
+      ],
+      "audio_cues": "A short melodic bamboo flute interlude at 00:48–00:50 leads back into the vocal refrain 'Yahi Madhava, yahi Keshava'.",
+      "confidence": "high"
+    }
+  ]
+}

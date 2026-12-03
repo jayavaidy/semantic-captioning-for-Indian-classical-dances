@@ -1,0 +1,110 @@
+{
+  "dance_form_guess": "Kuchipudi",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:06",
+      "caption": "With arms arched overhead, the dancer taps her feet rhythmically. Portraying Satyabhama, she smiles warmly and tilts her head with proud grace as her name is sung.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama responds gracefully as her name is called, displaying her dignified beauty and poise.",
+      "emotion": "Pride and grace",
+      "visual_cues": [
+        "Holding a bent-knee stance (aramandi) with both arms curved overhead and fingertips touching above the crown",
+        "Sweeping the right arm downward toward the foot at 00:01 and returning overhead while tapping feet to the beat",
+        "Warm, confident smile and subtle head tilts"
+      ],
+      "audio_cues": "Female vocalist sings 'Satyabhamane, Satyabhamane' interspersed with brief spoken rhythmic syllables over mridangam drum and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:06",
+      "end": "02:16",
+      "caption": "Opening her arms wide to spoken drum syllables, she transitions into brisk side steps. Holding one hand near her chest, Satyabhama glances sideways with dignified pride.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama steps proudly across the stage while the song continues calling out her name.",
+      "emotion": "Dignified pride",
+      "visual_cues": [
+        "Extending both arms straight out horizontally at shoulder height with flat open palms at 00:08-00:09",
+        "Curving the right hand near the chest with delicate finger mudras while holding the left hand near the hip",
+        "Brisk lateral stepping footwork paired with sideways glances and a poised smile"
+      ],
+      "audio_cues": "Spoken rhythmic syllables ('tattakita takita...', 'tat tat tat...') alternating with sung 'Satyabhamane, Satyabhamane' and percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "02:16",
+      "end": "02:23",
+      "caption": "Taking hold of her long jeweled braid, Satyabhama steps rhythmically across the stage. Her tilted head and gentle smile express coy pride as the singer calls her name.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama holds her jeweled braid and moves gracefully, displaying coquettish pride as her name is sung.",
+      "emotion": "Coy pride and grace",
+      "visual_cues": [
+        "Picking up the tip of her long jeweled braid with her right hand at 00:16 and holding it gracefully",
+        "Extending her left arm gently outward while stepping forward and side to side with soft hip sways",
+        "Tilted head and serene, self-assured smile"
+      ],
+      "audio_cues": "Female vocalist sings 'Satyabhamane, Satyabhamane' with melodic ornamentation over steady percussion and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:23",
+      "end": "02:34",
+      "caption": "Praised as a charming beauty, Satyabhama touches her hand near her cheek and sweeps her arms low. She completes a smooth full turn and reclaims her jeweled braid.",
+      "character": "Satyabhama",
+      "narrative": "As the verse praises her charm and loveliness, Satyabhama gestures delicately near her face, turns gracefully, and holds her braid again.",
+      "emotion": "Playful charm and pride",
+      "visual_cues": [
+        "Bending her knees and resting her right hand delicately near her cheek at 00:25 with an endearing expression",
+        "Sweeping both hands low in front of her knees (00:27) before lifting them beside her shoulders (00:28)",
+        "Executing a smooth 360-degree turn (00:29-00:32) and taking hold of her jeweled braid again at 00:33"
+      ],
+      "audio_cues": "Female vocalist sings 'Vayyaari muddula vayyaari, Satyabhamane, Satyabhamane' (Charming, lovely beauty, Satyabhama) over steady percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "02:34",
+      "end": "02:44",
+      "caption": "Swaying gracefully to the repeated verse, she gestures near her shoulder and opens both arms wide. Another smooth turn brings her back to hold her braid confidently.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama sways with coquettish grace, sweeps her arms outward, and completes a poised turn as her beauty is praised again.",
+      "emotion": "Coquettish charm and confidence",
+      "visual_cues": [
+        "Swaying side to side and touching her hand gracefully near her shoulder with a tilted head (00:36-00:37)",
+        "Bending forward with a low arm sweep (00:38) and opening both arms wide at shoulder height (00:39)",
+        "Completing a smooth full turn (00:40-00:42) and holding her jeweled braid with a radiant smile (00:43-00:44)"
+      ],
+      "audio_cues": "Second repetition of 'Vayyaari muddula vayyaari, Satyabhamane, Satyabhamane' accompanied by mridangam and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:44",
+      "end": "02:56",
+      "caption": "Touching her cheeks delicately and sweeping her hands low, Satyabhama embodies playful grace. She then executes a low spinning turn while holding her braid before rising upright.",
+      "character": "Satyabhama",
+      "narrative": "Continuing to embody the charming heroine, Satyabhama frames her face with delicate gestures and performs a low spinning turn.",
+      "emotion": "Joyful grace and self-assurance",
+      "visual_cues": [
+        "Touching her fingertips delicately near both cheeks (00:48) and sweeping her hands downward in front of her knees (00:49)",
+        "Curving both arms beside her head (00:50) before dropping into a low bent-knee spin while holding her braid (00:51-00:55)",
+        "Rising smoothly back to an upright stance facing forward at 00:56"
+      ],
+      "audio_cues": "Third repetition of 'Vayyaari muddula vayyaari, Satyabhamane, Satyabhamane' backed by energetic percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "02:56",
+      "end": "03:00",
+      "caption": "In a pure rhythmic closing sequence with no story, she drops into a deep squat and springs into a sculpted pose with one knee lifted to drum syllables.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Dropping symmetrically into a deep full squat at 00:57 with both forearms held horizontally across the chest",
+        "Springing up into a diagonal lunge to the right at 00:58-01:00 with the right arm extended forward and left knee lifted"
+      ],
+      "audio_cues": "Singing pauses for crisp spoken rhythmic syllables ('tat dhit ta tat...') accented by barrel drum strokes and cymbals",
+      "confidence": "high"
+    }
+  ]
+}

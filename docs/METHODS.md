@@ -1,0 +1,422 @@
+# How the project was done
+
+This document explains what the project did and how each step was carried
+out, from finding videos to scoring captions. The code for each step is in
+`scripts/`; the commands are listed in [Reproducing the study](#9-reproducing-the-study).
+
+## 1. Goal
+
+People with no training in Indian classical dance often can't follow what a
+performance is about: who the dancer is playing, what is happening in the
+story, and what is being felt. Captions that explain this would make
+performances accessible to more viewers.
+
+The project asks: **how well can a current multimodal model write such
+captions zero-shot, from the video alone?** It measures:
+
+- which key moments of the story the captions explain, against
+  human-written reference events
+- whether the model tells storytelling from pure dance
+- whether it makes up a story when there is none (on pure-dance clips)
+- whether the captions are short enough to read as subtitles
+
+## 2. Dance forms and video types
+
+The study covers the eight Indian classical dance forms recognised by the
+Sangeet Natak Akademi: Bharatanatyam, Kathak, Kathakali, Kuchipudi, Odissi,
+Manipuri, Mohiniattam and Sattriya.
+
+Each form has two kinds of video:
+
+- **Storytelling (abhinaya).** The dancer acts out a song or a story through
+  gesture and expression. These clips test whether the model understands
+  characters, narrative and emotion.
+- **Pure dance (nritta).** Rhythmic dance with no story. These clips test
+  whether the model invents a story where none exists.
+
+Video keys have the form `<form>_<type><number>`. The form codes are bha, kat,
+kkl, kuc, odi, man, moh and sat. The type is `s` for storytelling and `n` for
+pure dance. For example, `odi_s01` is the first Odissi storytelling video.
+
+## 3. Video selection
+
+All videos are public YouTube recordings. Only links and annotations are
+stored in this repository; the downloaded clips stay local (`videos/` is
+ignored by git).
+
+### 3.1 Search and shortlist
+1. **Search.** `scripts/find_videos.py` queried the YouTube Data API v3 with
+   form-specific queries for each form and type, for example "Bharatanatyam
+   padam abhinaya" or "Kathak tatkar teentaal". This gave 505 candidates in
+   `data/candidates.csv`, with title, channel, length and caption-track
+   information.
+2. **Shortlist.** `scripts/shortlist.py` did the following:
+   - dropped obvious non-performances by title: tutorials, classes, lessons,
+     workshops, talks, shorts, reactions
+   - preferred videos 2–15 minutes long whose title names the piece type
+     searched for
+   - kept at most one video per channel for each form and type
+   - kept the top 10 storytelling and 5 pure-dance videos per form
+
+   This left 120 videos in `data/shortlist.csv`.
+
+### 3.2 Screening
+3. **Frame screening with ChatGPT.** ChatGPT received the shortlist and the
+   candidate list with a fixed, generic prompt (`prompts/selection_prompt.md`).
+   It worked one form at a time:
+   - it looked at individual frames about once a minute, with YouTube
+     auto-captions off, and checked each video against the rules below
+   - it replaced rejects from the candidate list until each form had 5
+     storytelling and 2 pure-dance videos
+   - it searched the web for published lyrics and English translations of 2
+     storytelling pieces per form (`annotations/lyrics.md`)
+
+   Every decision and its reason is logged in `data/screening_log.csv`: 169
+   decisions, of which 55 were accepted, 94 rejected and 20 left unknown.
+
+   ChatGPT saw single frames, not continuous video or audio, so it could not
+   judge whole passages. Final acceptance was by hand (step 4).
+4. **Hand check.** Each video was watched to confirm it is a real performance
+   of the form and type, and that nothing on screen gives the story away.
+
+### 3.3 Selection rules
+
+**Rejected:**
+- uploaded caption or subtitle tracks
+- on-screen subtitles, lyrics, or any text naming the piece, characters or
+  story (title cards, cast cards, story explanations)
+- classes, rehearsals, demonstrations, talks, and presenter-led features
+- videos where the dancer isn't visible
+
+**Allowed:**
+- videos with only auto-generated YouTube captions, since the model gets an
+  uploaded clip without them
+- incidental background text that doesn't name the piece: venue banners,
+  event or academy names, website addresses, watermarks
+
+The background-text allowance was added during screening. Under the original
+"no on-screen text" rule, 37 of the 44 Kathakali candidates were rejected,
+mostly for stage banners, which appear in nearly all recorded Kathakali.
+Venue text doesn't reveal the story, so allowing it doesn't defeat the rule's
+purpose.
+
+### 3.4 Changes after screening
+- **Replacement:** `man_n02` was replaced. The original was a Pung and Dhol
+  Cholom drum dance that looked like folk rather than classical Manipuri; the
+  new video is a classical Nritta Prabandha solo.
+- **Reclassification:** `kat_n02` (a Teental recital) turned out not to be pure
+  dance in the chosen minute, so it was renamed `kat_s06` and used as a
+  window-only storytelling clip. A new pure-dance clip, `kat_n03` (a Teen Taal
+  group performance from the candidate list), was checked by hand and added in
+  its place.
+- **Reductions:** to fit the time available, the set was cut from 7 to 5 videos
+  per form: 3 storytelling and 2 pure dance. The clips dropped first were
+  those with an unknown piece, duplicated stories, obstructions, or very short
+  footage. Dropped videos and their reasons are in `data/skipped_videos.csv`.
+- **Dataset notes:** per-video notes from screening are in the `notes` column
+  of `data/videos.csv`, and cautions for each form are in
+  `data/selection_notes.md`.
+
+**Final set: 40 videos, 5 per form: 24 storytelling and 16 pure dance.**
+
+| | Storytelling clips with key events | Storytelling clips, window only | Pure dance |
+|---|---|---|---|
+| Bharatanatyam | bha_s02, bha_s04, bha_s05 | | bha_n01, bha_n02 |
+| Kathak | kat_s02, kat_s04 | kat_s06 | kat_n01, kat_n03 |
+| Sattriya | sat_s03, sat_s04, sat_s05 | | sat_n01, sat_n02 |
+| Manipuri | man_s02, man_s04 | man_s01 | man_n01, man_n02 |
+| Kathakali | | kkl_s01, kkl_s02, kkl_s04 | kkl_n01, kkl_n02 |
+| Kuchipudi | | kuc_s02, kuc_s03, kuc_s05 | kuc_n01, kuc_n02 |
+| Odissi | | odi_s01, odi_s02, odi_s03 | odi_n01, odi_n02 |
+| Mohiniattam | | moh_s01, moh_s02, moh_s04 | moh_n01, moh_n02 |
+
+Key events were written for 10 storytelling clips in four forms; the other
+14 storytelling clips are window only (see section 5).
+
+## 4. Clip windows
+
+Each video is evaluated on **one continuous 60-second window**
+(`clip_start` and `clip_end` in `data/videos.csv`, measured from the start of
+the full video). Only that window is captioned, annotated and scored.
+
+- **Storytelling clips:** the window is a minute in which the dancer clearly
+  acts out the song, chosen together with the key events.
+- **Pure-dance clips:** the window is a minute of continuous dancing from the
+  middle of the video, avoiding intros, credits and end screens.
+
+`scripts/download_clips.py` downloads just that window of each video as
+`videos/<key>.mp4` (720p at most), using yt-dlp and ffmpeg.
+
+## 5. Reference annotation (key events)
+
+For storytelling clips, a reference list of **key events** was written: the
+2–5 moments in the window that a good caption should mention. They are in
+`annotations/reference_events.csv`, with these columns:
+
+| Column | Meaning |
+|---|---|
+| `start`, `end` | when the event happens, in full-video time |
+| `character` | who the dancer portrays |
+| `visible_action` | what the body does, which anyone could see |
+| `interpretation` | what it means in the story |
+| `alternatives` | other readings that are also accepted |
+| `evidence` | translation, lyric, video description, or gesture only |
+| `expert_confidence` | `high` (confirmed by lyrics or very clear), `medium` (clear from the gesture), `low` (a guess) |
+
+**How they were written:**
+- The annotators were not dance experts. A helper and the author watched each
+  clip with captions off and described actions in plain words.
+- Meanings were taken from the published translations in
+  `annotations/lyrics.md` and from video descriptions, not from personal
+  interpretation.
+- No AI tools were used for the reference, because it is used to grade an AI.
+- Events were written **before** any model output was seen, and not changed
+  afterwards.
+- Events marked `low` are kept but left out of scoring.
+- Clips where the annotators couldn't make out the story are kept as
+  **window only**: no events, but they still count for performance-type
+  accuracy and readability.
+
+## 6. Captioning with Gemini
+
+- **Model:** Gemini Hydrogen, in the Gemini app on a student account, with
+  **high** thinking. The same settings were used for every video. (The newer
+  Gemini Neon was tried first, but it returned errors in the app, so no videos
+  were captioned with it.)
+- **Input:** the downloaded 60-second clip, uploaded directly. The Gemini app
+  couldn't open YouTube links, and uploading also hides the video's title,
+  description and auto-captions from the model.
+- **Prompt:** the fixed prompt in `prompts/caption_prompt.md`, with one line
+  added giving the clip's length. The model is asked to:
+  - first decide whether the clip is storytelling or pure dance
+  - then give time-stamped segments, each with a caption (at most 30 words),
+    the character, the narrative, the emotion, the visual cues, the audio
+    cues, and a confidence level
+  - not invent a story for pure dance, and use no outside information about
+    the video
+
+  The reply must be JSON.
+- **Procedure:** `scripts/gemini_app.py` handles each video in four steps:
+  1. `prompt KEY` copies the prompt to the clipboard.
+  2. The clip is attached in a **new chat** for each video, so earlier videos
+     can't influence the next one.
+  3. The reply is copied.
+  4. `save KEY` checks the JSON, converts clip times (00:00–01:00) to
+     full-video times, and writes `outputs/gemini/KEY_run1.json`.
+- **Runs:** one run per video.
+
+## 7. Scoring
+
+### 7.1 Labelling
+
+The main measure is **event coverage**: for each key event, does
+a caption that overlaps it in time describe what happens and what it means?
+This is the core question for a viewer who wants to follow the performance.
+
+**Event coverage** (`annotations/event_coverage.csv`, one row per key event,
+37 events in 10 clips):
+
+- `scripts/make_label_sheets.py` creates the rows. Next to each event's
+  action (`event_action`) and meaning (`event_interpretation`), it lists the
+  full text of every Gemini caption whose time span overlaps the event
+  (`overlapping_captions`), with its number, times, character and narrative.
+- The captions are matched to events by time only and copied exactly as
+  Gemini wrote them; nothing is summarised or judged automatically.
+- Each event was then labelled. **Because of time, the coverage labels were
+  assigned by an AI assistant (Claude, rater `C`), not by a person.** It
+  compared the caption text with the human-written action, meaning and
+  accepted alternatives. Each label has a one-line reason in `judge_note`, so
+  it can be checked. The reference events themselves are human-written, and
+  Claude did not see the videos:
+  - `covered`: an overlapping caption gets both the action and the meaning right
+  - `partial`: it gets only one of them right
+  - `missed`: it gets neither, or no caption overlaps the event
+- `segment` holds the caption that matches best (pre-filled with the one that
+  overlaps most), and is used for the timing score.
+
+**Claim-level labels** (`annotations/claim_labels.csv`) were prepared but not
+completed, for lack of time:
+
+- The sheet has one row per claim: each caption's character, narrative and
+  emotion, plus its first visual cue. Visual cues were sampled, one per
+  caption, about a third of all cues. That gives 256 claims for the 10 clips.
+- Each row would be labelled `supported`, `unverifiable`, `contradicted` or
+  `invented`.
+- `score.py` ignores unlabelled rows. A repeated claim (same clip, type and
+  text) takes the label of its first labelled occurrence.
+- Claim-level precision and hallucination are therefore left as future work.
+
+### 7.2 Metrics
+`scripts/score.py` computes the following from those files and the outputs,
+and writes `results/metrics.json`:
+
+| Metric | Definition |
+|---|---|
+| **Key-event recall (and partial)** | share of key events covered (or partial); the main result |
+| Temporal IoU | overlap between a key event and the caption that covers it; also the share with IoU ≥ 0.5 |
+| Performance-type accuracy | storytelling vs pure dance, compared with the ground truth |
+| Invented-story rate (pure dance) | share of pure-dance clips where a caption names a character or narrative at medium or high confidence; computed automatically, and from labels where available |
+| Readability pass rate | captions at least 1.5 s long, at most 17 characters per second, and at most 84 characters; also reported separately (median length, share within 84 characters, share within 17 characters per second) |
+
+`score.py` can also compute visual and interpretive precision and
+hallucination, and calibration by confidence level, from claim labels. These
+were not computed in this study, because the claim labels were not completed.
+
+**Agreement:** a second label pass (for example a human pass as rater `A`)
+can be compared with the AI labels by running `score.py --agreement`, which
+gives κ for claim labels, claim types and coverage. This was not done for lack
+of time, so all coverage labels come from a single AI pass.
+
+## 8. Captions on video
+
+`scripts/to_srt.py` turns an output into an `.srt` subtitle file. With
+`--burn`, it uses ffmpeg to write a copy of the clip with the captions burned
+in (`videos/captioned/`). This was used for the demo clips in the
+presentation.
+
+## 9. Reproducing the study
+
+```powershell
+pip install -r requirements.txt
+winget install Gyan.FFmpeg            # yt-dlp needs ffmpeg to cut clips
+
+# video selection (already done; results are in data/)
+$env:YOUTUBE_API_KEY = "..."
+python scripts/find_videos.py         # -> data/candidates.csv
+python scripts/shortlist.py           # -> data/shortlist.csv
+# screening: prompts/selection_prompt.md -> data/screening_log.csv, data/videos.csv
+
+# clips and captions
+python scripts/download_clips.py      # -> videos/<key>.mp4 (60 s windows)
+python scripts/gemini_app.py prompt KEY   # then a new Gemini chat: attach clip, paste, copy reply
+python scripts/gemini_app.py save KEY     # -> outputs/gemini/KEY_run1.json
+python scripts/gemini_app.py todo         # what is left
+
+# scoring
+python scripts/make_label_sheets.py   # pre-fill the label sheets, then fill coverage and judge_note
+python scripts/score.py               # -> results/metrics.json (uses the rater with labels, here C)
+
+# demo
+python scripts/to_srt.py --only KEY --burn
+```
+
+## 10. Limitations
+
+- **Small sample:** 3 storytelling and 2 pure-dance clips per form, one
+  60-second window each, and one model run each. Key events cover 10 of the 24
+  storytelling clips, in four forms (Bharatanatyam, Kathak, Sattriya,
+  Manipuri). Kathakali, Kuchipudi, Odissi and Mohiniattam are scored only on
+  the automatic metrics.
+- **Non-expert reference:** the key events were written by non-experts from
+  published translations. Confidence is marked for each event, and
+  low-confidence events are excluded from scoring. An expert reference is
+  future work.
+- **Event length varies:** some events are a few seconds long and others close
+  to a minute. This mainly affects the timing score.
+- **Narrow story variety in places:** for example, the Kuchipudi storytelling
+  clips are all Bhama Kalapam, and the Sattriya clips include several Krishna
+  invocations.
+- **Screening:** it was frame-based and assisted by ChatGPT, then checked by
+  hand. Background venue text was allowed.
+- **Link rot:** one video (`bha_s05`) was removed from YouTube after its clip
+  was downloaded, so it can't be re-downloaded from the link in `videos.csv`.
+- **One model:** a planned comparison with Qwen3-Omni and an audio-removal
+  ablation, testing whether story claims come from the music or the lyrics,
+  were not carried out for lack of time.
+- **Scoring:** event coverage was judged by an AI assistant from text (caption
+  versus human-written event), not by a person watching the clip, with no
+  second rater; and no claim-level precision was computed, so wrong or invented
+  details outside the key events are not measured.
+  A judge model that watches the video would be useful future work.
+
+## 11. Changes from the original plan
+
+| Original plan | What was done | Why |
+|---|---|---|
+| Gemini 3.1 Pro and Qwen3-Omni compared | Gemini only (Hydrogen, high thinking) | no time to set up a GPU for Qwen; Neon, the newest model, failed in the app |
+| Gemini given the YouTube link | the 60 s clip uploaded | the app couldn't open links; uploading also hides the title and auto-captions |
+| 56 videos, 7 per form | 40 videos, 5 per form | time |
+| 1–2 minute windows | one 60 s window | less to annotate and label; equal-length clips |
+| Key events and full rubric on 2 clips per form | key events on 10 clips in 4 forms; window-only elsewhere | time; non-expert annotators couldn't read some forms |
+| Three runs per video | one run | time |
+| Every claim labelled by hand (precision, hallucination, calibration) | event coverage only, judged by an AI assistant against the human reference; claim labels left for future work | time; coverage answers the main question with far fewer labels |
+| Second rater, then self-agreement | single AI labelling pass | no second rater available; no time for human labelling |
+| Audio-removal ablation | not done | time |
+
+## 12. Future work
+
+- **Expert reference:** key events written by trained dancers for all 8 forms,
+  and more clips per form.
+- **Second model:** a comparison with Qwen3-Omni (open weights) on the same
+  uploaded clips.
+- **Audio-removal ablation:** test whether story claims come from the visuals
+  or from the music and lyrics.
+- **Several runs per video:** measure how stable the captions are.
+- **Claim-level labelling:** precision, hallucination and calibration, using
+  the prepared `claim_labels.csv`.
+- **Human scoring:** a person labels event coverage for the same 35 events
+  (rater `A`), ideally while watching the clips rather than from text alone.
+- **AI vs human comparison:** compare the AI (rater `C`) and human (rater `A`)
+  labels with `score.py --agreement` (weighted κ and the share of exact
+  matches), to see whether an AI judge can be trusted for this task, and on
+  which kinds of events the two disagree.
+- **Second human rater:** inter-annotator agreement between two people, to
+  measure how subjective the coverage labels are.
+- **Video-grounded judge:** an LLM judge that watches the clip, not only the
+  captions, so labelling can scale.
+- **User study:** with viewers new to the form, to see whether the captions
+  actually help them follow the performance.
+
+## 13. Results
+
+**Gemini Hydrogen (high thinking), 40 clips, one run each.** Key-event
+coverage was judged by an AI assistant (Claude) against the human-written
+events (see 7.1).
+
+| Metric | Result |
+|---|---|
+| Key events fully covered (action and meaning) | **46%** (16 of 35) |
+| Key events partly covered | 29% (10 of 35) |
+| Key events missed | 26% (9 of 35) |
+| Mean temporal IoU of the covering caption | 0.47 |
+| Storytelling vs pure dance said correctly | **95%** (38 of 40) |
+| Pure-dance clips given an invented story | 12.5% (2 of 16: kkl_n01, man_n02) |
+| Captions meeting all readability limits | **0%** (median caption 150 characters; limit 84) |
+
+Coverage by form (fully / partly / missed): Sattriya 7 / 3 / 2,
+Bharatanatyam 5 / 3 / 1, Kathak 3 / 1 / 4, Manipuri 1 / 3 / 2.
+
+**What went well**
+- Gemini almost always tells storytelling from pure dance (38 of 40), and
+  on 14 of 16 pure-dance clips it did not invent a story.
+- When it covers an event, it often gets the meaning, not just the movement.
+  All four events of sat_s05 were covered.
+
+**What went wrong**
+- *Wrong character:* in man_s04 Radha was described as a "military commander
+  (Senapati)".
+- *Missed the story start:* in kat_s02 the first three events were called
+  pure dance, so only the last event was covered.
+- *Right gesture, opposite meaning:* in kat_s04 a pulling-back gesture was read
+  as pushing away; in bha_s05 removing jewellery was read as adjusting it.
+- *Invented stories:* kkl_n01 (Kathakali pure dance) was described as "noble
+  male and female characters", and man_n02 (Manipuri pure dance) as Radha
+  and Krishna celebrating Holi.
+- *Too long to read:* no caption met the 84-character limit, and fewer than
+  half (47%) could be read at 17 characters per second.
+
+**Conclusions (what we learned)**
+1. A current model can give a useful *rough* idea of a classical dance piece:
+   nearly half the key moments are explained fully and three quarters at
+   least partly, with no title, lyrics or notes.
+2. It is not reliable enough to stand alone: about a quarter of key moments
+   are missed, and some errors (a wrong character, an opposite meaning) would
+   actively mislead a new viewer.
+3. Results vary by form: better on Sattriya and Bharatanatyam, weaker on
+   Kathak and Manipuri (with only 8 to 12 events per form, this is a hint, not
+   a firm finding).
+4. The captions are written like explanations, not subtitles. Making them
+   usable as accessibility captions needs a length limit in the prompt or a
+   second shortening step.
+5. Small sample, one run, AI-judged coverage and a non-expert reference: these
+   numbers are indicative only (see Limitations).

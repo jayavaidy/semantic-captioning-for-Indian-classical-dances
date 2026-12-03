@@ -1,0 +1,111 @@
+{
+  "dance_form_guess": "Kathakali",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "01:30",
+      "end": "01:38",
+      "caption": "A character in black beard makeup raises a clenched fist and gestures firmly, declaring his resolve to go and fetch a woman.",
+      "character": "Black-bearded character",
+      "narrative": "The character asserts his determination to go and bring back a woman.",
+      "emotion": "Fierce determination and resolve",
+      "visual_cues": [
+        "Performer in black beard makeup, white facial framing, red furry jacket, and ornate crown standing behind a brass oil lamp",
+        "Raising a clenched right fist near the shoulder and thrusting it downward assertively (00:01-00:03)",
+        "Opening the left hand with silver nail extensions and gesturing firmly across the chest with wide, intense eyes (00:05-00:07)"
+      ],
+      "audio_cues": "Male vocalists sing 'Yaami njaan avale aanayippathinu' (I am going to bring her) accompanied by barrel drums, gong, and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "01:38",
+      "end": "01:46",
+      "caption": "Using rolling hand gestures, he acts out traveling to bring her back. Wide eyes and sweeping arm movements emphasize his urgent commitment.",
+      "character": "Black-bearded character",
+      "narrative": "He enacts the journey and action of going to fetch her.",
+      "emotion": "Urgency and commitment",
+      "visual_cues": [
+        "Alternating rolling and pointing hand movements in front of the chest (00:08-00:10)",
+        "Pinching fingers near both cheeks with widened eyes, then drawing palms together at the chest (00:11-00:13)",
+        "Sweeping the left arm high and outward while gazing intently toward the left (00:14-00:15)"
+      ],
+      "audio_cues": "Vocalists repeat 'Yaami njaan avale aanayippathinu' over steady percussion beats",
+      "confidence": "high"
+    },
+    {
+      "start": "01:46",
+      "end": "01:53",
+      "caption": "Touching his hand near his cheek and clenching his fist, the character extends his arm outward to show he will seize and bring her.",
+      "character": "Black-bearded character",
+      "narrative": "He vows decisively that he will take hold of her and bring her.",
+      "emotion": "Stern resolve",
+      "visual_cues": [
+        "Raising the left hand near the cheek with thumb and index finger extended (00:18-00:19)",
+        "Clenching the left fist tightly and thrusting the arm forward toward the left (00:20-00:21)",
+        "Focused, unwavering gaze and flared facial expression"
+      ],
+      "audio_cues": "Continued repetition of 'Yaami njaan avale aanayippathinu' with barrel drum and cymbal accompaniment",
+      "confidence": "high"
+    },
+    {
+      "start": "01:53",
+      "end": "02:01",
+      "caption": "With clenched fists and forceful arm thrusts, he stresses his determination again. He draws his fist to his chest in a bold, resolute stance.",
+      "character": "Black-bearded character",
+      "narrative": "He reiterates his firm determination to carry out the task.",
+      "emotion": "Bold determination",
+      "visual_cues": [
+        "Forceful outward thrusts with clenched fists and broad shoulder movements (00:24-00:28)",
+        "Shifting gaze sharply from side to side while pulsing eyebrows and facial muscles",
+        "Pulling the left fist firmly against the chest and holding a steady forward gaze (00:29-00:31)"
+      ],
+      "audio_cues": "Vocalists sing 'Yaami njaan avale aanayippathinu' with rhythmic drum accents",
+      "confidence": "high"
+    },
+    {
+      "start": "02:01",
+      "end": "02:11",
+      "caption": "Turning sharply in profile to the left and then facing forward, he uses pointed finger gestures and intense facial expressions to reinforce his vow.",
+      "character": "Black-bearded character",
+      "narrative": "He turns side to side, emphasizing his pledge to go and fetch her.",
+      "emotion": "Intense conviction",
+      "visual_cues": [
+        "Turning head and torso into sharp left profile with spread fingers and a raised index finger (00:32-00:34)",
+        "Turning back toward the front and raising the left hand with silver nail extensions (00:35-00:36)",
+        "Expressive eyebrow movements and widened eyes synchronized with the vocal phrasing"
+      ],
+      "audio_cues": "Repeated singing of 'Yaami njaan avale aanayippathinu' accompanied by cymbals and drums",
+      "confidence": "high"
+    },
+    {
+      "start": "02:11",
+      "end": "02:20",
+      "caption": "Stepping into a wide stance, he points decisively and pumps his right arm downward, repeating his pledge to bring her back.",
+      "character": "Black-bearded character",
+      "narrative": "He continues affirming his readiness to depart and bring her.",
+      "emotion": "Steadfast resolve",
+      "visual_cues": [
+        "Turning briefly right with an extended index finger (00:41) before facing forward in a wide-kneed stance",
+        "Holding the left fist near the waist while moving the right arm rhythmically downward (00:45-00:49)",
+        "Intense forward stare and rhythmic upper-body pulses"
+      ],
+      "audio_cues": "Vocalists continue repeating 'Yaami njaan avale aanayippathinu' as drum rhythms build",
+      "confidence": "high"
+    },
+    {
+      "start": "02:20",
+      "end": "02:30",
+      "caption": "Sweeping both arms upward to energetic drumbeats, he then points respectfully toward his master offstage, asking permission to depart and bring her.",
+      "character": "Black-bearded character",
+      "narrative": "After a vigorous rhythmic flourish, he addresses his master and asks permission to leave and fetch her.",
+      "emotion": "Eager readiness and respect",
+      "visual_cues": [
+        "Vigorous vertical bounce in a wide stance with both arms thrown upward and outward (00:51-00:54)",
+        "Gesturing toward his chest and then pointing directly toward the left with an extended index finger (00:55-00:59)",
+        "Attentive, respectful gaze directed toward the left as he requests leave"
+      ],
+      "audio_cues": "Percussion intensifies during the arm sweeps, followed by singers transitioning from 'Yaami njaan avale aanayippathinu' to 'Swamiyathinu vida...' (Lord, grant permission for this...)",
+      "confidence": "high"
+    }
+  ]
+}

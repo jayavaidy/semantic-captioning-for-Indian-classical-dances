@@ -1,0 +1,126 @@
+{
+  "dance_form_guess": "Mohiniyattam",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:05",
+      "caption": "Portraying a lovelorn heroine, the dancer rises from a low stance and waves her hands softly to depict a gentle breeze brushing over her.",
+      "character": "Lovelorn heroine (nayika)",
+      "narrative": "The heroine feels the cool southern breeze blowing across her, awakening thoughts of her absent beloved.",
+      "emotion": "Wistful longing",
+      "visual_cues": [
+        "Starts in a deep bent-knee stance (mandala) with downward-curving hands at 00:00",
+        "Rises smoothly while waving her hands from side to side with soft, undulating wrists from 00:01 to 00:03",
+        "Opens both hands near her shoulders with fluttering fingers at 00:04–00:05 as her gaze follows the imagined breeze"
+      ],
+      "audio_cues": "Male vocalist sings in Malayalam, 'Malaya marutham ettu' ('Touched by the gentle southern breeze'), over a drone and light percussion.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:06",
+      "end": "02:13",
+      "caption": "Placing a hand over her heart, she lets her arms droop and tilts her head with downcast eyes, showing her heart overwhelmed by longing.",
+      "character": "Lovelorn heroine (nayika)",
+      "narrative": "She confides to her friend that the gentle breeze has left her heart weak and overcome with love.",
+      "emotion": "Emotional overwhelm and yearning",
+      "visual_cues": [
+        "Bends her knees and places her right hand flat against her chest at 00:06–00:07",
+        "Lets both arms droop limply downward while swaying gently to the side from 00:08 to 00:11",
+        "Tilts her head sideways with furrowed brows, heavy downcast eyes, and a pleading glance aside at 00:12"
+      ],
+      "audio_cues": "Vocalist sings 'mama manam adhitharam madana-vivashamayi sakhi' ('my heart has become utterly overwhelmed by longing, O friend').",
+      "confidence": "high"
+    },
+    {
+      "start": "02:13",
+      "end": "02:19",
+      "caption": "Turning to address her friend, she gestures toward the breeze again and sinks into a deep knee bend with an upturned, wistful gaze.",
+      "character": "Lovelorn heroine (nayika)",
+      "narrative": "Repeating her confession to her confidante, she again describes how deeply the southern wind affects her.",
+      "emotion": "Tender vulnerability",
+      "visual_cues": [
+        "Turns toward the right with an inviting gesture at 00:13–00:14 and sweeps her right arm diagonally upward at 00:15",
+        "Sinks into a deep knee bend at 00:17–00:18 with open hands raised near shoulder level",
+        "Gazes upward wistfully before drawing her hand back toward her chest"
+      ],
+      "audio_cues": "Vocalist repeats the opening phrase, 'sakhi malaya marutham ettu' ('O friend, touched by the southern breeze').",
+      "confidence": "high"
+    },
+    {
+      "start": "02:19",
+      "end": "02:25",
+      "caption": "Holding both hands over her heart, she lowers her gaze in vulnerability and lets her arms sway weakly to convey deep emotional distress.",
+      "character": "Lovelorn heroine (nayika)",
+      "narrative": "She reiterates how helpless and consumed by longing her mind has become.",
+      "emotion": "Helpless longing and distress",
+      "visual_cues": [
+        "Presses both hands together over her chest at 00:19–00:21 while looking downward with a pained expression",
+        "Lets her hands drift apart and sway downward from 00:23 to 00:25 as her torso leans sideways",
+        "Ends with a soft, appealing sidelong glance toward her imagined friend at 00:25"
+      ],
+      "audio_cues": "Vocalist repeats 'mama manam adhitharam madana-vivashamayi sakhi' over steady percussion.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:26",
+      "end": "02:35",
+      "caption": "Miming a bow and flower-tipped arrows overhead, she suddenly clutches her chest and leans forward to show the piercing agony of love.",
+      "character": "Lovelorn heroine (nayika)",
+      "narrative": "She describes being struck by the flower-arrows of the god of love, which inflict unbearable torment on her.",
+      "emotion": "Love-struck agony and anguish",
+      "visual_cues": [
+        "Gestures toward her confidante at 00:26–00:27, then raises a pinched flower gesture (katakamukha mudra) overhead at 00:28",
+        "Draws both arms across like pulling a bow and releasing arrows between 00:29 and 00:31",
+        "Clutches her chest with both hands and bends forward in pain at 00:34–00:35"
+      ],
+      "audio_cues": "Vocalist sings 'sakhi alarshara parithapam' ('O friend, the torment of love's flower-arrows').",
+      "confidence": "high"
+    },
+    {
+      "start": "02:36",
+      "end": "02:44",
+      "caption": "Gesturing from her lips and framing her hair, she sways gently with an earnest smile as she asks her friend how to express her feelings.",
+      "character": "Lovelorn heroine (nayika)",
+      "narrative": "Addressing her dark-haired young friend intimately, she asks how she can possibly put her inner torment into words.",
+      "emotion": "Earnest intimacy and appeal",
+      "visual_cues": [
+        "Touches her fingers near her lips at 00:36 and opens her hand outward at 00:37 to signify speech",
+        "Raises both hands near her temples and hair at 00:39–00:40 to address her dark-haired friend",
+        "Sways rhythmically from side to side with soft wrists and a warm, earnest smile from 00:41 to 00:44"
+      ],
+      "audio_cues": "Vocalist sings 'cholvathengu ninnaliveni pani bale' ('how can I describe it to you, O dark-haired young maiden').",
+      "confidence": "high"
+    },
+    {
+      "start": "02:45",
+      "end": "02:54",
+      "caption": "Extending one hand toward her friend and resting the other on her heart, she holds a tender, bittersweet expression as the vocal phrase finishes.",
+      "character": "Lovelorn heroine (nayika)",
+      "narrative": "She lingers on her heartfelt plea to her young confidante, holding her longing close to her heart.",
+      "emotion": "Bittersweet tenderness",
+      "visual_cues": [
+        "Extends her right arm diagonally with pinched fingers while resting her left hand on her hip at 00:45–00:48",
+        "Waves her right hand softly at 00:51 before drawing it back over her heart at 00:52–00:54",
+        "Maintains a gentle, poignant smile with subtle head tilts throughout"
+      ],
+      "audio_cues": "Vocalist sustains the word 'bale' ('O young maiden') across melodic flourishes before the singing concludes around 00:54.",
+      "confidence": "high"
+    },
+    {
+      "start": "02:55",
+      "end": "03:00",
+      "caption": "As the singing stops and strings take over, she holds her hand to her heart, sways gracefully to the side, and opens her arms wide.",
+      "character": "Lovelorn heroine (nayika)",
+      "narrative": "Lost in lingering thoughts of her beloved, she sways softly with the instrumental music.",
+      "emotion": "Poised, lingering longing",
+      "visual_cues": [
+        "Holds her right hand over her chest and left arm extended low while swaying gently at 00:55–00:57",
+        "Sweeps both arms to the right in a deep sideways torso bend at 00:58",
+        "Opens both arms outward in a balanced, poised stance at 00:59–01:00"
+      ],
+      "audio_cues": "Bowed strings (violin) and soft percussion continue the melody during an instrumental outro after the vocals end.",
+      "confidence": "high"
+    }
+  ]
+}

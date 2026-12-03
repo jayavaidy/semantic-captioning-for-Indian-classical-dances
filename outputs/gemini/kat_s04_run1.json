@@ -1,0 +1,143 @@
+{
+  "dance_form_guess": "Kathak",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:05",
+      "caption": "Portraying Radha, the dancer turns around from facing away to face the audience, tilting her head with a rapt expression as a distant flute melody begins.",
+      "character": "Radha",
+      "narrative": "Hearing the distant sound of Krishna's flute, Radha turns around in curiosity and begins listening closely.",
+      "emotion": "Alert curiosity and anticipation",
+      "visual_cues": [
+        "Starts facing upstage with her left arm extended diagonally outward at 00:00–00:01",
+        "Pivots smoothly to her left at 00:02 to face the audience",
+        "Holds her right hand near her shoulder and extends her left hand outward at 00:03–00:05",
+        "Tilts her head with an attentive, listening gaze"
+      ],
+      "audio_cues": "Solo bamboo flute (bansuri) enters with a slow, sustained melodic phrase over a soft background drone without percussion.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:05",
+      "end": "00:18",
+      "caption": "Cupping one hand beside her ear, she listens intently to the slow, lyrical flute solo with a soft, enchanted smile and gentle head tilts.",
+      "character": "Radha",
+      "narrative": "Captivated by the sweet music of Krishna's flute, Radha leans into the melody in quiet longing and delight.",
+      "emotion": "Enchantment and longing",
+      "visual_cues": [
+        "Raises her open left hand beside her left ear at 00:06–00:08 to signify listening",
+        "Keeps her right hand poised near her shoulder with soft fingers",
+        "Tilts her head gently from side to side from 00:08 to 00:17 with an upturned, dreamy gaze and serene smile",
+        "Lowers her left hand away from her ear at 00:18 as the phrase finishes"
+      ],
+      "audio_cues": "Expressive, unhurried bamboo flute solo plays lyrical phrases over a continuous drone.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:18",
+      "end": "00:24",
+      "caption": "As brisk drumbeats replace the quiet flute, she lowers her hand, glances alertly to the side, and walks across the stage in search of Krishna.",
+      "character": "Radha",
+      "narrative": "Drawn by the music, Radha sets off eagerly across the stage to find where Krishna is playing.",
+      "emotion": "Eager anticipation",
+      "visual_cues": [
+        "Lowers her hands and shifts her weight at 00:19–00:21 while glancing expectantly toward the left",
+        "Turns to her right at 00:22–00:23 and walks briskly toward the front-right side of the stage",
+        "Poised upright posture with rhythmic steps matched to the incoming beat"
+      ],
+      "audio_cues": "The solo flute pauses around 00:20 as brisk, rhythmic tabla percussion enters to establish a lively tempo.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:24",
+      "end": "00:30",
+      "caption": "Reaching the side of the stage as a lively flute melody enters, she gestures forward and leans back with a playful, teasing expression.",
+      "character": "Radha",
+      "narrative": "Radha spots Krishna blocking her path and reacts with playful surprise as he begins to tease her.",
+      "emotion": "Playful surprise",
+      "visual_cues": [
+        "Gestures forward with alternating hands at 00:24–00:25",
+        "Rests her right hand near her waist and extends her left arm outward at 00:26–00:29",
+        "Leans her torso slightly back while glancing side to side with a coy, amused smile"
+      ],
+      "audio_cues": "A bright, fast-paced bamboo flute melody joins the driving tabla rhythm around 00:25.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:30",
+      "end": "00:38",
+      "caption": "She turns into a poised stance with one arm curved overhead and the other extended, then spins rapidly with her flared skirt swirling outward.",
+      "character": "Radha",
+      "narrative": "Radha strikes a graceful, coy pose in front of Krishna before spinning swiftly as the song begins.",
+      "emotion": "Coy poise",
+      "visual_cues": [
+        "Executes a crisp turn at 00:30–00:31 into a forward-angled stance",
+        "Holds her right arm curved gracefully above her head and her left hand extended outward at shoulder height from 00:32 to 00:36",
+        "Performs a fast full-body spin (chakkar) at 00:36–00:38 with her turquoise skirt flaring wide"
+      ],
+      "audio_cues": "Brisk flute and tabla phrases build rhythmic momentum, leading into the vocal entrance at 00:38.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:38",
+      "end": "00:43",
+      "caption": "As the singer asks Shyam to stop teasing and let her go, she pushes both hands outward and turns away with a protesting frown.",
+      "character": "Radha",
+      "narrative": "Krishna tries to stop Radha on the path, and she pushes his hands away, telling Shyam to step aside and let her pass.",
+      "emotion": "Playful protest and indignation",
+      "visual_cues": [
+        "Leans forward and pushes both hands outward at 00:39–00:40 as if freeing herself",
+        "Draws her right hand to her chest while extending her left palm outward in a firm stop gesture at 00:41",
+        "Turns her face away at 00:42–00:43 with furrowed brows and a pouty, protesting expression"
+      ],
+      "audio_cues": "Male vocalist sings in Hindi, 'Jaane de, jaane de mohe, hato chhedo na Shyam' ('Let me go, step aside and do not tease me, Shyam'), over tabla and harmonium.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:43",
+      "end": "00:50",
+      "caption": "Spinning out of his reach, she shields her cheek with one hand and waves him away with the other in shy, playful annoyance.",
+      "character": "Radha",
+      "narrative": "Pulling away from Krishna's grasp, Radha shyly shields her face and waves him off as he keeps teasing her.",
+      "emotion": "Shy, playful annoyance",
+      "visual_cues": [
+        "Completes a fast spin at 00:43–00:44, landing in a low, leaning stance",
+        "Raises her right hand beside her cheek and ear at 00:45–00:46 while extending her left arm outward to ward him off",
+        "Crosses her right hand over her left shoulder at 00:47 and sweeps her arm outward at 00:48–00:49"
+      ],
+      "audio_cues": "Second sung repetition of 'Jaane de, jaane de mohe, hato chhedo na Shyam' accompanied by steady tabla rhythms.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:50",
+      "end": "00:55",
+      "caption": "Crossing her arms tightly over her chest, she raises her wrists overhead in an exasperated plea to be let go before spinning again.",
+      "character": "Radha",
+      "narrative": "Growing exasperated by Krishna's persistence, Radha clutches her arms across her chest and raises her hands in an emphatic plea to be released.",
+      "emotion": "Exasperated pleading",
+      "visual_cues": [
+        "Crosses both wrists firmly across her chest at 00:50–00:51 with a stern, downcast gaze",
+        "Lifts her crossed wrists upward in front of her face and overhead at 00:52–00:53",
+        "Drops her arms and executes a rapid spin at 00:54–00:55 with her skirt flaring outward"
+      ],
+      "audio_cues": "Third vocal repetition of 'Jaane de, jaane de mohe, hato chhedo na Shyam' over continuous percussion.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:55",
+      "end": "01:00",
+      "caption": "Finishing her spin, she pushes her hand outward in refusal, shakes her head at Krishna's teasing, and turns away as the refrain continues.",
+      "character": "Radha",
+      "narrative": "Radha once again pushes Krishna back, shakes her head in refusal, and spins away in lingering protest.",
+      "emotion": "Defiant, playful refusal",
+      "visual_cues": [
+        "Extends her right palm outward at 00:56–00:57 to push him away",
+        "Places her left hand near her shoulder at 00:57–00:58 while shaking her head slightly with a firm expression",
+        "Executes a quick turn at 00:58–00:59 and finishes facing forward with her hand held across her chest at 01:00"
+      ],
+      "audio_cues": "Fourth repetition of the refrain 'Jaane de, jaane de mohe, hato chhedo na...' plays through the end of the clip.",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "dance_form_guess": "Kathak",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "00:00",
+      "end": "00:07",
+      "caption": "Seated on the floor, the dancer rotates her wrists gracefully to upbeat music before rising with a smooth spin.",
+      "character": null,
+      "narrative": null,
+      "emotion": "Joy and poise",
+      "visual_cues": [
+        "Seated cross-legged on the floor with hands moving in delicate wrist rotations",
+        "Warm smile and subtle side-to-side head movements",
+        "Rising smoothly to stand while completing a full-body turn"
+      ],
+      "audio_cues": "Upbeat harmonium melody accompanied by steady tabla percussion.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:07",
+      "end": "00:13",
+      "caption": "Standing upright, she holds a poised hand gesture at her chest and accents the recited rhythm with subtle head and shoulder movements.",
+      "character": null,
+      "narrative": null,
+      "emotion": "Poise and focus",
+      "visual_cues": [
+        "Upright standing posture with right hand held near the chest and left arm extended outward",
+        "Subtle chest, shoulder, and head accents aligned with the rhythmic beats",
+        "Alert gaze shifting gently from side to side"
+      ],
+      "audio_cues": "A male voice recites rhythmic dance syllables ('dha dhin dhin dha, taka tirakita') over tabla and harmonium.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:13",
+      "end": "00:23",
+      "caption": "She leans forward with extended arms during rapid rhythmic syllables, then executes fast spins and strikes a sharp final pose.",
+      "character": null,
+      "narrative": null,
+      "emotion": "Energy and precision",
+      "visual_cues": [
+        "Leaning forward with both arms extended in parallel and hands held in soft fists while stepping briskly",
+        "Rapid spinning turns (chakkars) with arms sweeping overhead",
+        "Stopping abruptly in a sculpted final pose with right arm curved above the head and eyes cast downward"
+      ],
+      "audio_cues": "Fast recited syllables ('taka tirakita', 'thei ta thei, thei thei tat') accelerate to a crisp rhythmic climax.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:23",
+      "end": "00:32",
+      "caption": "As a slow vocal melody begins, she covers her mouth in sudden hesitation and gently lifts her skirt hem as if preparing to step carefully.",
+      "character": "Gopi (milkmaid) or Radha",
+      "narrative": "The dancer transitions into storytelling, expressing shy surprise and caution before setting out on her way.",
+      "emotion": "Hesitation and shyness",
+      "visual_cues": [
+        "Raising her right hand to her lips with wide, startled eyes",
+        "Lowering her gaze and touching her chest softly",
+        "Pinching and lifting the hem of her green skirt slightly as if preparing to walk cautiously"
+      ],
+      "audio_cues": "Percussion drops out as a male vocalist sings a slow, sustained wordless melody ('Aaa...') over harmonium.",
+      "confidence": "high"
+    },
+    {
+      "start": "00:32",
+      "end": "00:41",
+      "caption": "Kneeling on the floor, she scoops her hands upward with a pleading look, clasps them near her chest, and slowly rises to stand.",
+      "character": "Gopi (milkmaid) or Radha",
+      "narrative": "She kneels in a moment of tender devotion or longing before gathering herself and rising again.",
+      "emotion": "Longing and tenderness",
+      "visual_cues": [
+        "Kneeling down on the floor and scooping both hands upward as if offering or gathering something",
+        "Upward, pleading facial expression followed by clasping her hands near her chest",
+        "Rising smoothly back to a standing position as the vocal phrase ends"
+      ],
+      "audio_cues": "The male vocalist continues the expressive, soaring alaap ('Aaa...') with gentle harmonium accompaniment.",
+      "confidence": "medium"
+    },
+    {
+      "start": "00:41",
+      "end": "00:51",
+      "caption": "When the song begins, she raises both palms in a gentle stop gesture, asking Shyam not to block her path.",
+      "character": "Gopi (milkmaid) or Radha",
+      "narrative": "She pleads with Lord Krishna (Shyam) to stop blocking her way on the road.",
+      "emotion": "Playful protest and pleading",
+      "visual_cues": [
+        "Both hands raised with open palms facing outward in a 'stop' gesture while shaking her head gently",
+        "Turning right and extending her arm to mime someone obstructing her path",
+        "Graceful spin back toward the front while repeating the pleading hand gesture"
+      ],
+      "audio_cues": "Tabla rhythm resumes as the vocalist sings 'Roko na dagar mero Shyam' (Do not block my path, my Shyam).",
+      "confidence": "high"
+    },
+    {
+      "start": "00:51",
+      "end": "01:00",
+      "caption": "Looking back over her shoulder as she steps aside, she spins and gestures overhead to show she must go on her way.",
+      "character": "Gopi (milkmaid) or Radha",
+      "narrative": "Trying to slip past Shyam, she insists that she must continue on her journey home.",
+      "emotion": "Earnestness and determination",
+      "visual_cues": [
+        "Stepping sideways and glancing back over her shoulder with an earnest expression",
+        "Full-body spin with arms lifted gracefully",
+        "Raising both hands overhead with curved fingers and bringing them down toward her chest while stepping forward"
+      ],
+      "audio_cues": "The vocalist sings 'Roko na dagar mero Shyam, main to jaaun apno...' (Do not block my path, my Shyam, I must go to my own...).",
+      "confidence": "high"
+    }
+  ]
+}

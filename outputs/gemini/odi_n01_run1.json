@@ -1,0 +1,95 @@
+{
+  "dance_form_guess": "Odissi",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:09",
+      "caption": "In a pure rhythmic dance with no story, the dancer rises from a wide-kneed stance into a curved, one-armed pose, tapping his foot steadily to the drumbeats.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Transitioning from a wide bent-knee squat (chauka) into an S-curved posture (tribhanga) with the left foot crossed behind the right",
+        "Curving the right arm high overhead with delicate finger positions while extending the left arm diagonally downward",
+        "Rhythmic foot tapping and subtle torso shifts paired with a poised smile"
+      ],
+      "audio_cues": "Vocalist recites rhythmic drum syllables ('ta dhin ta, tak dhin kita tin ta') accompanied by resonant barrel drum (mardala) beats and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:09",
+      "end": "02:17",
+      "caption": "Sweeping both arms overhead, the dancer pivots to face the back, steps side to side with hands framed high, and turns smoothly back to face the front.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Sweeping both arms outward and upward into an arch above the head",
+        "Pivoting 180 degrees to face the back curtain while executing alternating lateral steps",
+        "Turning smoothly back to face forward while maintaining the overhead arm frame"
+      ],
+      "audio_cues": "Vocalist sings melodic rhythmic syllables ('jham tari ta jhena...') over brisk barrel drum and cymbal rhythms",
+      "confidence": "high"
+    },
+    {
+      "start": "02:17",
+      "end": "02:25",
+      "caption": "Holding one forearm across his chest and the other extended wide in a deep knee bend, he executes brisk, alternating foot taps and subtle torso glides.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Maintaining a wide, bent-knee square stance (chauka) facing the audience",
+        "Holding the right forearm horizontally across the chest with palm downward while extending the left arm straight out to the side",
+        "Brisk alternating foot taps and controlled lateral ribcage glides aligned with the beat"
+      ],
+      "audio_cues": "Continuous, rapid vocalized rhythmic syllables ('ta dhin ta, dhin kita...') paired with sharp drum strokes and ankle bells",
+      "confidence": "high"
+    },
+    {
+      "start": "02:25",
+      "end": "02:42",
+      "caption": "Alternating left and right, he leans into deep side curves, sweeping one arm overhead with the other on his hip before drawing it across his chest.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Stepping wide and leaning the torso into deep alternating side deflections (tribhanga), twice to the left (00:25-00:33) and twice to the right (00:33-00:41)",
+        "Sweeping one arm high overhead with curved wrist while resting the opposite hand firmly on the waist",
+        "Drawing the raised arm diagonally down across the torso as one foot crosses behind the other"
+      ],
+      "audio_cues": "Repeating cycle of sung rhythmic syllables ('jham tari ta jhena, ta dhom tari ta jhena...') accented by barrel drum beats and ankle bells",
+      "confidence": "high"
+    },
+    {
+      "start": "02:42",
+      "end": "02:56",
+      "caption": "Moving briskly side to side, he alternates rapid footwork and sweeping arm arcs with sudden, sculpted pauses, holding one arm raised and one foot crossed behind.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Alternating bursts of brisk lateral footwork and sweeping horizontal arm movements in a bent-knee stance",
+        "Stopping cleanly in symmetrical, sculpted poses (bhangis) at 00:42, 00:46, 00:50, and 00:54",
+        "Crossing one leg behind the other during each pause while holding one arm raised diagonally and the other hand near the chest"
+      ],
+      "audio_cues": "Crisp vocalized drum syllables ('ta dhin ta, tak dhin kita tin ta') alternating between rapid percussion flurries and held rhythmic stops",
+      "confidence": "high"
+    },
+    {
+      "start": "02:56",
+      "end": "03:00",
+      "caption": "In the closing seconds, he drops into a wide knee bend, executing rapid foot stamps and sweeping outward arm extensions to accelerating drum beats.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Dropping into a wide, bent-knee stance (chauka) with rapid alternating foot stamps",
+        "Sweeping both arms outward and angling the torso diagonally to the right in the final frame"
+      ],
+      "audio_cues": "Driving closing rhythmic syllables ('dhin kita tin ta, dhin kita dhin ta...') accompanied by fast drum strokes and ankle bells",
+      "confidence": "high"
+    }
+  ]
+}

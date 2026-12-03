@@ -1,0 +1,41 @@
+{
+  "rater": "C",
+  "results": {
+    "gemini": {
+      "outputs": 40,
+      "claims": 0,
+      "visual_precision": null,
+      "interpretive_precision": null,
+      "visual_hallucination": null,
+      "interpretive_hallucination": null,
+      "event_recall": 0.457,
+      "event_partial": 0.286,
+      "mean_temporal_iou": 0.474,
+      "aligned_share": 0.423,
+      "calibration": {
+        "high": {
+          "n": 0,
+          "precision": null
+        },
+        "medium": {
+          "n": 0,
+          "precision": null
+        },
+        "low": {
+          "n": 0,
+          "precision": null
+        }
+      },
+      "performance_type_accuracy": 0.95,
+      "pure_dance_invented_story_rate": null,
+      "pure_dance_invented_story_rate_auto": 0.125,
+      "readability_pass_rate": 0.0,
+      "readability_detail": {
+        "captions": 264,
+        "median_chars": 150,
+        "share_max_84_chars": 0.0,
+        "share_max_17_chars_per_s": 0.466
+      }
+    }
+  }
+}

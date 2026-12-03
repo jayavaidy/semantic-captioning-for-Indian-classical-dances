@@ -1,0 +1,2 @@
+requests      # find_videos.py (YouTube Data API)
+yt-dlp        # download_clips.py; also needs ffmpeg: winget install Gyan.FFmpeg

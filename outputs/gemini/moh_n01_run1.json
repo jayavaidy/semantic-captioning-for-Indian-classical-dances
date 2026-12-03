@@ -1,0 +1,111 @@
+{
+  "dance_form_guess": "Mohiniyattam",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "02:00",
+      "end": "02:08",
+      "caption": "In a pure rhythmic dance with no story, seven dancers sway side to side in wide-kneed stances, turn together with sweeping arms, and face forward in unison.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Seven dancers in white-and-gold pleated sarees standing in a staggered horizontal line with knees bent",
+        "Gentle side-to-side torso undulations and curved wrist gestures near the shoulders",
+        "Synchronized pivot to face the back diagonal (00:04-00:07) with sweeping arms before turning forward"
+      ],
+      "audio_cues": "Male vocalist sings rhythmic Tillana syllables ('Dheerana tadana da tom ta dheem ta dheerana...') over steady percussion and metallic cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:08",
+      "end": "02:15",
+      "caption": "Bending forward with downward arm sweeps, the dancers rise into a wide stance and hold a synchronized side-leaning pose with one arm extended horizontally.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Forward torso bend with downward and outward sweeping arms in a wide bent-knee stance (00:08-00:10)",
+        "Rising together into an upright wide-kneed posture and leaning to the right",
+        "Holding the right arm extended horizontally at shoulder height and left hand near the waist (00:11-00:15)"
+      ],
+      "audio_cues": "Vocalist continues the Tillana phrase ('...tanadeem tadheema tadheem dheerana, tadana da tom ta dheem ta dheerana') with steady drum beats",
+      "confidence": "high"
+    },
+    {
+      "start": "02:15",
+      "end": "02:22",
+      "caption": "The dancers pivot in unison to face the back with hands poised near their chests, sway smoothly, and turn back toward the audience.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Coordinated 180-degree pivot to face the rear right diagonal between 00:16 and 00:19",
+        "Hands held gracefully near the chest and shoulders with soft knee bends and swaying pleated skirts",
+        "Smooth turn back toward the front at 00:20-00:21 followed by an upward right-arm sweep"
+      ],
+      "audio_cues": "Repetition of melodic rhythmic syllables ('Tanadeem tanadeem tanadeem tadheema tadheem dheerana...') backed by percussion and strings",
+      "confidence": "high"
+    },
+    {
+      "start": "02:22",
+      "end": "02:31",
+      "caption": "Raising one curved arm beside their heads while swaying left and right, they bring both forearms horizontally across their chests for brisk rhythmic footwork.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Curving the right arm high beside the head with delicate finger mudras while extending the left arm diagonally downward",
+        "Alternating left-and-right torso sways (00:22-00:27) with head tilts following the movement",
+        "Holding both forearms horizontally in front of the chest (00:29-00:31) while executing brisk footwork"
+      ],
+      "audio_cues": "Vocalist sings 'tadheem dheerana, tadana da tom ta dheem ta dheerana' accented by crisp percussion and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "02:31",
+      "end": "02:39",
+      "caption": "Sweeping both arms overhead to join palms above their heads and down to their chests, the dancers flow into alternating diagonal sways and fluid arm arcs.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Deep knee bend paired with sweeping both arms overhead to meet in prayer above the head (00:34) and lowering to the chest",
+        "Alternating diagonal torso leans with one hand curving near the shoulder and the other extending outward",
+        "Continuous soft vertical knee bounces matched to the musical pulse as the camera slowly zooms in"
+      ],
+      "audio_cues": "Vocalist sings 'Tanadeem tanadeem tanadeem tadheema tadheem dheerana...' over steady barrel drum and cymbal rhythms",
+      "confidence": "high"
+    },
+    {
+      "start": "02:39",
+      "end": "02:49",
+      "caption": "After alternating diagonal reaches and drawing both hands to chest level, the dancers execute a smooth, synchronized full turn across the stage.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Alternating diagonal downward arm extensions paired with a curved hand near the shoulder (00:40-00:44)",
+        "Drawing both forearms together horizontally at chest level at 00:44-00:45",
+        "Executing a coordinated 360-degree turn in place between 00:46 and 00:48"
+      ],
+      "audio_cues": "Vocalist sings 'Tadana da tom ta dheem ta dheerana, tanadeem tanadeem...' with rhythmic percussion accompaniment",
+      "confidence": "high"
+    },
+    {
+      "start": "02:49",
+      "end": "03:00",
+      "caption": "Landing from the turn, the group holds a sculpted pose with one arm curved overhead before releasing into gentle swaying steps as the flute enters.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Stopping cleanly at 00:49 into an asymmetrical sculpted pose leaning right with the left arm curved overhead and right arm extended diagonally downward",
+        "Crossing one foot behind the other and pulsing subtly to the beat (00:49-00:56)",
+        "Releasing the pose at 00:57 into soft swaying steps with sweeping arms brought toward the waist"
+      ],
+      "audio_cues": "Vocalist finishes the Tillana phrase ('...tanadeem tadheema tadheem dheerana, tadana da tom ta dheem ta'), followed by a melodic bamboo flute entry at 00:58",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "dance_form_guess": "Bharatanatyam",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "01:00",
+      "end": "01:06",
+      "caption": "In this pure rhythmic dance, four dancers perform synchronized high knee lifts and crisp foot stamps while sweeping their arms out into sharp, open-palmed poses.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Four dancers aligned across the stage in a bent-knee stance (aramandi)",
+        "Brisk alternating high knee lifts with flexed feet at 00:01–00:03",
+        "Arms sweeping horizontally to shoulder height with open-palmed hand gestures (pataka mudra)",
+        "Asymmetric staggered arm pose at 00:04–00:06 with one hand raised near shoulder level and the other extended forward"
+      ],
+      "audio_cues": "Sharp metallic cymbal strikes (nattuvangam) and brisk percussion accompany a male vocalist chanting rhythmic syllables ('thom').",
+      "confidence": "high"
+    },
+    {
+      "start": "01:06",
+      "end": "01:13",
+      "caption": "Holding a deep bent-knee stance, the dancers execute brisk, coordinated wrist turns and changing hand gestures in time with sharp cymbal beats and chanted rhythm syllables.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Sustained low bent-knee posture with grounded feet",
+        "Crisp chest-level wrist rotations alternating between open palms (pataka) and pinched fingers (katakamukha)",
+        "Sharp, rhythmic head turns and focused forward gaze tracking the beat"
+      ],
+      "audio_cues": "Repeated vocalized percussion syllables ('thom') punctuated by bright, steady bronze cymbal hits.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:13",
+      "end": "01:19",
+      "caption": "The group pivots diagonally to the left with extended parallel arms, lifts one knee high, dips into a brief crouch, and rises to face the audience.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Synchronized pivot facing diagonally left at 00:13 with both arms extended forward in parallel",
+        "High left-knee lift at 00:14–00:15 while maintaining the diagonal arm line",
+        "Quick deep knee crouch at 00:16 followed by an upright rise at 00:17",
+        "Sharp head turns toward the audience at 00:18–00:19"
+      ],
+      "audio_cues": "Crisp cymbal accents mark the pivot, crouch, and recovery alongside steady rhythmic chanting.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:19",
+      "end": "01:25",
+      "caption": "Turning back forward, the dancers sway slightly in a low bent-knee posture while performing rapid, alternating chest-level hand gestures and crisp head tilts.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Return to a forward-facing bent-knee stance at 00:19–00:20",
+        "Subtle side-to-side torso shifts with open vertical palms held at chest level",
+        "Rapid alternating wrist flicks and mudra transitions between 00:21 and 00:24",
+        "Coordinated side-to-side head tilts aligned with the beat"
+      ],
+      "audio_cues": "Continuous rhythmic cymbal patterns and spoken percussion syllables maintaining a brisk tempo.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:25",
+      "end": "01:34",
+      "caption": "Driven by brisk percussion and spoken syllables, the dancers alternate high outward knee lifts with grounded stamps while holding asymmetrical diagonal hand poses.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Repeated cycle of high single-leg knee lifts turned outward (00:26, 00:29, 00:32) followed by firm foot stamps",
+        "Asymmetric arm framing with one hand raised near head height in a pinched gesture and the other held near chest level",
+        "Poised, alert facial expressions with steady forward gaze"
+      ],
+      "audio_cues": "Energetic cymbal strikes and chanted rhythmic syllables accenting each lifted knee and downward foot stamp.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:34",
+      "end": "01:42",
+      "caption": "Continuing the rhythmic cycle, the dancers repeat high single-leg kicks and heavy foot stamps in unison, keeping their hands framed sharply at chest and shoulder height.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "High single-leg lifts at 00:35 and 00:39 alternating with grounded wide-kneed stances",
+        "Crisp, angular hand positions held near chest and shoulder height",
+        "Synchronized upper-body posture and steady forward gaze across all four performers"
+      ],
+      "audio_cues": "Driving metallic cymbal beats and vocalized rhythmic syllables sustaining the fast cyclical meter.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:42",
+      "end": "01:50",
+      "caption": "The dancers accelerate their footwork in a deep bent-knee stance, pairing rapid alternating leg lifts with quick, synchronized switches between open-palmed and pinched hand gestures.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "High right-knee lift at 00:43 with one arm extended laterally and the other at chest height",
+        "Rapid alternating foot stamps and knee lifts at 00:46 and 00:49",
+        "Quick, precise transitions between open-palmed (pataka) and pinched-finger (katakamukha) mudras"
+      ],
+      "audio_cues": "Fast, insistent cymbal patterns and rhythmic vocal syllables matching the accelerated footwork.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:50",
+      "end": "02:00",
+      "caption": "Closing the clip, the group sustains energetic, rhythmic foot stamps and high knee lifts in unison while tracing crisp geometric arm angles to the cymbal beat.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Sustained low bent-knee posture punctuated by high knee lifts at 00:51, 00:55, and 00:59",
+        "Sharp, symmetrical and staggered geometric arm angles at chest and shoulder level",
+        "Synchronized head tilts and alert, focused gaze held through the final beat"
+      ],
+      "audio_cues": "Continuous bright bronze cymbal strikes and chanted percussion syllables driving the rhythm to the end of the clip.",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "dance_form_guess": "Kuchipudi",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "03:00",
+      "end": "03:08",
+      "caption": "As the singer calls out to Satyabhama, the dancer stands poised with a proud smile. She tilts her head and touches her jeweled braid with quiet dignity.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama responds gracefully as her name is called, displaying her dignified beauty and pride.",
+      "emotion": "Pride and poise",
+      "visual_cues": [
+        "Standing in an upright, poised stance with a confident, serene smile",
+        "Resting the left hand near the waist while raising the right hand gracefully near the shoulder with thumb and index finger touching",
+        "Tilting the head gently and touching her long jeweled hair braid"
+      ],
+      "audio_cues": "Female vocalist sings 'Pyaari Satyabhamane, Satyabhamane' (Dear Satyabhama, O Satyabhama) accompanied by bamboo flute and soft percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "03:08",
+      "end": "03:15",
+      "caption": "In a pure rhythmic dance interlude with no story, the dancer bends her knees and executes crisp footwork with wide horizontal arm extensions matched to spoken drum syllables.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Lowering into a half-squat stance (aramandi) with brisk alternating foot taps",
+        "Extending first the right arm and then the left arm straight out horizontally at shoulder height while holding the opposite hand at the chest",
+        "Sharp head turns and eye shifts aligned with each rhythmic accent"
+      ],
+      "audio_cues": "Singing pauses as a male voice recites rhythmic syllables ('dhit takadhina tom, dhit takadhina tom, takadhina tom') over mridangam drum and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "03:15",
+      "end": "03:23",
+      "caption": "Continuing the pure rhythmic sequence, she accelerates into double-time footwork and sweeping turns. She stops cleanly in a sculpted pose on the final spoken beat.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Rapid double-time lateral footwork and brisk knee bends",
+        "Sweeping overhead arm arcs and a fast, controlled pivot",
+        "Stopping sharply at 00:22 in a sculpted stance with the right hand poised near the shoulder and left hand on the hip"
+      ],
+      "audio_cues": "Male voice accelerates into rapid rhythmic syllables ('dhit takadhina dhit takadhina... tarikitatom, tarikitatom') accented by sharp cymbals and barrel drum strokes",
+      "confidence": "high"
+    },
+    {
+      "start": "03:23",
+      "end": "03:30",
+      "caption": "Returning to storytelling as Satyabhama, she sweeps her arms wide to represent sixteen thousand maidens. She then gestures proudly toward herself with a confident, knowing smile.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama acknowledges her unique status among sixteen thousand young women.",
+      "emotion": "Confidence and pride",
+      "visual_cues": [
+        "Sweeping both hands outward in a broad arc to indicate a vast multitude of women",
+        "Drawing her right hand inward toward her chest to point delicately to herself",
+        "Expressive sideways glance and self-assured smile"
+      ],
+      "audio_cues": "Female vocalist resumes singing 'Bhamane padiyaaru vela komalulandari lona' (O Bhama, among all sixteen thousand young maidens) over steady percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "03:30",
+      "end": "03:37",
+      "caption": "Turning slightly aside, Satyabhama lifts her long jeweled braid and glances sideways with coy pride. She sweeps one arm outward again to acknowledge the many surrounding women.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama displays coquettish pride while reflecting on her preeminence among the sixteen thousand maidens.",
+      "emotion": "Coy pride and grace",
+      "visual_cues": [
+        "Angling her torso slightly to the side while lifting her long jeweled braid with her right hand",
+        "Sideling glance paired with a subtle, playful smile",
+        "Sweeping her arm outward and back to her chest in time with the repeated lyrics"
+      ],
+      "audio_cues": "Second repetition of 'Bhamane padiyaaru vela komalulandari lona' with melodic vocal ornamentation",
+      "confidence": "high"
+    },
+    {
+      "start": "03:37",
+      "end": "03:44",
+      "caption": "Stepping forward with expressive eyebrow movements, she opens her palms toward the imagined crowd of maidens, then pauses in a poised stance asserting her unique stature.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama surveys the imagined assembly of maidens and reaffirms her unmatched standing.",
+      "emotion": "Dignified self-assurance",
+      "visual_cues": [
+        "Stepping smoothly forward with raised eyebrows and shifting gaze",
+        "Opening both palms outward in front of her torso before holding one hand near her chest",
+        "Pausing in a balanced, slightly curved posture"
+      ],
+      "audio_cues": "Third repetition of 'Bhamane padiyaaru vela komalulandari lona' accompanied by mridangam and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "03:44",
+      "end": "03:51",
+      "caption": "Gliding across the stage with fluid wrist circles, she gestures outward to evoke the multitude of women before placing one hand on her hip in self-assurance.",
+      "character": "Satyabhama",
+      "narrative": "Moving gracefully across the space, Satyabhama reiterates her distinction among all the maidens.",
+      "emotion": "Playful confidence",
+      "visual_cues": [
+        "Lateral gliding steps with delicate circular wrist rotations",
+        "Outward sweeping hand gestures denoting the sixteen thousand women",
+        "Resting her left hand firmly on her hip while holding her right hand near her shoulder"
+      ],
+      "audio_cues": "Fourth repetition of 'Bhamane padiyaaru vela komalulandari lona' with flowing melodic variations",
+      "confidence": "high"
+    },
+    {
+      "start": "03:51",
+      "end": "04:00",
+      "caption": "Swaying gracefully into center stage, Satyabhama holds a radiant final pose with one hand raised near her shoulder as the singer praises her as a lovely maiden.",
+      "character": "Satyabhama",
+      "narrative": "Satyabhama settles into a poised final stance as the song celebrates her beauty and grace.",
+      "emotion": "Radiant pride and serenity",
+      "visual_cues": [
+        "Soft swaying steps bringing her back to center stage",
+        "Raising her right hand gracefully near her shoulder with thumb and index finger joined while keeping her left hand at her waist",
+        "Tilting her head slightly with a bright, poised smile through the held final note"
+      ],
+      "audio_cues": "Final repetition of 'Bhamane padiyaaru vela komalulandari lona' culminating in the sustained melodic phrase 'lalana cheliya' (O lovely woman / maiden)",
+      "confidence": "high"
+    }
+  ]
+}

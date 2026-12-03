@@ -1,0 +1,141 @@
+{
+  "dance_form_guess": "Mohiniyattam",
+  "performance_type": "storytelling",
+  "segments": [
+    {
+      "start": "00:55",
+      "end": "01:02",
+      "caption": "Portraying a lovelorn heroine, the dancer leans back with sweeping arms and a pained expression, acting out the piercing torment of love.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "The heroine expresses the intense ache and torment of love weighing on her.",
+      "emotion": "Heartache and longing",
+      "visual_cues": [
+        "Wearing a white-and-gold Kerala saree, red brocade blouse, and side hair bun with white flowers",
+        "Turning sideways and sweeping her right arm upward and backward while leaning back with a pained expression (00:03-00:04)",
+        "Drawing her right hand near her shoulder with delicate finger gestures and tilting her chin upward (00:05-00:07)"
+      ],
+      "audio_cues": "Male vocalist sings slow, ornamented Malayalam lyrics ('...daana baadhenu', referring to the torment of love) accompanied by drone, drum, and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "01:02",
+      "end": "01:08",
+      "caption": "Placing one hand over her heart and gesturing outward, the heroine gazes upward with tender longing as she calls out to her beloved Lord.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "The heroine calls out devotionally to her divine beloved, the Lord of Lakshmi.",
+      "emotion": "Tender devotion and yearning",
+      "visual_cues": [
+        "Placing her right hand gently over her chest with a wistful gaze (00:07-00:08)",
+        "Bringing both hands together at her chest (00:09-00:10) before opening her right hand outward with thumb and index finger joined",
+        "Tilting her head upward and sideways with an affectionate, longing expression"
+      ],
+      "audio_cues": "Male vocalist sings 'Maaramanane' (O Lord of Lakshmi) with sustained melodic glides over steady percussion and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "01:08",
+      "end": "01:14",
+      "caption": "With furrowed brows, she touches her chest and clasps both hands near her waist, swaying gently to express the ongoing ache of love.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "The heroine dwells on her persistent love-sickness, holding her hands together in quiet distress.",
+      "emotion": "Vulnerable sorrow and yearning",
+      "visual_cues": [
+        "Pressing her right hand to her chest with furrowed brows and lifting her hand near her shoulder (00:13-00:15)",
+        "Clasping both hands together near her waist and swaying gently side to side (00:16-00:19)",
+        "Downcast eyes paired with a bittersweet, vulnerable smile"
+      ],
+      "audio_cues": "Male vocalist repeats 'Madaana baadhenu' accompanied by soft drum beats and metallic cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "01:14",
+      "end": "01:20",
+      "caption": "Stepping smoothly aside with hands clasped, she gazes offstage in quiet expectation, awaiting a response from her divine beloved.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "Moving gently to the side, the heroine looks toward her imagined beloved in hopeful anticipation.",
+      "emotion": "Hopeful expectation and devotion",
+      "visual_cues": [
+        "Stepping smoothly to the right while keeping both hands clasped in front of her waist",
+        "Angling her torso toward the left and directing an earnest, expectant gaze offstage (00:21-00:22)",
+        "Pausing with a gentle head tilt and serene smile (00:23-00:25)"
+      ],
+      "audio_cues": "Male vocalist sings 'Maaramanane' over steady drone and gentle percussion",
+      "confidence": "high"
+    },
+    {
+      "start": "01:20",
+      "end": "01:27",
+      "caption": "Lifting her chin in a sigh and raising one hand near her face, she shows tender vulnerability as love's torment weighs on her.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "Overwhelmed once more by longing, the heroine sighs and gestures near her face in tender distress.",
+      "emotion": "Tender distress and longing",
+      "visual_cues": [
+        "Lifting her chin upward in an expressive sigh at 00:25-00:26",
+        "Raising her right hand delicately near her cheek and lips (00:27-00:29)",
+        "Lowering her hand near her shoulder with thumb and index finger joined while stepping slightly back"
+      ],
+      "audio_cues": "Third repetition of 'Madaana baadhenu' with expressive vocal ornamentation and cymbal accents",
+      "confidence": "high"
+    },
+    {
+      "start": "01:27",
+      "end": "01:34",
+      "caption": "Stepping forward, the heroine presses a hand to her heart and touches her brow, appealing to her Lord with soulful devotion.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "Stepping forward, the heroine offers a heartfelt appeal to her beloved Lord.",
+      "emotion": "Soulful devotion and pleading",
+      "visual_cues": [
+        "Stepping forward and placing her right hand flat over her heart (00:33-00:34)",
+        "Raising her right hand toward her brow in a gesture of reverence and pleading (00:35-00:36)",
+        "Opening both hands gently at waist level with a tilted head and soulful gaze (00:37-00:39)"
+      ],
+      "audio_cues": "Male vocalist sings 'Maaramanane' with flowing melodic phrasing over barrel drum and cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "01:34",
+      "end": "01:41",
+      "caption": "Sweeping one arm wide with an open palm before clutching her chest, she conveys the overwhelming restlessness of her unfulfilled longing.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "Restless with emotion, the heroine gestures outward and clutches her heart as the torment of love persists.",
+      "emotion": "Restlessness and heartache",
+      "visual_cues": [
+        "Bringing both hands together near her chest with delicate finger gestures (00:40-00:42)",
+        "Sweeping her right arm wide to the side with an open palm and following it with her gaze (00:43-00:45)",
+        "Drawing her right hand back onto her chest with a pained expression (00:46)"
+      ],
+      "audio_cues": "Fourth repetition of 'Madaana baadhenu' accompanied by steady percussion and metallic cymbals",
+      "confidence": "high"
+    },
+    {
+      "start": "01:41",
+      "end": "01:48",
+      "caption": "Overcome by emotion, she turns sharply to the side, throwing her arms upward and leaning forward in distress before catching her breath.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "Overwhelmed by her yearning for her beloved, the heroine reacts with a sudden, impassioned movement before regaining her composure.",
+      "emotion": "Emotional overwhelm and agitation",
+      "visual_cues": [
+        "Turning sharply to the left in a sudden burst of movement (00:48-00:49)",
+        "Throwing both arms upward and leaning forward in emotional distress (00:50-00:51)",
+        "Straightening upright facing forward with arms lowered and an intense, wide-eyed gaze (00:52-00:53)"
+      ],
+      "audio_cues": "Male vocalist sings 'Maaramanane' with heightened vocal intensity and accented drum strokes",
+      "confidence": "high"
+    },
+    {
+      "start": "01:48",
+      "end": "01:55",
+      "caption": "Reaching out with an open palm and clasping her hands to her heart, the heroine gazes upward in earnest, heartfelt supplication.",
+      "character": "Lovelorn heroine (Nayika)",
+      "narrative": "The heroine reaches out pleadingly and clasps her hands to her chest in earnest prayer for relief from love's torment.",
+      "emotion": "Earnest supplication and longing",
+      "visual_cues": [
+        "Extending her right hand forward with an open, pleading palm (00:54-00:55)",
+        "Pressing her hand over her heart and clasping both hands together at her chest (00:56-00:58)",
+        "Gazing upward with furrowed brows and stepping forward in urgent supplication (00:59-01:00)"
+      ],
+      "audio_cues": "Fifth repetition of 'Madaana baadhenu' leading into the next vocal phrase at 00:59 over steady drum and cymbal beats",
+      "confidence": "high"
+    }
+  ]
+}

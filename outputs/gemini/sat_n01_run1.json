@@ -1,0 +1,100 @@
+{
+  "dance_form_guess": "Sattriya",
+  "performance_type": "pure_dance",
+  "segments": [
+    {
+      "start": "01:00",
+      "end": "01:10",
+      "caption": "In this pure rhythmic sequence, two dancers turn in unison from facing backward to face forward, joining their palms and sweeping their arms through wide, grounded stances.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Both dancers start facing upstage with one arm raised high",
+        "Synchronized pivot turns to face the side and then the audience",
+        "Palms pressed together at chest height (anjali mudra) around 00:05",
+        "Sweeping overhead and downward arm arcs in a bent-knee stance",
+        "Gaze follows the direction of the moving hands"
+      ],
+      "audio_cues": "Instrumental melody on flute and bowed strings accompanied by steady, moderate-tempo khol drum and cymbal beats without vocals.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:10",
+      "end": "01:24",
+      "caption": "As a vocalist begins chanting rhythmic drum syllables, the dancers spin and perform synchronized side-to-side footwork with sweeping overhead arm arcs and crisp, angled hand gestures.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Smooth full-body spin at 00:11 with arms curving overhead to frame the head",
+        "Lateral steps with rhythmic foot placements matched to the beat",
+        "Diagonal arm extensions and open-palmed or pinched finger gestures (mudras)",
+        "Subtle side-to-side torso bends and head tilts with poised, focused facial expressions"
+      ],
+      "audio_cues": "A male vocalist enters at 00:10 chanting rhythmic percussion syllables (bols) over brisk khol drum patterns and metallic cymbals.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:24",
+      "end": "01:32",
+      "caption": "Following the vocal rhythm, both dancers sink smoothly into a low kneeling crouch with subtle wrist gestures, then rise and spin briskly into a centered forward-facing pose.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Controlled descent into a low kneeling posture between 00:25 and 00:27",
+        "Small, precise circular wrist and finger movements held near the torso while kneeling",
+        "Synchronized rise from the floor at 00:28 followed by a fast turn at 00:30",
+        "Ending upright facing the audience with hands gathered neatly at chest level"
+      ],
+      "audio_cues": "Continued vocal recitation of rhythmic syllables accelerating slightly with crisp khol drum accents before resolving into a brief cadence at 00:32.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:32",
+      "end": "01:44",
+      "caption": "The dancers perform a repeating rhythmic pattern, bowing forward with downward-sweeping arms before rising to arch their arms high overhead as flute music replaces the vocal chant.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Repeated cycle of forward torso bends with arms sweeping down toward the knees",
+        "Upward torso lifts with both arms curving high overhead and gazes directed upward",
+        "Alternating diagonal pivots and grounded knee bends executed in strict unison"
+      ],
+      "audio_cues": "Spoken drum syllables transition around 00:38 into a lyrical flute and string melody over steady cyclical khol drum and cymbal accompaniment.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:44",
+      "end": "01:54",
+      "caption": "During an instrumental melody, the dancers sway side to side in unison, alternating high arched arms and low extended hands while tilting their heads toward each raised gesture.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Gentle side-to-side weight shifts and flowing skirt movement",
+        "Asymmetric arm framing with one arm curved high overhead and the other extended low to the opposite side",
+        "Expressive head tilts and calm, serene gazes angled toward the upper hand"
+      ],
+      "audio_cues": "Flowing melodic phrases played on flute and bowed strings over a steady, unhurried khol and cymbal pulse.",
+      "confidence": "high"
+    },
+    {
+      "start": "01:54",
+      "end": "02:00",
+      "caption": "Fast vocal drum syllables return, prompting the dancers to spin rapidly, raise both arms overhead, and execute crisp lifted-knee footwork to close the sequence.",
+      "character": null,
+      "narrative": null,
+      "emotion": null,
+      "visual_cues": [
+        "Quick downward dip at 00:55 leading into a fast spin",
+        "Both arms lifted simultaneously into a high symmetrical arch at 00:56",
+        "Sharp knee lift and crisp pivot at 00:57–00:58 followed by poised chest-level hand gestures at 00:59"
+      ],
+      "audio_cues": "Re-entry of rapid, energetic vocal drum syllables (bols) at 00:54 paired with sharp, driving khol drumbeats and cymbal strikes.",
+      "confidence": "high"
+    }
+  ]
+}
