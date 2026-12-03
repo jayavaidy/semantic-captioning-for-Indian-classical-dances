@@ -160,18 +160,22 @@ For storytelling clips, a reference list of **key events** was written: the
 | `visible_action` | what the body does, which anyone could see |
 | `interpretation` | what it means in the story |
 | `alternatives` | other accepted readings; left empty in this study (none were given) |
-| `evidence` | translation, lyric, video description, or gesture only |
+| `evidence` | what the meaning rests on: lyric or song, piece title, costume, or gesture only |
 | `expert_confidence` | `high` (confirmed by lyrics or very clear), `medium` (clear from the gesture), `low` (a guess) |
 
 **How they were written:**
 - The annotators were not dance experts. A helper and the author watched each
   clip with captions off and described actions in plain words.
-- Meanings were taken from the published translations in
-  `annotations/lyrics.md` and from video descriptions, not from personal
-  interpretation.
+- Meanings came from the annotators' reading of the gestures, helped by the
+  lyrics and translations in `annotations/lyrics.md`, the song, or the piece
+  title where available. The `evidence` column records this for each event:
+  13 of 37 cite the lyrics or song, 20 rest on the gesture alone, and the rest
+  on the music, the piece title or the costume.
 - No AI tools were used for the reference, because it is used to grade an AI.
-- Events were written **before** any model output was seen, and not changed
-  afterwards.
+- Events were written **before** any model output was seen. The one later
+  change: the `alternatives` column, which held rewordings added while
+  formatting the annotators' descriptions, was emptied after scoring, and the
+  three coverage labels that relied on it were re-judged.
 - Events marked `low` are kept but left out of scoring.
 - Clips where the annotators couldn't make out the story are kept as
   **window only**: no events, but they still count for performance-type
@@ -309,15 +313,17 @@ python scripts/to_srt.py --only KEY --burn
   storytelling clips, in four forms (Bharatanatyam, Kathak, Sattriya,
   Manipuri). Kathakali, Kuchipudi, Odissi and Mohiniattam are scored only on
   the automatic metrics.
-- **Non-expert reference:** the key events were written by non-experts from
-  published translations. Confidence is marked for each event, and
+- **Non-expert reference:** the key events were written by non-experts,
+  mostly from the gestures (20 of 37 events rest on the gesture alone). Confidence is marked for each event, and
   low-confidence events are excluded from scoring. An expert reference is
   future work.
-- **Event length varies:** some events are a few seconds long and others close
-  to a minute. This mainly affects the timing score.
+- **Event length varies:** events last from 7 to 38 seconds. This mainly affects the timing score.
 - **Narrow story variety in places:** for example, the Kuchipudi storytelling
   clips are all Bhama Kalapam, and the Sattriya clips include several Krishna
   invocations.
+- **Caption length set by the prompt:** the prompt allowed up to 30 words per
+  caption, more than a subtitle can hold, so the readability result reflects
+  the prompt as much as the model.
 - **Screening:** it was frame-based and assisted by ChatGPT, then checked by
   hand. Background venue text was allowed.
 - **Link rot:** one video (`bha_s05`) was removed from YouTube after its clip
@@ -391,21 +397,26 @@ Bharatanatyam 5 / 2 / 2, Kathak 3 / 0 / 5, Manipuri 0 / 4 / 2.
 **What went well**
 - Gemini almost always tells storytelling from pure dance (38 of 40), and
   on 14 of 16 pure-dance clips it did not invent a story.
-- When it covers an event, it often gets the meaning, not just the movement.
-  All four events of sat_s05 were covered.
+- On 15 events it got both the movement and its meaning; all four events of
+  sat_s05 were covered.
+- Partly right cases split both ways: 5 had the movement but the wrong
+  meaning, 4 had the meaning but not the movement.
 
 **What went wrong**
 - *Wrong character:* in man_s04 Radha was described as a "military commander
   (Senapati)".
-- *Missed the story start:* in kat_s02 the first three events were called
-  pure dance, so only the last event was covered.
+- *Missed the story start:* in kat_s02 the first three captions describe
+  rhythmic dancing with no character or story, so only the last event was
+  covered.
 - *Right gesture, opposite meaning:* in kat_s04 a pulling-back gesture was read
   as pushing away; in bha_s05 removing jewellery was read as adjusting it.
 - *Invented stories:* kkl_n01 (Kathakali pure dance) was described as "noble
   male and female characters", and man_n02 (Manipuri pure dance) as Radha
   and Krishna celebrating Holi.
 - *Too long to read:* no caption met the 84-character limit, and fewer than
-  half (47%) could be read at 17 characters per second.
+  half (47%) could be read at 17 characters per second. Gemini kept to the
+  prompt's limit of 30 words (median 25, none over 30), so the cause is the
+  prompt: 84 characters is only about 14 words.
 
 **Conclusions (what we learned)**
 1. A current model can give a useful *rough* idea of a classical dance piece:
@@ -420,8 +431,9 @@ Bharatanatyam 5 / 2 / 2, Kathak 3 / 0 / 5, Manipuri 0 / 4 / 2.
 3. Results vary by form: better on Sattriya and Bharatanatyam, weaker on
    Kathak and Manipuri (with only 8 to 12 events per form, this is a hint, not
    a firm finding).
-4. The captions are written like explanations, not subtitles. Making them
-   usable as accessibility captions needs a length limit in the prompt or a
-   second shortening step.
+4. The captions are explanations, not subtitles. Gemini follows a length
+   limit well, so a prompt asking for about 14 words (84 characters), or a
+   second shortening step, should fix readability. The 30-word limit used
+   here was too loose.
 5. Small sample, one run, AI-judged coverage and a non-expert reference: these
    numbers are indicative only (see Limitations).

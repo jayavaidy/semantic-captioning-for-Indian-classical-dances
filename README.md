@@ -30,8 +30,8 @@ metric is computed.
 
 Gemini gives a useful rough idea of a piece without any title or written lyrics, but
 misses almost a third of key moments, sometimes names the wrong character or
-reverses a gesture's meaning, and writes captions far too long to read as
-subtitles. Coverage was judged by an AI assistant (Claude) against
+reverses a gesture's meaning. Its captions kept to the prompt's 30-word limit,
+but that limit is far too long for subtitles. Coverage was judged by an AI assistant (Claude) against
 human-written key events. Full results, examples and conclusions:
 [docs/METHODS.md, section 13](docs/METHODS.md#13-results).
 
