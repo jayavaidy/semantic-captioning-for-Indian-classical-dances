@@ -159,7 +159,7 @@ For storytelling clips, a reference list of **key events** was written: the
 | `character` | who the dancer portrays |
 | `visible_action` | what the body does, which anyone could see |
 | `interpretation` | what it means in the story |
-| `alternatives` | other readings that are also accepted |
+| `alternatives` | other accepted readings; left empty in this study (none were given) |
 | `evidence` | translation, lyric, video description, or gesture only |
 | `expert_confidence` | `high` (confirmed by lyrics or very clear), `medium` (clear from the gesture), `low` (a guess) |
 
@@ -224,8 +224,7 @@ This is the core question for a viewer who wants to follow the performance.
   Gemini wrote them; nothing is summarised or judged automatically.
 - Each event was then labelled. **Because of time, the coverage labels were
   assigned by an AI assistant (Claude, rater `C`), not by a person.** It
-  compared the caption text with the human-written action, meaning and
-  accepted alternatives. Each label has a one-line reason in `judge_note`, so
+  compared the caption text with the human-written action and meaning only. Each label has a one-line reason in `judge_note`, so
   it can be checked. The reference events themselves are human-written, and
   Claude did not see the videos:
   - `covered`: an overlapping caption gets both the action and the meaning right
@@ -375,16 +374,16 @@ events (see 7.1).
 
 | Metric | Result |
 |---|---|
-| Key events fully covered (action and meaning) | **46%** (16 of 35) |
-| Key events partly covered | 29% (10 of 35) |
-| Key events missed | 26% (9 of 35) |
-| Mean temporal IoU of the covering caption | 0.47 |
+| Key events fully covered (action and meaning) | **43%** (15 of 35) |
+| Key events partly covered | 26% (9 of 35) |
+| Key events missed | 31% (11 of 35) |
+| Mean temporal IoU of the covering caption | 0.49 |
 | Storytelling vs pure dance said correctly | **95%** (38 of 40) |
 | Pure-dance clips given an invented story | 12.5% (2 of 16: kkl_n01, man_n02) |
 | Captions meeting all readability limits | **0%** (median caption 150 characters; limit 84) |
 
 Coverage by form (fully / partly / missed): Sattriya 7 / 3 / 2,
-Bharatanatyam 5 / 3 / 1, Kathak 3 / 1 / 4, Manipuri 1 / 3 / 2.
+Bharatanatyam 5 / 2 / 2, Kathak 3 / 0 / 5, Manipuri 0 / 4 / 2.
 
 **What went well**
 - Gemini almost always tells storytelling from pure dance (38 of 40), and
@@ -407,9 +406,9 @@ Bharatanatyam 5 / 3 / 1, Kathak 3 / 1 / 4, Manipuri 1 / 3 / 2.
 
 **Conclusions (what we learned)**
 1. A current model can give a useful *rough* idea of a classical dance piece:
-   nearly half the key moments are explained fully and three quarters at
+   over 40% of key moments are explained fully and over two thirds at
    least partly, with no title, lyrics or notes.
-2. It is not reliable enough to stand alone: about a quarter of key moments
+2. It is not reliable enough to stand alone: almost a third of key moments
    are missed, and some errors (a wrong character, an opposite meaning) would
    actively mislead a new viewer.
 3. Results vary by form: better on Sattriya and Bharatanatyam, weaker on

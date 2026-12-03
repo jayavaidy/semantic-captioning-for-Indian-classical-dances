@@ -1,38 +1,38 @@
-video_key,event_id,start,end,character,visible_action,interpretation,alternatives,evidence,expert_confidence
+﻿video_key,event_id,start,end,character,visible_action,interpretation,alternatives,evidence,expert_confidence
 sat_s05,E1,3:20,3:36,devotee,hands joined in prayer,prays to Krishna,,"lyric ""sree krishnaya namaha""",high
 sat_s05,E2,3:38,3:54,Krishna,mimes holding a flute to the lips,depicts Krishna with his flute,,gesture only,high
-sat_s05,E3,3:56,4:06,devotee,cradles a baby in the arms,praises Krishna as the son of his parents,invocation to Krishna's parents,song and gesture,high
-sat_s05,E4,4:07,4:15,devotee,depicts a cow,praises Krishna as the son of his foster parents,invocation to Krishna's foster parents; Krishna as a cowherd,song and gesture,high
+sat_s05,E3,3:56,4:06,devotee,cradles a baby in the arms,praises Krishna as the son of his parents,,song and gesture,high
+sat_s05,E4,4:07,4:15,devotee,depicts a cow,praises Krishna as the son of his foster parents,,song and gesture,high
 sat_s04,E1,3:10,3:37,gopika,"moves here and there, looking around, then stops as if seeing someone","hears Krishna's flute, searches for him and finds him",,flute in the music and gesture,high
-sat_s04,E2,3:38,3:59,Krishna,"mimes playing the flute, beckons",Krishna plays his flute and calls the gopikas to stay by him,Krishna plays the flute,gesture,high
+sat_s04,E2,3:38,3:59,Krishna,"mimes playing the flute, beckons",Krishna plays his flute and calls the gopikas to stay by him,,gesture,high
 sat_s04,E3,4:00,4:10,gopika,dances around in a circle,the gopikas dance around Krishna,,gesture,high
 sat_s03,E1,0:45,0:54,devotee,bows with hands joined in prayer,salutes and prays to Krishna,,"lyric ""shree krishnaya namah""",high
-sat_s03,E2,0:55,1:04,devotee,mimes playing a flute,praises Krishna as the son of Vasudeva,invokes Krishna; refers to his father Vasudeva,lyrics and gesture,high
-sat_s03,E3,1:05,1:17,devotee,cradles a baby in the arms,praises Krishna as the son of Devaki,refers to his mother Devaki,lyrics and gesture,high
-sat_s03,E4,1:18,1:36,devotee,mimes a cowherd swinging a lasso,praises Krishna as the son of his foster father Nanda Gopa,refers to the cowherd Nanda; Krishna as a cowherd,lyrics and gesture,high
+sat_s03,E2,0:55,1:04,devotee,mimes playing a flute,praises Krishna as the son of Vasudeva,,lyrics and gesture,high
+sat_s03,E3,1:05,1:17,devotee,cradles a baby in the arms,praises Krishna as the son of Devaki,,lyrics and gesture,high
+sat_s03,E4,1:18,1:36,devotee,mimes a cowherd swinging a lasso,praises Krishna as the son of his foster father Nanda Gopa,,lyrics and gesture,high
 sat_s03,E5,1:37,1:45,devotee,"folded hands, salutes",calls Krishna by the name Govinda and salutes him,,"lyric ""govindaya namo namah""",high
 kat_s02,E1,0:00,0:10,young woman,mimes filling a pot with water,fills water at the river,,gesture,high
-kat_s02,E2,0:10,0:25,young woman,"tries to walk away, is blocked, tugs back and forth over the pot",someone blocks her path and tries to take her water,someone teases her on her way back,gesture,high
+kat_s02,E2,0:10,0:25,young woman,"tries to walk away, is blocked, tugs back and forth over the pot",someone blocks her path and tries to take her water,,gesture,high
 kat_s02,E3,0:25,0:45,young woman,water spills over her; looks disappointed,the water is spilled on her and she is upset,,gesture,high
-kat_s02,E4,0:45,1:00,young woman,pleading gestures,asks them not to stop her,asks to be let go,gesture,high
-man_s02,E1,0:48,1:05,"Krishna and Radha, gopikas","two dancers at the centre, the others framing them","Krishna and Radha at the centre, surrounded by the gopikas",Krishna with a gopika at the centre,costume and staging,medium
+kat_s02,E4,0:45,1:00,young woman,pleading gestures,asks them not to stop her,,gesture,high
+man_s02,E1,0:48,1:05,"Krishna and Radha, gopikas","two dancers at the centre, the others framing them","Krishna and Radha at the centre, surrounded by the gopikas",,costume and staging,medium
 man_s02,E2,1:06,1:20,Krishna and Radha,the two central dancers move towards each other,Krishna and Radha come together,,gesture,medium
-man_s02,E3,1:37,1:45,"Radha and gopikas, Krishna",the women throw flowers at the dancer in Krishna's costume,Radha and the gopikas shower Krishna with flowers,the gopikas throw flowers at Krishna,gesture,high
-man_s04,E1,1:00,1:09,Radha,"puts on bangles, necklace and belt, looks at herself in a mirror",Radha adorns herself before going to meet Krishna,Radha dresses up,gesture; piece title Radha Abhisar,high
-man_s04,E2,1:10,1:48,Radha,"leaves, walking out",Radha sets out to meet Krishna,Radha leaves her home,gesture; piece title,high
-man_s04,E3,1:49,2:00,Radha,tiptoes quietly,Radha creeps quietly into Krishna's place,Radha moves secretly,gesture,medium
-bha_s02,E1,0:58,1:16,heroine (nayika),"approaches someone, questioning gestures",approaches her lover and asks why he is not talking to her,asks her lover to speak,"lyric ""mathada"" (speak) and gesture",high
+man_s02,E3,1:37,1:45,"Radha and gopikas, Krishna",the women throw flowers at the dancer in Krishna's costume,Radha and the gopikas shower Krishna with flowers,,gesture,high
+man_s04,E1,1:00,1:09,Radha,"puts on bangles, necklace and belt, looks at herself in a mirror",Radha adorns herself before going to meet Krishna,,gesture; piece title Radha Abhisar,high
+man_s04,E2,1:10,1:48,Radha,"leaves, walking out",Radha sets out to meet Krishna,,gesture; piece title,high
+man_s04,E3,1:49,2:00,Radha,tiptoes quietly,Radha creeps quietly into Krishna's place,,gesture,medium
+bha_s02,E1,0:58,1:16,heroine (nayika),"approaches someone, questioning gestures",approaches her lover and asks why he is not talking to her,,"lyric ""mathada"" (speak) and gesture",high
 bha_s02,E2,1:17,1:32,heroine (nayika),"approaches again shyly and hesitantly, pleading gestures",shyly approaches her lover again and asks him once more to speak,,"lyric ""mathada"" (speak) and gesture",high
-bha_s02,E3,1:33,1:46,heroine (nayika),"upset expression, turns away",is upset because her lover will not talk to her,hurt; sulking,song theme and gesture,high
+bha_s02,E3,1:33,1:46,heroine (nayika),"upset expression, turns away",is upset because her lover will not talk to her,,song theme and gesture,high
 bha_s02,E4,1:47,1:55,heroine (nayika),"embraces someone, then runs back",hugs her lover and then runs back shyly,,gesture,high
-bha_s04,E1,2:54,3:04,heroine (nayika),questioning gestures,asks what happened,asks why,gesture,low
+bha_s04,E1,2:54,3:04,heroine (nayika),questioning gestures,asks what happened,,gesture,low
 bha_s04,E2,3:05,3:18,heroine (nayika),mimes lighting a lamp,lights a lamp,,gesture,medium
-bha_s04,E3,3:19,3:34,heroine (nayika),despondent expression,feels despondent and expresses despair,sadness,gesture,medium
-bha_s04,E4,3:35,3:42,heroine (nayika),grieving expression,is overcome with grief,deep sorrow,gesture,medium
-bha_s05,E1,0:01,0:26,heroine (nayika),"removes her earrings, then her necklace, then her bangles",takes off her jewellery,undresses her ornaments,gesture,high
-bha_s05,E2,0:27,0:34,heroine (nayika),"startles at a sound, opens a door",is disturbed by a sound and opens the door,someone arrives at the door,gesture,medium
+bha_s04,E3,3:19,3:34,heroine (nayika),despondent expression,feels despondent and expresses despair,,gesture,medium
+bha_s04,E4,3:35,3:42,heroine (nayika),grieving expression,is overcome with grief,,gesture,medium
+bha_s05,E1,0:01,0:26,heroine (nayika),"removes her earrings, then her necklace, then her bangles",takes off her jewellery,,gesture,high
+bha_s05,E2,0:27,0:34,heroine (nayika),"startles at a sound, opens a door",is disturbed by a sound and opens the door,,gesture,medium
 bha_s05,E3,0:35,1:00,heroine (nayika),"looks at someone, angry expression, then starts dancing",is angry at the person who has come,,gesture,low
-kat_s04,E1,0:09,0:17,heroine,longing expression,longs for her lover,yearning,gesture,medium
+kat_s04,E1,0:09,0:17,heroine,longing expression,longs for her lover,,gesture,medium
 kat_s04,E2,0:18,0:29,heroine,"looks around, searching",searches for her lover,,gesture,medium
-kat_s04,E3,0:30,0:51,heroine,pulling gesture toward someone moving away,tries to hold back her lover who is leaving,the song asks to let her love go,"lyric ""jane de"" (let go) and gesture",medium
+kat_s04,E3,0:30,0:51,heroine,pulling gesture toward someone moving away,tries to hold back her lover who is leaving,,"lyric ""jane de"" (let go) and gesture",medium
 kat_s04,E4,0:52,1:00,heroine,repeats the pulling-back gesture,again tries to pull her lover back,,lyric and gesture,medium

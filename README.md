@@ -22,13 +22,13 @@ metric is computed.
 
 | Metric | Result |
 |---|---|
-| Key events fully covered (action and meaning) | **46%** (16 of 35); 29% partly; 26% missed |
+| Key events fully covered (action and meaning) | **43%** (15 of 35); 26% partly; 31% missed |
 | Storytelling vs pure dance said correctly | **95%** (38 of 40) |
 | Pure-dance clips given an invented story | 12.5% (2 of 16) |
 | Captions meeting all readability limits | **0%** (median 150 characters; limit 84) |
 
 Gemini gives a useful rough idea of a piece without any title or lyrics, but
-misses about a quarter of key moments, sometimes names the wrong character or
+misses almost a third of key moments, sometimes names the wrong character or
 reverses a gesture's meaning, and writes captions far too long to read as
 subtitles. Coverage was judged by an AI assistant (Claude) against
 human-written key events. Full results, examples and conclusions:
